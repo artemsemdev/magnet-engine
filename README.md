@@ -6,7 +6,7 @@
 
 *Click the picture for the film, 72 seconds with sound. Or open [the video alone](https://artemsemdev.github.io/magnet-engine/Magnetic-Generator/11-Animations/magnet-engine-film.mp4).*
 
-This is a complete design that everyone may use free of charge: how it works, what it costs, what it gives, files for a 3D printer, wiring, building instructions and tests.
+This is a complete design, free for everyone who wants to pay less for electricity: how it works, what it costs, what it gives, files for a 3D printer, wiring, building instructions and tests.
 
 > [!IMPORTANT]
 > **Nothing has been built or tested yet.** Every number here comes from a calculation or a simulation. No outside engineer has checked the design.
@@ -68,13 +68,14 @@ Did you measure something on a real machine? Please open an issue.
 
 ## License
 
-**Free to use, build and change. The author must always be named.** [Magnet Engine License](LICENSE), © 2026 Artem Semenov. It covers the whole system: the engineering, the drawings, the software and the media.
+**Free for your home. The author must always be named.** [Magnet Engine License](LICENSE), © 2026 Artem Semenov. It covers the whole system: the engineering, the drawings, the software and the media.
 
 - Every machine, document, video or web page that uses this design, or a part of it, must carry this credit:
 
   > Magnet Engine, designed by Artem Semenov<br>
   > https://github.com/artemsemdev/magnet-engine
 
+- **Want to earn money with it?** Up to 10 machines in total are free. For more than 10, [contact the author](https://github.com/artemsemdev/magnet-engine/issues) first and agree on the conditions in writing. Machines of connected companies and persons count together.
 - Nobody may present it as their own design or sell it under their own brand.
 - If you give a machine to somebody else, also write on it who built it.
 

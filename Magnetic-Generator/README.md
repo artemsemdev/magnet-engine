@@ -56,7 +56,7 @@ Every script says in its first lines what it reads and writes. The page is rebui
 
 [Magnet Engine License](LICENSE), © 2026 Artem Semenov. It covers the magnet generator and the whole system: the engineering, CAD and print files, schematic, scripts, 3D models, pictures, videos, page and documents.
 
-You may use, build and change everything free of charge. You must name the author everywhere: on every machine, in every document, file, picture and video, also when you use only a part. You may not present it as your own or under your own brand. The exact words of the credit are in section 4 of the license.
+You may use, build and change everything free of charge for your own home. Commercial use is free for up to 10 machines in total; for more you need a written agreement with the author first (section 6 of the license). You must name the author everywhere: on every machine, in every document, file, picture and video, also when you use only a part. You may not present it as your own or under your own brand. The exact words of the credit are in section 4 of the license.
 
 Parts made by others keep their own licenses:
 
