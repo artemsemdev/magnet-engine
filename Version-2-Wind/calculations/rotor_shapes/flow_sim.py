@@ -2,7 +2,7 @@
 Method: lattice Boltzmann, D3Q27, recursive regularized collision, Smagorinsky turbulence model. The turning body is a voxel map that is forced to
 move with the wall speed in every time step; the force on the body is the momentum that the air loses in these cells.
 Wall model: no flow through the sheet, and skin friction from the flat plate coefficient (0.005 for each side), because the grid is far too
-coarse to resolve the thin layer of slow air on the wall. The usual no-slip wall (slip=0) gives about ten times too much friction here.
+coarse to resolve the thin layer of slow air on the wall. The usual no-slip wall (slip=0) gives far too much friction here.
 Needs PyTorch with an Apple GPU (Metal). Library part: run single cases with case(...); studies are in run_study.py."""
 import math, time
 import numpy as np, torch
@@ -21,7 +21,7 @@ constant int BIN=64;
 #define W1(c) ((c)==0?2.f/3:1.f/6)
 #define WW(i) (W1(CX(i))*W1(CY(i))*W1(CZ(i)))
 inline uint id(int x,int y,int z){ return (uint)x+(uint)NX*((uint)y+(uint)NY*(uint)z); }
-// P: 0 U, 1 tau0, 2 Smagorinsky factor, 3 cos, 4 sin, 5 omega, 6 cx, 7 cy, 8 cz, 9 map spacing, 10 reach of the body, 11 slip share, 12 disc force, 13 sponge start x, 14 friction coefficient / sheet cells, 15 speed of the whole body along x
+// P: 0 U, 1 tau0, 2 Smagorinsky factor, 3 cos, 4 sin, 5 omega, 6 cx, 7 cy, 8 cz, 9 map spacing, 10 reach of the body, 11 slip share, 12 disc force, 13 sponge start x, 14 friction coefficient / sheet cells, 15 speed of the whole body along x, 16 to 18 sideways waves in the wind: strength, phase, wave number
 kernel void step(device const REAL* A [[buffer(0)]], device REAL* B [[buffer(1)]], device const half4* M [[buffer(2)]], device atomic_float* H [[buffer(3)]],
                  constant float* P [[buffer(4)]], constant int& slot [[buffer(5)]], uint3 g [[thread_position_in_grid]]){
   int x=g.x,y=g.y,z=g.z; uint n=id(x,y,z); float f[27]; float U=P[0];
@@ -30,7 +30,7 @@ kernel void step(device const REAL* A [[buffer(0)]], device REAL* B [[buffer(1)]
     int xn=clamp(x,1,NX-2), yn=side?clamp(y,1,NY-2):y, zn=side?clamp(z,1,NZ-2):z; uint m=id(xn,yn,zn);
     float r=0,ux=0,uy=0,uz=0; for(int i=0;i<27;i++){ float q=A[(uint)i*N+m]/S; r+=q; ux+=CX(i)*q; uy+=CY(i)*q; uz+=CZ(i)*q; }
     r+=1; ux/=r; uy/=r; uz/=r;
-    if(x==0){ ux=U; uy=0; uz=0; } else r=1;
+    if(x==0){ ux=U; uy=P[16]*sin(P[18]*z+P[17]); uz=P[16]*sin(.8f*P[18]*y+1.3f*P[17]+1); } else r=1;
     float3 u=float3(ux,uy,uz), p0=2.f/3-u*u, pm=1.f/6-.5f*u+.5f*u*u, pp=1.f/6+.5f*u+.5f*u*u; float3 ph[3]={pm,p0,pp};
     for(int i=0;i<27;i++) B[(uint)i*N+n]=REAL(S*(r*ph[i%3].x*ph[(i/3)%3].y*ph[i/9].z-WW(i)));
     return; }
@@ -137,9 +137,10 @@ def body_map(shape, D, thick, h=.5):
     for ax in (1, 2, 3): M = convolve1d(M, [.25, .5, .25], axis=ax, mode="constant")
     return np.moveaxis(np.clip(M, -1, 1), 0, 3).astype(np.float32), n, float(np.sqrt((reach ** 2).sum()))
 
-def case(shape, D=64, tsr=(0.,), U=None, axis=0, slip=1., friction=.005, thick=1.6, Re=3e4, cs=.1, W=5., up=2.5, down=3., settle=8., average=6., first=None, opened=True, disc_ct=None, area_factor=math.pi / 4, picture=False, quiet=False, mach=.15, sym=1, half=True, wind=1., drift=0.):
+def case(shape, D=64, tsr=(0.,), U=None, axis=0, slip=1., friction=.005, thick=1.6, Re=3e4, cs=.1, W=5., up=2.5, down=3., settle=8., average=6., first=None, opened=True, disc_ct=None, area_factor=math.pi / 4, picture=False, quiet=False, mach=.15, sym=1, half=True, wind=1., drift=0., waves=0.):
     """One run. tsr: list of tip speed ratios that are run one after another in the same flow. Returns a list of results.
-    D cells per diameter, W tunnel width, up and down = distance to inlet and outlet in diameters, times in D/U. wind and drift: share of U that is wind, and speed of the whole body along x in units of U (only for the test of the moving wall)."""
+    D cells per diameter, W tunnel width, up and down = distance to inlet and outlet in diameters, times in D/U. wind and drift: share of U that is wind, and speed of the whole body along x in units of U (only for the test of the moving wall).
+    waves: strength of small sideways waves in the wind (0.03 = about 2 % turbulence). They let the wake of a blunt body break up as in real wind."""
     dev = "mps"; U = U or min(.09, mach / max(1.2, math.hypot(1, max(tsr)))); nx, ny = int(round((up + down) * D / 8)) * 8, int(round(W * D / 8)) * 8; nz = ny
     M, n, reach = body_map(shape, D, thick); src = unroll(METAL)
     for k, v in dict(NX=nx, NY=ny, NZ=nz, MX=n[0], MY=n[1], MZ=n[2], OPEN="true" if opened else "false").items(): src = src.replace(f"@{k}@", str(v))
@@ -154,7 +155,7 @@ def case(shape, D=64, tsr=(0.,), U=None, axis=0, slip=1., friction=.005, thick=1
         if x > 0 and disc_ct is None: turn = 2 * math.pi / om / sym; na = int(max(1, round(na / turn)) * turn)
         H = torch.zeros(8 * 64 * (na // 4 + 1), device=dev); mean = [None, None]; cnt = 0
         for k in range(ns + na):
-            ang = (ang + om) % (2 * math.pi); steps_now = steps + k; lib.step(A, B, Mt, H, [U * wind, tau0, 18 * math.sqrt(2) * cs * cs, math.cos(ang), math.sin(ang), om, cen[0] + drift * U * steps_now, *cen[1:], .5, reach + 1, slip, K, nx - .6 * D, friction / thick, drift * U], (k - ns) // 4 if k >= ns and (k - ns) % 4 == 0 else -1, threads=(nx, ny, nz), arg_casts={5: "int32"}); A, B = B, A
+            ang = (ang + om) % (2 * math.pi); steps_now = steps + k; lib.step(A, B, Mt, H, [U * wind, tau0, 18 * math.sqrt(2) * cs * cs, math.cos(ang), math.sin(ang), om, cen[0] + drift * U * steps_now, *cen[1:], .5, reach + 1, slip, K, nx - .6 * D, friction / thick, drift * U, waves * U, 2 * math.pi * .9 * steps_now / T % (20 * math.pi), 2 * math.pi / D], (k - ns) // 4 if k >= ns and (k - ns) % 4 == 0 else -1, threads=(nx, ny, nz), arg_casts={5: "int32"}); A, B = B, A
             if k % 100 == 99: torch.mps.synchronize()
             if picture and k >= ns and k % 25 == 0:
                 F = A.view(27, nz, ny, nx); 
@@ -169,6 +170,6 @@ def case(shape, D=64, tsr=(0.,), U=None, axis=0, slip=1., friction=.005, thick=1
         if picture: r["mean"], r["trace"], r["last"] = [m.cpu().numpy() / cnt for m in mean], cq, v.cpu().numpy()
         out.append(r)
         if not quiet: print({k: v for k, v in r.items() if k not in ("mean", "trace", "last")}, f"{time.time() - t0:.0f} s", flush=True)
-    s = time.time() - t0; info = dict(cells_per_diameter=D, cells=N, steps=steps, U=U, Re=Re, blockage=round(area_factor / W ** 2, 4), sheet_cells=thick, wall=f"tight, friction coefficient {friction}" if slip else "no slip", open_sides=opened, seconds=round(s), million_cells_per_s=round(N * steps / s / 1e6))
+    s = time.time() - t0; info = dict(cells_per_diameter=D, cells=N, steps=steps, U=U, Re=Re, blockage=round(area_factor / W ** 2, 4), sheet_cells=thick, wall=f"tight, friction coefficient {friction}" if slip else "no slip", open_sides=opened, waves=waves, seconds=round(s), million_cells_per_s=round(N * steps / s / 1e6))
     if not quiet: print(info, flush=True)
     del A, B; torch.mps.empty_cache(); return out, info

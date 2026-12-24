@@ -1,6 +1,6 @@
 {
  "page": "Wind-Generator.html",
- "date": "2026-12-24 17:44",
+ "date": "2026-12-24 18:10",
  "browser": "Chrome",
  "passed": 129,
  "failed": 0,
@@ -223,7 +223,7 @@
   {
    "name": "generator: turns at 8 m/s, values of the power curve",
    "passed": true,
-   "info": "36322 pixels changed"
+   "info": "36265 pixels changed"
   },
   {
    "name": "generator: stands still without wind, 0 W",
@@ -358,7 +358,7 @@
   {
    "name": "1440x900: page is ready",
    "passed": true,
-   "info": "0.64 s"
+   "info": "0.51 s"
   },
   {
    "name": "1440x900: both 3D views run",
@@ -398,7 +398,7 @@
   {
    "name": "1024x768: page is ready",
    "passed": true,
-   "info": "0.62 s"
+   "info": "0.54 s"
   },
   {
    "name": "1024x768: both 3D views run",
@@ -438,7 +438,7 @@
   {
    "name": "390x844: page is ready",
    "passed": true,
-   "info": "0.6 s"
+   "info": "0.53 s"
   },
   {
    "name": "390x844: both 3D views run",

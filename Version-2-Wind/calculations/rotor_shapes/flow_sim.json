@@ -113,8 +113,7 @@
     "sheet_cells": 1.6,
     "wall": "tight, friction coefficient 0.005",
     "open_sides": true,
-    "seconds": 2004,
-    "million_cells_per_s": 125
+    "seconds": "about 160, the run was paused in between"
    },
    "results": [
     {
@@ -350,6 +349,738 @@
      "cq_max": 0.4586
     }
    ]
+  },
+  "check solid disc 32": {
+   "shape": "disc",
+   "shape_options": {
+    "tilt": 1.0
+   },
+   "run": {
+    "cells_per_diameter": 32,
+    "cells": 2621440,
+    "steps": 8532,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "seconds": 22,
+    "million_cells_per_s": 1021
+   },
+   "results": [
+    {
+     "tsr": 0.0,
+     "cp": -0.0,
+     "cq": -0.0001,
+     "ct": 1.3993,
+     "cy": 0.0246,
+     "cz": 0.0,
+     "cq_halves": [
+      -0.0002,
+      -0.0
+     ],
+     "ct_halves": [
+      1.4042,
+      1.3944
+     ],
+     "cq_min": -0.0006,
+     "cq_max": 0.0002
+    }
+   ]
+  },
+  "check solid disc 48": {
+   "shape": "disc",
+   "shape_options": {
+    "tilt": 1.0
+   },
+   "run": {
+    "cells_per_diameter": 48,
+    "cells": 8847360,
+    "steps": 12800,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "seconds": 47,
+    "million_cells_per_s": 2409
+   },
+   "results": [
+    {
+     "tsr": 0.0,
+     "cp": 0.0,
+     "cq": 0.0001,
+     "ct": 1.3866,
+     "cy": 0.0243,
+     "cz": -0.0,
+     "cq_halves": [
+      0.0001,
+      0.0
+     ],
+     "ct_halves": [
+      1.3589,
+      1.4144
+     ],
+     "cq_min": -0.0002,
+     "cq_max": 0.0003
+    }
+   ]
+  },
+  "check wing 8 deg 80": {
+   "shape": "wing",
+   "shape_options": {
+    "angle": 8.0
+   },
+   "run": {
+    "cells_per_diameter": 80,
+    "cells": 32768000,
+    "steps": 7999,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0156,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "seconds": 108,
+    "million_cells_per_s": 2419
+   },
+   "results": [
+    {
+     "tsr": 0.0,
+     "cp": -0.0,
+     "cq": -0.083,
+     "ct": 0.0891,
+     "cy": 0.5871,
+     "cz": 0.0,
+     "cq_halves": [
+      -0.0829,
+      -0.083
+     ],
+     "ct_halves": [
+      0.089,
+      0.0893
+     ],
+     "cq_min": -0.0847,
+     "cq_max": -0.0812
+    }
+   ]
+  },
+  "check savonius 88": {
+   "shape": "savonius",
+   "shape_options": {
+    "gap": 0.1,
+    "height": 1.05
+   },
+   "run": {
+    "cells_per_diameter": 88,
+    "cells": 54517760,
+    "steps": 8727,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0656,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "seconds": 213,
+    "million_cells_per_s": 2230
+   },
+   "results": [
+    {
+     "tsr": 0.8,
+     "cp": 0.1403,
+     "cq": 0.1753,
+     "ct": 1.1369,
+     "cy": -0.618,
+     "cz": -0.0003,
+     "cq_halves": [
+      0.1643,
+      0.1864
+     ],
+     "ct_halves": [
+      1.1029,
+      1.1709
+     ],
+     "cq_min": -0.2183,
+     "cq_max": 0.5215
+    }
+   ]
+  },
+  "check solid disc 32 waves": {
+   "shape": "disc",
+   "shape_options": {
+    "tilt": 1.0
+   },
+   "run": {
+    "cells_per_diameter": 32,
+    "cells": 2621440,
+    "steps": 8532,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.03,
+    "seconds": 22,
+    "million_cells_per_s": 1021
+   },
+   "results": [
+    {
+     "tsr": 0.0,
+     "cp": 0.0,
+     "cq": 0.0002,
+     "ct": 1.4477,
+     "cy": 0.0252,
+     "cz": -0.0001,
+     "cq_halves": [
+      0.0002,
+      0.0001
+     ],
+     "ct_halves": [
+      1.4012,
+      1.4941
+     ],
+     "cq_min": -0.0002,
+     "cq_max": 0.0006
+    }
+   ]
+  },
+  "check solid disc 48 waves": {
+   "shape": "disc",
+   "shape_options": {
+    "tilt": 1.0
+   },
+   "run": {
+    "cells_per_diameter": 48,
+    "cells": 8847360,
+    "steps": 12800,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.03,
+    "seconds": 59,
+    "million_cells_per_s": 1916
+   },
+   "results": [
+    {
+     "tsr": 0.0,
+     "cp": -0.0,
+     "cq": -0.0,
+     "ct": 1.3881,
+     "cy": 0.0243,
+     "cz": 0.0,
+     "cq_halves": [
+      -0.0,
+      -0.0
+     ],
+     "ct_halves": [
+      1.3264,
+      1.4498
+     ],
+     "cq_min": -0.0007,
+     "cq_max": 0.0008
+    }
+   ]
+  },
+  "check savonius 48 waves": {
+   "shape": "savonius",
+   "shape_options": {
+    "gap": 0.1,
+    "height": 1.05
+   },
+   "run": {
+    "cells_per_diameter": 48,
+    "cells": 8847360,
+    "steps": 4760,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0656,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.03,
+    "seconds": 21,
+    "million_cells_per_s": 2038
+   },
+   "results": [
+    {
+     "tsr": 0.8,
+     "cp": 0.0974,
+     "cq": 0.1217,
+     "ct": 1.065,
+     "cy": -0.6029,
+     "cz": -0.0204,
+     "cq_halves": [
+      0.1154,
+      0.1281
+     ],
+     "ct_halves": [
+      1.0341,
+      1.0959
+     ],
+     "cq_min": -0.1924,
+     "cq_max": 0.4382
+    }
+   ]
+  },
+  "spiral D fast 3.0 3.5": {
+   "shape": "spiral",
+   "shape_options": {
+    "depth": 0.5,
+    "wrap": 120.0,
+    "lean": 30.0
+   },
+   "run": {
+    "cells_per_diameter": 48,
+    "cells": 8847360,
+    "steps": 19552,
+    "U": 0.04120816918460671,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.0,
+    "seconds": 87,
+    "million_cells_per_s": 1989
+   },
+   "results": [
+    {
+     "tsr": 3.0,
+     "cp": 0.292,
+     "cq": 0.0973,
+     "ct": 0.4525,
+     "cy": -0.0,
+     "cz": -0.0001,
+     "cq_halves": [
+      0.0974,
+      0.0973
+     ],
+     "ct_halves": [
+      0.4527,
+      0.4522
+     ],
+     "cq_min": 0.0916,
+     "cq_max": 0.0993
+    },
+    {
+     "tsr": 3.5,
+     "cp": 0.2148,
+     "cq": 0.0614,
+     "ct": 0.3191,
+     "cy": -0.0,
+     "cz": 0.0,
+     "cq_halves": [
+      0.0615,
+      0.0612
+     ],
+     "ct_halves": [
+      0.3196,
+      0.3187
+     ],
+     "cq_min": 0.0582,
+     "cq_max": 0.0632
+    }
+   ]
+  },
+  "spiral D standing": {
+   "shape": "spiral",
+   "shape_options": {
+    "depth": 0.5,
+    "wrap": 120.0,
+    "lean": 30.0
+   },
+   "run": {
+    "cells_per_diameter": 48,
+    "cells": 8847360,
+    "steps": 10666,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.03,
+    "seconds": 48,
+    "million_cells_per_s": 1971
+   },
+   "results": [
+    {
+     "tsr": 0.0,
+     "cp": 0.0,
+     "cq": 0.1468,
+     "ct": 0.6251,
+     "cy": 0.0013,
+     "cz": -0.0019,
+     "cq_halves": [
+      0.1467,
+      0.147
+     ],
+     "ct_halves": [
+      0.6245,
+      0.6257
+     ],
+     "cq_min": 0.1432,
+     "cq_max": 0.1519
+    }
+   ]
+  },
+  "spiral B standing": {
+   "shape": "spiral",
+   "shape_options": {
+    "depth": 0.5,
+    "wrap": 180.0,
+    "lean": 0.0
+   },
+   "run": {
+    "cells_per_diameter": 48,
+    "cells": 8847360,
+    "steps": 10666,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.03,
+    "seconds": 48,
+    "million_cells_per_s": 1962
+   },
+   "results": [
+    {
+     "tsr": 0.0,
+     "cp": 0.0,
+     "cq": 0.3149,
+     "ct": 0.9925,
+     "cy": -0.007,
+     "cz": 0.0008,
+     "cq_halves": [
+      0.3153,
+      0.3146
+     ],
+     "ct_halves": [
+      0.9935,
+      0.9914
+     ],
+     "cq_min": 0.3081,
+     "cq_max": 0.3224
+    }
+   ]
+  },
+  "spiral D waves": {
+   "shape": "spiral",
+   "shape_options": {
+    "depth": 0.5,
+    "wrap": 120.0,
+    "lean": 30.0
+   },
+   "run": {
+    "cells_per_diameter": 48,
+    "cells": 8847360,
+    "steps": 8196,
+    "U": 0.05570860145311556,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.03,
+    "seconds": 37,
+    "million_cells_per_s": 1964
+   },
+   "results": [
+    {
+     "tsr": 2.5,
+     "cp": 0.3009,
+     "cq": 0.1204,
+     "ct": 0.5344,
+     "cy": 0.0006,
+     "cz": -0.0001,
+     "cq_halves": [
+      0.1205,
+      0.1202
+     ],
+     "ct_halves": [
+      0.5349,
+      0.534
+     ],
+     "cq_min": 0.1138,
+     "cq_max": 0.1237
+    }
+   ]
+  },
+  "spiral D fine": {
+   "shape": "spiral",
+   "shape_options": {
+    "depth": 0.5,
+    "wrap": 120.0,
+    "lean": 30.0
+   },
+   "run": {
+    "cells_per_diameter": 72,
+    "cells": 29859840,
+    "steps": 12295,
+    "U": 0.05570860145311556,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.0,
+    "seconds": 184,
+    "million_cells_per_s": 1990
+   },
+   "results": [
+    {
+     "tsr": 2.5,
+     "cp": 0.2734,
+     "cq": 0.1093,
+     "ct": 0.4919,
+     "cy": -0.0,
+     "cz": -0.0001,
+     "cq_halves": [
+      0.1093,
+      0.1093
+     ],
+     "ct_halves": [
+      0.4919,
+      0.4919
+     ],
+     "cq_min": 0.1062,
+     "cq_max": 0.1108
+    }
+   ]
+  },
+  "check solid disc 32 wide tunnel": {
+   "shape": "disc",
+   "shape_options": {
+    "tilt": 1.0
+   },
+   "run": {
+    "cells_per_diameter": 32,
+    "cells": 12845056,
+    "steps": 8532,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.016,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.0,
+    "seconds": 55,
+    "million_cells_per_s": 2008
+   },
+   "results": [
+    {
+     "tsr": 0.0,
+     "cp": -0.0,
+     "cq": -0.0002,
+     "ct": 1.417,
+     "cy": 0.0249,
+     "cz": 0.0001,
+     "cq_halves": [
+      -0.0,
+      -0.0004
+     ],
+     "ct_halves": [
+      1.4067,
+      1.4273
+     ],
+     "cq_min": -0.0009,
+     "cq_max": 0.0005
+    }
+   ]
+  },
+  "check solid disc 32 no slip": {
+   "shape": "disc",
+   "shape_options": {
+    "tilt": 1.0
+   },
+   "run": {
+    "cells_per_diameter": 32,
+    "cells": 2621440,
+    "steps": 8532,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "no slip",
+    "open_sides": true,
+    "waves": 0.0,
+    "seconds": 22,
+    "million_cells_per_s": 1018
+   },
+   "results": [
+    {
+     "tsr": 0.0,
+     "cp": -0.0,
+     "cq": -0.0001,
+     "ct": 1.3179,
+     "cy": 0.0154,
+     "cz": -0.0061,
+     "cq_halves": [
+      0.0003,
+      -0.0004
+     ],
+     "ct_halves": [
+      1.3349,
+      1.301
+     ],
+     "cq_min": -0.0019,
+     "cq_max": 0.0017
+    }
+   ]
+  },
+  "check solid disc 32 more turbulent viscosity": {
+   "shape": "disc",
+   "shape_options": {
+    "tilt": 1.0
+   },
+   "run": {
+    "cells_per_diameter": 32,
+    "cells": 2621440,
+    "steps": 8532,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.0,
+    "seconds": 22,
+    "million_cells_per_s": 1020
+   },
+   "results": [
+    {
+     "tsr": 0.0,
+     "cp": -0.0,
+     "cq": -0.0,
+     "ct": 1.4207,
+     "cy": 0.0249,
+     "cz": -0.0,
+     "cq_halves": [
+      -0.0,
+      0.0
+     ],
+     "ct_halves": [
+      1.3873,
+      1.454
+     ],
+     "cq_min": -0.0003,
+     "cq_max": 0.0004
+    }
+   ]
+  },
+  "check savonius 64 long": {
+   "shape": "savonius",
+   "shape_options": {
+    "gap": 0.1,
+    "height": 1.05
+   },
+   "run": {
+    "cells_per_diameter": 64,
+    "cells": 20971520,
+    "steps": 14687,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0656,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.0,
+    "seconds": 167,
+    "million_cells_per_s": 1850
+   },
+   "results": [
+    {
+     "tsr": 0.8,
+     "cp": 0.1279,
+     "cq": 0.1599,
+     "ct": 1.0911,
+     "cy": -0.6148,
+     "cz": -0.0165,
+     "cq_halves": [
+      0.1593,
+      0.1605
+     ],
+     "ct_halves": [
+      1.0866,
+      1.0956
+     ],
+     "cq_min": -0.0646,
+     "cq_max": 0.4409
+    }
+   ]
+  },
+  "check ideal disc 32": {
+   "shape": "disc",
+   "shape_options": {},
+   "run": {
+    "cells_per_diameter": 32,
+    "cells": 4505600,
+    "steps": 6754,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0314,
+    "sheet_cells": 2.0,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.0,
+    "seconds": 15,
+    "million_cells_per_s": 2036
+   },
+   "results": [
+    {
+     "ct": 0.8889,
+     "cp": 0.6349
+    }
+   ]
+  },
+  "check wing 8 deg 48": {
+   "shape": "wing",
+   "shape_options": {
+    "angle": 8.0
+   },
+   "run": {
+    "cells_per_diameter": 48,
+    "cells": 7077888,
+    "steps": 4800,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0156,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "waves": 0.0,
+    "seconds": 16,
+    "million_cells_per_s": 2132
+   },
+   "results": [
+    {
+     "tsr": 0.0,
+     "cp": -0.0,
+     "cq": -0.0996,
+     "ct": 0.0997,
+     "cy": 0.6545,
+     "cz": -0.0,
+     "cq_halves": [
+      -0.0997,
+      -0.0995
+     ],
+     "ct_halves": [
+      0.0999,
+      0.0995
+     ],
+     "cq_min": -0.1002,
+     "cq_max": -0.099
+    }
+   ]
   }
- }
+ },
+ "status": "interim: the check with the Savonius rotor fails, do not use these numbers for design"
 }

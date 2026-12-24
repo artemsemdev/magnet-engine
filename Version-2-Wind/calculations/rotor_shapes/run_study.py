@@ -16,6 +16,13 @@ S = lambda **k: ("spiral", k)
 CASES = {
  "check ideal disc 32": ("disc", {}, dict(D=32, disc_ct=8 / 9, thick=2., settle=14., average=5.)),
  **{f"check solid disc {d}": ("disc", dict(tilt=1.), dict(D=d, W=4., down=2.5, settle=12., average=12.)) for d in (32, 48)},
+ **{f"check solid disc {d} waves": ("disc", dict(tilt=1.), dict(D=d, W=4., down=2.5, settle=12., average=12., waves=.03)) for d in (32, 48)},
+ # why is the drag of the disc too high? one change at a time
+ "check solid disc 32 wide tunnel": ("disc", dict(tilt=1.), dict(D=32, W=7., up=3.5, down=4.5, settle=12., average=12.)),
+ "check solid disc 32 no slip": ("disc", dict(tilt=1.), dict(D=32, W=4., down=2.5, settle=12., average=12., slip=0.)),
+ "check solid disc 32 more turbulent viscosity": ("disc", dict(tilt=1.), dict(D=32, W=4., down=2.5, settle=12., average=12., cs=.17)),
+ "check savonius 64 long": ("savonius", dict(gap=.1, height=1.05), dict(D=64, tsr=(.8,), **{**SAV, "settle": 12.8, "average": 7.86})),
+ "check savonius 48 waves": ("savonius", dict(gap=.1, height=1.05), dict(D=48, tsr=(.8,), waves=.03, **SAV)),
  "check wing 8 deg 48": ("wing", dict(angle=8.), dict(D=48, axis=2, area_factor=.25, settle=6., average=3., W=4., up=1.8, down=2.2)),
  "check wing 8 deg 80": ("wing", dict(angle=8.), dict(D=80, axis=2, area_factor=.25, settle=6., average=3., W=4., up=1.8, down=2.2)),
  "check wing 20 deg 80": ("wing", dict(angle=20.), dict(D=80, axis=2, area_factor=.25, settle=6., average=3., W=4., up=1.8, down=2.2)),
@@ -41,8 +48,9 @@ CASES.update({
  "spiral D open center": (*S(**D0, inner=.35), dict(tsr=(1.5, 2.5), **FAST)),
  "spiral D depth 0.35": (*S(**{**D0, "depth": .35}), dict(tsr=(1.5, 2.5), **FAST)),
  "spiral D lean 15": (*S(**{**D0, "lean": 15.}), dict(tsr=(1.5, 2.5), **FAST)),
- "spiral D standing": (*S(**D0), dict(tsr=(0.,), D=48, W=4., down=2.5, settle=8., average=6.)),
- "spiral B standing": (*S(depth=.5, wrap=180., lean=0.), dict(tsr=(0.,), D=48, W=4., down=2.5, settle=8., average=6.)),
+ "spiral D waves": (*S(**D0), dict(tsr=(2.5,), waves=.03, **FAST)),
+ "spiral D standing": (*S(**D0), dict(tsr=(0.,), D=48, W=4., down=2.5, settle=10., average=10., waves=.03)),
+ "spiral B standing": (*S(depth=.5, wrap=180., lean=0.), dict(tsr=(0.,), D=48, W=4., down=2.5, settle=10., average=10., waves=.03)),
 })
 
 def run(name):

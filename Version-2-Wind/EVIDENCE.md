@@ -71,7 +71,8 @@ We compared 16 rotors of the same diameter, from slow and wide to fast and slend
 
 - Published flow simulations of a close relative, the Archimedes spiral turbine, give **25 to 29 %**: [Energies 2014](https://www.mdpi.com/1996-1073/7/12/7893), [Energies 2019](https://www.mdpi.com/1996-1073/12/24/4624). Our slender blades: 43 % in the blade model, 37 % in the energy numbers of this project.
 - At 2.4 m the spiral sheets need 5 to 13 times the area of our blades. That is 6 to 17 kg of plastic for the sheets alone, and all of it stands in the storm.
-- We also wrote our own 3D flow simulation of spiral rotors. **It is not finished and we do not use its numbers:** one of its checks fails. It gives about half of the measured value for a Savonius rotor. [State of this study](calculations/rotor_shapes/README.md)
+- The story that it starts at 0.3 m/s helps nobody: at that speed all the wind through a circle of 2.4 m carries 0.07 W.
+- We also wrote our own 3D flow simulation of spiral rotors. **Two of its checks failed, so we do not use its numbers.** For a Savonius rotor it gives 0.14, the wind tunnel measured 0.24. For a flat disc it gives 1.39 in place of 1.17. We show it anyway: [the failed study](calculations/rotor_shapes/README.md)
 
 What is good about the spiral: it turns slowly, runs quietly and starts easily. The table above shows the price for that: less energy, more force in a storm, more to print.
 
