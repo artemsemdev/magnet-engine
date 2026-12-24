@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magnet Engine: two generators for home, water and wind</title>
+<meta name="description" content="Two complete, free plans for a magnet generator that charges an Anker battery for the house. Version 1 runs on a stream, version 2 on the wind. Calculated and simulated, not built.">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://artemsemdev.github.io/magnet-engine/">
+<meta property="og:title" content="Magnet Engine: two generators you can print and build at home">
+<meta property="og:description" content="One runs on a stream, one on the wind. Both charge the battery that supplies your house. Films, 3D models and complete free plans. Designed and simulated, not built yet.">
+<meta property="og:image" content="https://raw.githubusercontent.com/artemsemdev/magnet-engine/main/.github/assets/social-preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+/* All paths count from the root of the repository, because this page is made to be its index.html. At its first place it needs the way back to the root. */
+if (/\/interactive\/start\.html$/.test(location.pathname)) document.write('<base href="../../">');
+/* Old links with a # belong to version 1. #wind, #wind-film and #wind-<section> belong to version 2. */
+const WATER = 'Magnetic-Generator/12-Interactive-HTML/Magnetic-Generator.html', WIND = 'Version-2-Wind/interactive/Wind-Generator.html',
+  OLD = 'answer film system generator calculator outage schematic parts order tests ideas open'.split(' '), NEW = 'answer film system generator where calculator proof schematic parts tests open licenses'.split(' ');
+function target(hash) {
+  const id = hash.slice(1), w = id.replace(/^wind-/, '');
+  return OLD.includes(id) ? WATER + '#' + id : id === 'wind' ? WIND + '#generator' : id !== w && NEW.includes(w) ? WIND + '#' + w : '';
+}
+function follow() { const to = target(location.hash); if (to) location.replace(new URL(to, document.baseURI)); }
+follow(); addEventListener('hashchange', follow);
+</script>
+<style>
+@font-face{font-family:'Sofia Sans';src:url(Version-2-Wind/interactive/src/vendor/sofia-sans-latin-wght-normal.woff2) format('woff2');font-weight:1 1000;font-display:swap}
+@font-face{font-family:'Sofia Sans Semi Condensed';src:url(Version-2-Wind/interactive/src/vendor/sofia-sans-semi-condensed-latin-wght-normal.woff2) format('woff2');font-weight:1 1000;font-display:swap}
+:root{--page:#15181a;--surface:#1d2123;--raised:#262b2e;--line:#363c40;--line2:#4a5257;--ink:#eceeea;--ink2:#a9b0ae;--sun:#f0a21c;--body:'Sofia Sans',system-ui,sans-serif;--cond:'Sofia Sans Semi Condensed','Sofia Sans',system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,2.4vh,26px);padding:clamp(18px,3vh,36px) clamp(16px,3.4vw,56px);background:var(--page);color:var(--ink);font:400 16.5px/1.5 var(--body)}
+h1,h2,p{margin:0}h1,h2{font-family:var(--cond);line-height:1.15;text-wrap:balance}a{color:#8fc0f7;text-underline-offset:3px}:focus-visible{outline:2px solid #9dc8f7;outline-offset:2px}
+header,main,footer{width:100%;max-width:1380px;margin:0 auto}
+h1{font-size:clamp(29px,2.9vw,41px);font-weight:700;letter-spacing:-.015em;margin-bottom:8px}header p{font-size:18px;max-width:82ch;color:var(--ink2)}header strong{color:var(--ink);font-weight:650}
+main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,26px)}
+article{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.pic{display:block;background:#1a1e20}.pic img{display:block;width:100%;height:clamp(210px,43vh,470px);object-fit:cover}#card-wind img{object-position:50% 20%}
+.text{padding:20px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}h2{font-size:clamp(25px,2.2vw,31px);font-weight:700}
+.state{border-left:3px solid var(--sun);padding-left:12px;color:var(--ink2);font-size:15.5px}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:4px}.go a{flex:none;font:600 16px/1.2 var(--body);padding:12px 18px;border-radius:5px;border:1px solid var(--line2);color:var(--ink);background:var(--raised);text-decoration:none}.go a:hover{background:#323a3e}.go a:first-child{background:var(--ink);border-color:var(--ink);color:#15181a}.go a:first-child:hover{background:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+footer{color:var(--ink2);font-size:14.5px;display:flex;flex-wrap:wrap;gap:4px 28px}
+@media(max-width:720px){body{justify-content:flex-start}main{grid-template-columns:minmax(0,1fr)}.pic img{height:auto;aspect-ratio:16/9}.text{padding:16px 16px 18px}.go a{flex:1 1 auto;text-align:center}header p{font-size:17px}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Magnet Engine: a generator for your home, in two versions</h1>
+  <p>Both turn 32 magnets past copper coils and charge an Anker battery that supplies the house. <strong>Nothing has been built or tested yet.</strong> All numbers are calculated and simulated.</p>
+</header>
+<main>
+  <article id="card-water">
+    <a class="pic" href="Magnetic-Generator/12-Interactive-HTML/Magnetic-Generator.html#system" tabindex="-1" aria-hidden="true"><img src="Version-2-Wind/interactive/start/water.jpg" width="1080" height="720" alt=""></a>
+    <div class="text">
+      <h2>Version 1: water</h2>
+      <p>For a place with a stream and 11 m of drop.<br>100 W, day and night, while the water flows.</p>
+      <p class="state">Design complete. Not built, not tested.</p>
+      <p class="go"><a href="Magnetic-Generator/12-Interactive-HTML/Magnetic-Generator.html#system">Open the 3D page<span class="sr"> of version 1</span></a><a href="Magnetic-Generator/12-Interactive-HTML/Magnetic-Generator.html#film">Watch the film<span class="sr"> of version 1</span></a></p>
+    </div>
+  </article>
+  <article id="card-wind">
+    <a class="pic" href="Version-2-Wind/interactive/Wind-Generator.html#system" tabindex="-1" aria-hidden="true"><img src="Version-2-Wind/interactive/start/wind.jpg" width="1080" height="720" alt=""></a>
+    <div class="text">
+      <h2>Version 2: wind</h2>
+      <p>For open, windy land.<br>158 W at 6 m/s of wind. It gives most in winter.</p>
+      <p class="state">Design complete. Not built, not tested.</p>
+      <p class="go"><a href="Version-2-Wind/interactive/Wind-Generator.html#system">Open the 3D page<span class="sr"> of version 2</span></a><a href="Version-2-Wind/interactive/Wind-Generator.html#film">Watch the film<span class="sr"> of version 2</span></a></p>
+    </div>
+  </article>
+</main>
+<footer>
+  <span>Magnet Engine, designed by Artem Semenov</span>
+  <a href="https://github.com/artemsemdev/magnet-engine">All files on GitHub</a>
+  <a href="https://github.com/artemsemdev/magnet-engine/blob/main/LICENSE">License: free for your home</a>
+</footer>
+</body>
+</html>

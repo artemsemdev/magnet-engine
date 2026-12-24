@@ -1,0 +1,21 @@
+{
+ "total_eur": 4640,
+ "estimate_eur": 2906,
+ "groups": {
+  "1 Generator": 785,
+  "2 Rotor blades": 495,
+  "3 Head, tail and yaw": 490,
+  "4 Mast": 893,
+  "5 Electrical": 1567,
+  "6 Fasteners and delivery": 410
+ },
+ "payback_years": {
+  "3.0": 203.5,
+  "3.5": 82.2,
+  "4.0": 50.6,
+  "4.5": 36.7,
+  "5.0": 29.2,
+  "5.5": 24.8,
+  "6.0": 21.9
+ }
+}

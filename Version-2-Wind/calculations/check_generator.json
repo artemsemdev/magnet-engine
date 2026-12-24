@@ -1,0 +1,10 @@
+{
+ "evidence": "[CALC] two independent ways",
+ "voltage_constant_program": 0.9547,
+ "voltage_constant_turn_by_turn": 0.9576,
+ "difference_pct": 0.3,
+ "field_middle_program_T": 0.627,
+ "field_middle_second_way_T": 0.628,
+ "attraction_program_N": 2263,
+ "attraction_second_way_N": 2275
+}

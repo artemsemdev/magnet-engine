@@ -1,0 +1,355 @@
+{
+ "evidence": "[SIM] lattice Boltzmann simulation, nothing built or measured",
+ "cases": {
+  "spiral D depth 0.5 wrap 120 lean 30": {
+   "shape": "spiral",
+   "shape_options": {
+    "depth": 0.5,
+    "wrap": 120.0,
+    "lean": 30.0
+   },
+   "run": {
+    "cells_per_diameter": 48,
+    "cells": 8847360,
+    "steps": 28336,
+    "U": 0.05570860145311556,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "seconds": 181,
+    "million_cells_per_s": 1384
+   },
+   "results": [
+    {
+     "tsr": 1.0,
+     "cp": 0.1691,
+     "cq": 0.1691,
+     "ct": 0.7167,
+     "cy": 0.0,
+     "cz": 0.0,
+     "cq_halves": [
+      0.1688,
+      0.1693
+     ],
+     "ct_halves": [
+      0.7155,
+      0.7178
+     ],
+     "cq_min": 0.1588,
+     "cq_max": 0.172
+    },
+    {
+     "tsr": 1.5,
+     "cp": 0.2309,
+     "cq": 0.1539,
+     "ct": 0.6554,
+     "cy": -0.0,
+     "cz": 0.0001,
+     "cq_halves": [
+      0.1539,
+      0.154
+     ],
+     "ct_halves": [
+      0.6553,
+      0.6555
+     ],
+     "cq_min": 0.1432,
+     "cq_max": 0.1563
+    },
+    {
+     "tsr": 2.0,
+     "cp": 0.2803,
+     "cq": 0.1402,
+     "ct": 0.6054,
+     "cy": -0.0001,
+     "cz": 0.0,
+     "cq_halves": [
+      0.1402,
+      0.1402
+     ],
+     "ct_halves": [
+      0.6055,
+      0.6053
+     ],
+     "cq_min": 0.1299,
+     "cq_max": 0.1426
+    },
+    {
+     "tsr": 2.5,
+     "cp": 0.3018,
+     "cq": 0.1207,
+     "ct": 0.5359,
+     "cy": 0.0,
+     "cz": -0.0001,
+     "cq_halves": [
+      0.1207,
+      0.1207
+     ],
+     "ct_halves": [
+      0.5359,
+      0.5358
+     ],
+     "cq_min": 0.114,
+     "cq_max": 0.1224
+    }
+   ]
+  },
+  "spiral B depth 0.5 wrap 180 lean 0": {
+   "shape": "spiral",
+   "shape_options": {
+    "depth": 0.5,
+    "wrap": 180.0,
+    "lean": 0.0
+   },
+   "run": {
+    "cells_per_diameter": 48,
+    "cells": 8847360,
+    "steps": 28336,
+    "U": 0.05570860145311556,
+    "Re": 30000.0,
+    "blockage": 0.0491,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "seconds": 2004,
+    "million_cells_per_s": 125
+   },
+   "results": [
+    {
+     "tsr": 1.0,
+     "cp": 0.2278,
+     "cq": 0.2278,
+     "ct": 0.7229,
+     "cy": 0.0001,
+     "cz": 0.0001,
+     "cq_halves": [
+      0.2272,
+      0.2284
+     ],
+     "ct_halves": [
+      0.7211,
+      0.7247
+     ],
+     "cq_min": 0.2151,
+     "cq_max": 0.2343
+    },
+    {
+     "tsr": 1.5,
+     "cp": 0.2583,
+     "cq": 0.1722,
+     "ct": 0.554,
+     "cy": 0.0,
+     "cz": 0.0001,
+     "cq_halves": [
+      0.1722,
+      0.1722
+     ],
+     "ct_halves": [
+      0.554,
+      0.554
+     ],
+     "cq_min": 0.1585,
+     "cq_max": 0.1754
+    },
+    {
+     "tsr": 2.0,
+     "cp": 0.2527,
+     "cq": 0.1263,
+     "ct": 0.4198,
+     "cy": -0.0001,
+     "cz": 0.0001,
+     "cq_halves": [
+      0.1263,
+      0.1264
+     ],
+     "ct_halves": [
+      0.4195,
+      0.42
+     ],
+     "cq_min": 0.1129,
+     "cq_max": 0.1299
+    },
+    {
+     "tsr": 2.5,
+     "cp": 0.1838,
+     "cq": 0.0735,
+     "ct": 0.2675,
+     "cy": 0.0001,
+     "cz": -0.0,
+     "cq_halves": [
+      0.0736,
+      0.0735
+     ],
+     "ct_halves": [
+      0.2677,
+      0.2673
+     ],
+     "cq_min": 0.0686,
+     "cq_max": 0.0767
+    }
+   ]
+  },
+  "check savonius 32": {
+   "shape": "savonius",
+   "shape_options": {
+    "gap": 0.1,
+    "height": 1.05
+   },
+   "run": {
+    "cells_per_diameter": 32,
+    "cells": 2621440,
+    "steps": 3173,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0656,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "seconds": 9,
+    "million_cells_per_s": 897
+   },
+   "results": [
+    {
+     "tsr": 0.8,
+     "cp": 0.0495,
+     "cq": 0.0619,
+     "ct": 1.0431,
+     "cy": -0.5897,
+     "cz": -0.0145,
+     "cq_halves": [
+      0.0638,
+      0.06
+     ],
+     "ct_halves": [
+      1.0234,
+      1.0626
+     ],
+     "cq_min": -0.2296,
+     "cq_max": 0.3953
+    }
+   ]
+  },
+  "check savonius 48": {
+   "shape": "savonius",
+   "shape_options": {
+    "gap": 0.1,
+    "height": 1.05
+   },
+   "run": {
+    "cells_per_diameter": 48,
+    "cells": 8847360,
+    "steps": 4760,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0656,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "seconds": 20,
+    "million_cells_per_s": 2149
+   },
+   "results": [
+    {
+     "tsr": 0.8,
+     "cp": 0.0953,
+     "cq": 0.1191,
+     "ct": 1.057,
+     "cy": -0.6068,
+     "cz": -0.023,
+     "cq_halves": [
+      0.1132,
+      0.125
+     ],
+     "ct_halves": [
+      1.0366,
+      1.0774
+     ],
+     "cq_min": -0.194,
+     "cq_max": 0.4373
+    }
+   ]
+  },
+  "check savonius 64": {
+   "shape": "savonius",
+   "shape_options": {
+    "gap": 0.1,
+    "height": 1.05
+   },
+   "run": {
+    "cells_per_diameter": 64,
+    "cells": 20971520,
+    "steps": 6347,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0656,
+    "sheet_cells": 1.6,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "seconds": 79,
+    "million_cells_per_s": 1680
+   },
+   "results": [
+    {
+     "tsr": 0.8,
+     "cp": 0.1245,
+     "cq": 0.1556,
+     "ct": 1.091,
+     "cy": -0.6078,
+     "cz": -0.0099,
+     "cq_halves": [
+      0.1484,
+      0.1629
+     ],
+     "ct_halves": [
+      1.0632,
+      1.1189
+     ],
+     "cq_min": -0.2247,
+     "cq_max": 0.4884
+    }
+   ]
+  },
+  "check savonius 64 thick sheet": {
+   "shape": "savonius",
+   "shape_options": {
+    "gap": 0.1,
+    "height": 1.05
+   },
+   "run": {
+    "cells_per_diameter": 64,
+    "cells": 20971520,
+    "steps": 6347,
+    "U": 0.09,
+    "Re": 30000.0,
+    "blockage": 0.0656,
+    "sheet_cells": 3.2,
+    "wall": "tight, friction coefficient 0.005",
+    "open_sides": true,
+    "seconds": 76,
+    "million_cells_per_s": 1745
+   },
+   "results": [
+    {
+     "tsr": 0.8,
+     "cp": 0.1076,
+     "cq": 0.1344,
+     "ct": 1.0806,
+     "cy": -0.6083,
+     "cz": -0.0056,
+     "cq_halves": [
+      0.136,
+      0.1329
+     ],
+     "ct_halves": [
+      1.0819,
+      1.0792
+     ],
+     "cq_min": -0.2297,
+     "cq_max": 0.4586
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,33 @@
+part,file,qty,material,size_mm,orientation,layer_mm,walls,infill_pct,infill_type,supports,brim_mm,notes,mass_g_each,time_h_each
+"Magnet holder, quarter ring",magnet_holder.3mf,8,ASA,149 x 149 x 8,"Flat, letters up",0.20,5,60,gyroid,no,4,"Pockets +0.25 mm. Break the corners of the pockets with a file, the magnets are brittle",49.7,1.6
+Jack screw plate,jack_plate.3mf,1,PETG,123 x 123 x 8,"Flat, nut pockets up",0.20,5,100,solid,no,0,"The nuts press on the steel disc, not on the plastic",66.9,1.9
+"Stator carrier, one sixth",stator_carrier.3mf,5,ASA,198.6 x 134.4 x 13,Closed floor on the bed,0.20,5,100,solid,no,0,The floor is only 0.6 mm: level the bed with care. Check it against a light: no holes. Coil pockets +0.3 mm per side,113.0,3.3
+"Stator carrier, one sixth with cable outlet",stator_carrier_cable.3mf,1,ASA,198.6 x 134.4 x 13,Closed floor on the bed,0.20,5,100,solid,no,0,The floor is only 0.6 mm: level the bed with care. Check it against a light: no holes. Coil pockets +0.3 mm per side,110.1,3.3
+"Coil winding former, core side [tool]",coil_former_core.3mf,1,PETG,95.8 x 80 x 17.9,Cheek on the bed,0.20,5,100,solid,no,0,Wax the faces; round the edges of the core,50.8,1.5
+"Coil winding former, loose cheek [tool]",coil_former_cheek.3mf,1,PETG,95.8 x 80 x 6,Outer face on the bed,0.20,5,100,solid,no,0,,41.0,1.3
+Drill template for the magnet discs [tool],drill_template.3mf,1,PETG,202.3 x 202.3 x 12,"Flat, plug up",0.20,4,60,gyroid,no,0,Clear the guide holes with the drill,210.2,5.4
+Magnet polarity template [tool],polarity_stick.3mf,1,PETG,132 x 44 x 13,Flat,0.20,4,40,gyroid,no,0,"Slide the reference magnet in with its marked N pole toward the side marked PULLS = S, then glue the slot",47.6,1.4
+"Magnet inserting tool, frame [tool]",magnet_tool_frame.3mf,1,PETG,62.4 x 37.9 x 63,"Upside down, nut side on the bed",0.20,5,50,gyroid,no,0,Fit a long M8 nut in the pocket on top,48.8,1.5
+"Magnet inserting tool, shoe [tool]",magnet_tool_shoe.3mf,1,PETG,46 x 30 x 16,Nut side on the bed,0.20,5,60,gyroid,no,0,,19.5,0.7
+Air gap gauge [tool],gap_gauge.3mf,1,PETG,134.4 x 155.2 x 5,Flat,0.20,3,100,solid,no,0,Measure every tongue with a caliper and write the real value on it,12.2,0.6
+Blade segment 1 of 5 (root),blade_segment_1.3mf,3,ASA,79.9 x 182.6 x 205,"Standing on the inner end, tip up",0.20,3,10,gyroid,no,5,"Three walls make the shell and the wall of the spar channel. Dry the filament, no fan or little fan: the layers must bond well",212.1,6.0
+Blade segment 2 of 5,blade_segment_2.3mf,3,ASA,57.9 x 187.4 x 205,"Standing on the inner end, tip up",0.20,3,10,gyroid,no,5,"Three walls make the shell and the wall of the spar channel. Dry the filament, no fan or little fan: the layers must bond well",211.9,6.0
+Blade segment 3 of 5,blade_segment_3.3mf,3,ASA,39.8 x 187.9 x 205,"Standing on the inner end, tip up",0.20,3,10,gyroid,no,5,"Three walls make the shell and the wall of the spar channel. Dry the filament, no fan or little fan: the layers must bond well",193.0,5.5
+Blade segment 4 of 5,blade_segment_4.3mf,3,ASA,29.5 x 168.5 x 205,"Standing on the inner end, tip up",0.20,3,10,gyroid,no,5,"Three walls make the shell and the wall of the spar channel. Dry the filament, no fan or little fan: the layers must bond well",143.9,4.2
+Blade segment 5 of 5 (tip),blade_segment_5.3mf,3,ASA,20.8 x 135.5 x 240,"Standing on the inner end, tip up",0.20,3,10,gyroid,no,5,"Three walls make the shell and the wall of the spar channel. Dry the filament, no fan or little fan: the layers must bond well",107.7,3.2
+"Centering ring, inner end of the sleeve",spar_ring_inner.3mf,3,ASA,35 x 35 x 14,Base on the bed,0.20,4,100,solid,no,3,,2.7,0.3
+"Centering ring, outer end of the sleeve",spar_ring_outer.3mf,3,ASA,35 x 35 x 14,Base on the bed,0.20,4,100,solid,no,3,,2.7,0.3
+Blade angle jig [tool],blade_angle_jig.3mf,1,PETG,92.1 x 126.5 x 45,Large face on the bed,0.20,4,50,gyroid,no,0,Square hole +0.3 mm: it must slide without play,89.1,2.5
+Slide bush for the yaw bearing,yaw_bush.3mf,2,plain bearing filament,102 x 102 x 11,Flange on the bed,0.20,5,100,solid,no,0,"Filament for plain bearings, for example iglidur type. PETG only for a fitting test. Ream or scrape until it turns freely on the tube",28.0,0.9
+"Rain cover of the generator, one sixth",generator_cover.3mf,6,ASA,31 x 207 x 99.2,"Standing, screw tab on the bed",0.20,3,20,gyroid,no,5,Press an M5 nut into the pocket of the tab,66.0,2.1
+Front dome over the hub,hub_dome.3mf,1,ASA,248 x 248 x 134.6,Open side on the bed,0.20,3,15,gyroid,no,3,"All slopes are 45 degrees, no supports. 248 mm wide: set the brim to 3 mm",205.0,5.8
+Rain hood over the mast top,yaw_hood.3mf,1,ASA,107.8 x 152.3 x 100,Closed top on the bed,0.20,3,15,gyroid,no,3,,139.5,4.1
+Cable guide in the mast top,mast_ring.3mf,1,PETG,76.1 x 76.1 x 17.5,"Round edge up, on the tube end",0.20,4,100,solid,no,3,,20.5,0.8
+"Strain relief on the frame, lower half",cable_grip_base.3mf,1,ASA,18 x 38 x 38.8,Flat side on the bed,0.20,4,50,gyroid,no,0,,19.0,0.8
+"Strain relief on the frame, upper half",cable_grip_cap.3mf,1,ASA,18 x 38 x 10.7,Flat side on the bed,0.20,4,50,gyroid,no,0,,5.3,0.4
+Cable clamp on the stator,cable_foot.3mf,1,ASA,22 x 43 x 26,Large face on the bed,0.20,5,60,gyroid,no,0,,11.5,0.6
+Cable guide in the stator plate,cable_grommet.3mf,1,PETG,23 x 23 x 10,Flange on the bed,0.20,4,100,solid,no,0,,1.8,0.3
+Saddle between boom and vane,vane_saddle.3mf,4,ASA,36 x 82 x 27,Flat side on the bed,0.20,5,60,gyroid,no,0,,39.3,1.3
+End cap of the vane angles,angle_cap.3mf,2,ASA,30.2 x 27.4 x 20.4,Closed end on the bed,0.20,3,100,solid,no,0,,4.8,0.4
+"End cap of the vane angles, lower ends",angle_cap_mirror.3mf,2,ASA,30.2 x 27.4 x 20.4,Closed end on the bed,0.20,3,100,solid,no,0,,4.8,0.4
+Cap for the boom tube,boom_cap.3mf,2,ASA,60 x 60 x 18.5,Disc on the bed,0.20,3,30,gyroid,no,0,,15.4,0.7

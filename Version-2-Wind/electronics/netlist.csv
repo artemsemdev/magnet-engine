@@ -1,0 +1,63 @@
+ref,part,value,pins
+G1,"Wind generator WG-24, star",40 turns of 4 x 1.0 mm,A=PH_A; B=PH_B; C=PH_C; FRAME=PE
+K2a,"Brake contactor, contacts closed without power","2 NC, 25 A, coil 24 V DC",1=PH_A; 2=PH_B; 3=PH_B; 4=PH_C; A1=HOLD_A; A2=GND
+K2b,"Second brake contactor, contacts in parallel to K2a","2 NC, 25 A, coil 24 V DC",1=PH_A; 2=PH_B; 3=PH_B; 4=PH_C; A1=HOLD_B; A2=GND
+R17,"Saving resistor of coil K2a, with 2200 uF in parallel",220 ohm 2 W,1=BRAKE; 2=HOLD_A
+R18,"Saving resistor of coil K2b, with 2200 uF in parallel",220 ohm 2 W,1=BRAKE; 2=HOLD_B
+D1,"Three-phase bridge, on the cooling sheet","50 A, 200 V or more",~1=PH_A; ~2=PH_B; ~3=PH_C; +=RAW+; -=GND
+C1,Electrolytic capacitor,1000 uF 63 V or more,+=RAW+; -=GND
+C2,Electrolytic capacitor,1000 uF 63 V or more,+=RAW+; -=GND
+C3,Electrolytic capacitor,1000 uF 63 V or more,+=RAW+; -=GND
+C4,Electrolytic capacitor,1000 uF 63 V or more,+=RAW+; -=GND
+R1,Discharge resistor,4.7 kohm 1 W,1=RAW+; 2=GND
+D4,"Schottky diode, keeps the battery away from the trip board","60 A, 60 V or more, on the cooling sheet",A=RAW+; K=BUS+
+F3,"Fuse of the trip resistor, blows if the brake does not close","10 A slow, 58 V DC or more",1=RAW+; 2=TRIP_F
+R2,Trip resistor,"1 ohm 100 W, on the cooling sheet",1=TRIP_F; 2=TRIP
+Q2,Thyristor,BT152-800R,A=TRIP; G=GATE; K=GND
+R3,Resistor,47 kohm 0.1 %,1=RAW+; 2=REF
+R4,Resistor,3.6 kohm 0.1 %,1=REF; 2=TRIM
+RV1,"Trimmer, 25 turns",1 kohm,1=TRIM; 2=GND
+C5,Film capacitor,100 nF,1=REF; 2=GND
+U1,Shunt reference,TL431B,REF=REF; K=Z_LOW; A=GND
+D2,Zener diode,12 V 0.5 W,A=Z_LOW; K=Z_HIGH
+R5,Resistor,2.2 kohm 0.5 W,1=Z_HIGH; 2=BASE
+R6,Resistor,470 ohm,1=RAW+; 2=BASE
+Q3,PNP transistor,MPSA92,E=RAW+; B=BASE; C=COL
+R7,Resistor,470 ohm 3 W,1=COL; 2=GATE
+R8,Resistor,1 kohm,1=GATE; 2=GND
+D5,"Diode, makes the short pulse of the trip board longer together with C6",1N4148,A=COL; K=PULSE
+C6,Capacitor,10 uF 50 V,+=PULSE; -=GND
+R14,Resistor,22 kohm,1=PULSE; 2=GATE2
+R16,Resistor,1 kohm,1=GATE2; 2=GND
+Q4,"Small thyristor, holds K3 until the button is pressed",BT169D,A=K3_LOW; G=GATE2; K=GND
+K3,"Relay of the trip board, opens the coil circuit of the brake","coil 24 V DC, changeover contacts",A1=K3_HIGH; A2=K3_LOW; 11=BRAKE_ON; 12=BRAKE
+D6,Diode across the coil of K3,1N4007,A=K3_LOW; K=K3_HIGH
+D7,Diode across the coil of K2,1N4007,A=GND; K=BRAKE
+S1,"Push button, one contact opens, one closes",1 NC + 1 NO,1=V24; 2=K3_HIGH; 3=V24; 4=BUTTON
+F1,Fuse at the battery,"40 A, 58 V DC",1=BAT+; 2=BUS+
+BT1,"Buffer battery LiFePO4 with management, in the house","25.6 V, about 50 Ah",+=BAT+; -=GND
+U6,"Small mains supply in the house, keeps the buffer battery from running empty in long calms","set to 26.0 V, 1.5 A",L N=AC_BACKUP; OUT+=KEEP; OUT-=GND
+D8,Schottky diode of the mains supply,"3 A, 60 V",A=KEEP; K=KEEP_F
+F4,Fuse of the mains supply,3 A,1=KEEP_F; 2=BAT+
+SPD,Surge arrester,"DC, 60 V class",+=BUS+; -=GND; PE=PE
+F2,Fuse of controller and relays,2 A,1=BUS+; 2=BUS_F
+U5,"Steady 24 V for controller, relays and brake coils","DC/DC 9 to 36 V in, 24 V 0.6 A out, -40 C",IN+=BUS_F; IN-=GND; OUT+=V24; OUT-=GND
+R15,"Dump load outside, two wire-wound resistors in parallel, free air, steel cage",2 x 5 ohm 300 W = 2.5 ohm,1=BUS+; 2=DUMP
+Q5,DC solid state relay for the dump load,"40 A, 60 V or more",+=DUMP; -=GND; IN+=DUMP_ON; IN-=GND
+U3,"Isolated converter, in the house","24 V to 24 V, 12 A, set to 28.0 V as a power supply, remote on and off",IN+=BUS+; IN-=GND; REMOTE=CONV_ON; OUT+=IN4+; OUT-=IN4-
+K1,Small controller with relays,Siemens LOGO! 8.4 12/24RCE,L+=V24; M=GND; I7=SENSE; I8=TEMP1; I1=TEMP2; I3=BUTTON; I4=SPEED; COMMONS OF Q1-Q4=V24; Q1=CONV_ON; Q2=DUMP_ON; Q3=BRAKE_ON; Q4=LAMP
+R10,Resistor,33 kohm 0.1 %,1=BUS+; 2=SENSE
+R11,Resistor,10 kohm 0.1 %,1=SENSE; 2=GND
+D3,"Zener diode, if R11 opens",15 V 0.5 W,A=GND; K=SENSE
+U2,Regulator for the coil sensors,78L10,IN=V24; GND=GND; OUT=V10
+RT1,NTC sensor in coil B2,"100 kohm at 25 C, B 3950 K",1=V10; 2=TEMP1
+R12,Resistor,8.2 kohm 1 %,1=TEMP1; 2=GND
+RT2,NTC sensor in coil C2,"100 kohm at 25 C, B 3950 K",1=V10; 2=TEMP2
+R13,Resistor,8.2 kohm 1 %,1=TEMP2; 2=GND
+U4,"Optocoupler for the speed, 10 kohm and 1N4148 at its input",PC817,A=PH_A; K=PH_B; C=V24; E=SPEED
+H1,"Lamp in the house, blinks when all is well",24 V LED,+=LAMP; -=GND
+A1,Anker SOLIX Solarbank 4 E5000 Pro,"4 inputs, 16 to 50 V, 60 V maximum",PV4+=IN4+; PV4-=IN4-; PV1-3=SOLAR; GROUND=PE; GRID=AC_GRID; BACKUP=AC_BACKUP
+PV1-PV4,"Solar modules as in version 1, on inputs 1 to 3",4 x 440 W,DC=SOLAR
+X1,"Energy socket, own circuit",230 V,L N PE=AC_GRID
+X2,Loads that must stay on,"up to 2,500 W",L N PE=AC_BACKUP
+E1,Earth rod at the mast,about 1.5 m,PE=PE

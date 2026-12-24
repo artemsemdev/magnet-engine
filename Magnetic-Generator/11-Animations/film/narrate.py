@@ -1,9 +1,9 @@
-"""Narration of the film: one request to the Gemini API, one take. narrate.py <output.wav>
+"""Narration of the film: one request to the Gemini API, one take. narrate.py <output.wav> [narration.json]
 The key comes from GEMINI_API_KEY or from the env file named in KEYFILE. It is never printed or stored."""
 import base64, io, json, os, sys, wave
 from urllib.error import HTTPError
 from urllib.request import Request, urlopen
-N = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "narration.json"))); key = os.environ.get("GEMINI_API_KEY", "").strip()
+N = json.load(open(sys.argv[2] if len(sys.argv) > 2 else os.path.join(os.path.dirname(os.path.abspath(__file__)), "narration.json"))); key = os.environ.get("GEMINI_API_KEY", "").strip()
 if not key: key = next(l.partition("=")[2].strip().strip("\"'") for l in open(os.environ["KEYFILE"], encoding="utf-8-sig") if l.startswith("GEMINI_API_KEY="))
 text = "\n\n".join(s[1] for s in N["scenes"])
 body = json.dumps({"model": N["model"], "input": [{"type": "user_input", "content": [{"type": "text", "text": text, "annotations": [{"type": "speech_metadata", "style": N["style"]}]}]}],

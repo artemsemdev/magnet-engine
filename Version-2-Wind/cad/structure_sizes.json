@@ -1,0 +1,620 @@
+{
+ "about": "Sizes from the structure calculation. source = structure: given by the structure calculation. source = assumed: chosen for the drawing, measure or confirm before you order.",
+ "layout": {
+  "rotor_offset_y": {
+   "value": 170.0,
+   "source": "structure",
+   "note": "rotor axis beside the yaw axis"
+  },
+  "rotor_plane_x": {
+   "value": 223.5,
+   "source": "structure",
+   "note": "axis of the blade spars on the rotor axis"
+  },
+  "generator_x": {
+   "value": 161.0,
+   "source": "structure",
+   "note": "middle of the stator on the rotor axis"
+  }
+ },
+ "hub": {
+  "stud_r": {
+   "value": 50.0,
+   "source": "structure",
+   "note": "trailer wheel hub 4 x 100, M12 x 1.5"
+  },
+  "stud_a0": {
+   "value": 45.0,
+   "source": "structure",
+   "note": ""
+  },
+  "stud_hole": {
+   "value": 12.2,
+   "source": "structure",
+   "note": ""
+  },
+  "stud_len": {
+   "value": 150.0,
+   "source": "structure",
+   "note": ""
+  },
+  "flange_x": {
+   "value": 135.0,
+   "source": "structure",
+   "note": "front face of the hub flange"
+  },
+  "flange_t": {
+   "value": 12.0,
+   "source": "assumed",
+   "note": ""
+  },
+  "flange_od": {
+   "value": 135.0,
+   "source": "assumed",
+   "note": ""
+  },
+  "barrel_od": {
+   "value": 75.0,
+   "source": "assumed",
+   "note": "measure the real hub"
+  },
+  "barrel_x": {
+   "value": 80.0,
+   "source": "assumed",
+   "note": ""
+  },
+  "spigot_d": {
+   "value": 57.0,
+   "source": "assumed",
+   "note": "measure the real hub"
+  },
+  "cap_d": {
+   "value": 56.0,
+   "source": "assumed",
+   "note": "grease cap, free space up to 60 mm"
+  },
+  "cap_x": {
+   "value": 190.0,
+   "source": "assumed",
+   "note": ""
+  },
+  "bar": {
+   "value": 40.0,
+   "source": "structure",
+   "note": "square stub axle"
+  },
+  "bar_x": {
+   "value": [
+    -90.0,
+    75.0
+   ],
+   "source": "structure",
+   "note": ""
+  },
+  "spacer_od": {
+   "value": 18.0,
+   "source": "structure",
+   "note": ""
+  },
+  "spacer_id": {
+   "value": 12.5,
+   "source": "structure",
+   "note": ""
+  }
+ },
+ "disc": {
+  "bore_rear": {
+   "value": 57.2,
+   "source": "structure",
+   "note": "sits on the centering of the hub"
+  },
+  "bore_front": {
+   "value": 62.0,
+   "source": "structure",
+   "note": ""
+  }
+ },
+ "blade_hub": {
+  "plate_t": {
+   "value": 6.0,
+   "source": "structure",
+   "note": ""
+  },
+  "arm_w": {
+   "value": 75.0,
+   "source": "structure",
+   "note": ""
+  },
+  "arm_r": {
+   "value": 158.0,
+   "source": "structure",
+   "note": ""
+  },
+  "core_r": {
+   "value": 80.0,
+   "source": "structure",
+   "note": ""
+  },
+  "bore": {
+   "value": 62.0,
+   "source": "structure",
+   "note": ""
+  },
+  "stud_hole": {
+   "value": 12.5,
+   "source": "structure",
+   "note": ""
+  },
+  "bolts": {
+   "value": [
+    [
+     79.5,
+     22.0
+    ],
+    [
+     79.5,
+     -22.0
+    ]
+   ],
+   "source": "structure",
+   "note": "M10 through the plates and the anchor block: radius, distance beside the blade axis"
+  },
+  "bolt_hole": {
+   "value": 10.5,
+   "source": "assumed",
+   "note": ""
+  },
+  "sleeve": {
+   "value": [
+    35.0,
+    2.0,
+    98.0,
+    158.0
+   ],
+   "source": "structure",
+   "note": "square steel tube, wall, from radius, to radius"
+  },
+  "sleeve_bolts": {
+   "value": [
+    [
+     107.0,
+     24.0
+    ],
+    [
+     107.0,
+     -24.0
+    ],
+    [
+     148.0,
+     24.0
+    ],
+    [
+     148.0,
+     -24.0
+    ]
+   ],
+   "source": "structure",
+   "note": "M8 beside the sleeve, only 15 N m"
+  },
+  "sleeve_hole": {
+   "value": 8.5,
+   "source": "assumed",
+   "note": ""
+  },
+  "block": {
+   "value": [
+    35.0,
+    64.0,
+    62.0,
+    97.0
+   ],
+   "source": "structure",
+   "note": "square steel bar, length across the blade axis, from radius, to radius"
+  }
+ },
+ "spar": {
+  "tubes": {
+   "value": [
+    [
+     30.0,
+     27.0,
+     98.0,
+     340.0
+    ],
+    [
+     25.0,
+     22.0,
+     98.0,
+     545.0
+    ],
+    [
+     20.0,
+     17.0,
+     98.0,
+     725.0
+    ],
+    [
+     15.0,
+     12.0,
+     325.0,
+     865.0
+    ],
+    [
+     10.0,
+     0.0,
+     500.0,
+     1030.0
+    ]
+   ],
+   "source": "structure",
+   "note": "carbon: outer, inner diameter, from radius, to radius; the last one is a solid rod"
+  },
+  "root_stud": {
+   "value": [
+    16.0,
+    62.0,
+    240.0
+   ],
+   "source": "structure",
+   "note": "threaded rod M16, class 8.8, 30 mm in the anchor block, glued in the 20 x 17 tube"
+  },
+  "profile": {
+   "value": [
+    1.1,
+    340.0,
+    400.0
+   ],
+   "source": "structure",
+   "note": "blade 1.1 times thicker up to the first radius, normal from the second radius on"
+  }
+ },
+ "stator": {
+  "stud_n": {
+   "value": 6,
+   "source": "structure",
+   "note": ""
+  },
+  "stud_r": {
+   "value": 178.0,
+   "source": "structure",
+   "note": ""
+  },
+  "stud_d": {
+   "value": 8.0,
+   "source": "structure",
+   "note": "M8 stainless"
+  },
+  "stud_a0": {
+   "value": 0.0,
+   "source": "assumed",
+   "note": "first stud at the top, so that no stud meets the frame"
+  },
+  "sleeve_od": {
+   "value": 12.0,
+   "source": "structure",
+   "note": ""
+  },
+  "sleeve_id": {
+   "value": 8.4,
+   "source": "structure",
+   "note": ""
+  },
+  "plate_x": {
+   "value": 62.0,
+   "source": "structure",
+   "note": "back of the stator plate"
+  },
+  "plate_t": {
+   "value": 6.0,
+   "source": "structure",
+   "note": ""
+  },
+  "plate_od": {
+   "value": 390.0,
+   "source": "structure",
+   "note": ""
+  },
+  "bar_hole": {
+   "value": 40.5,
+   "source": "structure",
+   "note": ""
+  },
+  "angle": {
+   "value": [
+    60.0,
+    6.0
+   ],
+   "source": "structure",
+   "note": "steel angle, equal legs"
+  },
+  "angle_len": {
+   "value": 60.0,
+   "source": "assumed",
+   "note": "structure file: 80; the flat part of the web is only high enough for 60"
+  }
+ },
+ "frame": {
+  "t": {
+   "value": 8.0,
+   "source": "structure",
+   "note": ""
+  },
+  "bend_r": {
+   "value": 8.0,
+   "source": "structure",
+   "note": "inner radius"
+  },
+  "web_y": {
+   "value": [
+    -28.0,
+    -20.0
+   ],
+   "source": "structure",
+   "note": "H frame"
+  },
+  "web_x": {
+   "value": [
+    -115.0,
+    62.0
+   ],
+   "source": "structure",
+   "note": ""
+  },
+  "half_z": {
+   "value": 133.0,
+   "source": "structure",
+   "note": ""
+  },
+  "flange_y": {
+   "value": -240.0,
+   "source": "structure",
+   "note": ""
+  },
+  "yaw_hole": {
+   "value": 86.2,
+   "source": "structure",
+   "note": ""
+  },
+  "rear_to": {
+   "value": [
+    -203.0,
+    -231.0
+   ],
+   "source": "structure",
+   "note": ""
+  },
+  "rear_z": {
+   "value": 120.0,
+   "source": "structure",
+   "note": ""
+  },
+  "clamp_x": {
+   "value": [
+    -65.0,
+    45.0
+   ],
+   "source": "structure",
+   "note": ""
+  },
+  "clamp_shift": {
+   "value": -14.0,
+   "source": "assumed",
+   "note": "structure file: 45; moved to 31, otherwise the 60 mm wide bar cuts into the stator plate"
+  },
+  "clamp_z": {
+   "value": 32.0,
+   "source": "structure",
+   "note": ""
+  },
+  "counter": {
+   "value": [
+    60.0,
+    100.0,
+    20.0
+   ],
+   "source": "structure",
+   "note": "flat bars on both sides"
+  }
+ },
+ "yaw": {
+  "mast_od": {
+   "value": 76.1,
+   "source": "structure",
+   "note": "76.1 x 3.6"
+  },
+  "mast_id": {
+   "value": 68.9,
+   "source": "structure",
+   "note": ""
+  },
+  "mast_top_z": {
+   "value": 165.0,
+   "source": "structure",
+   "note": ""
+  },
+  "bush": {
+   "value": [
+    76.7,
+    86.0,
+    102.0,
+    3.0,
+    11.0
+   ],
+   "source": "structure",
+   "note": "inner, outer, flange diameter, flange thickness, total length"
+  },
+  "washer_t": {
+   "value": 3.0,
+   "source": "structure",
+   "note": "POM"
+  },
+  "clamp_w": {
+   "value": 28.0,
+   "source": "assumed",
+   "note": "pipe clamp for a tube of 76.1 mm, measure the real one"
+  },
+  "clamp_t": {
+   "value": 6.0,
+   "source": "assumed",
+   "note": ""
+  },
+  "clamp_pitch": {
+   "value": 114.0,
+   "source": "assumed",
+   "note": ""
+  },
+  "stop": {
+   "value": [
+    10.0,
+    90.0,
+    3.0,
+    92.0
+   ],
+   "source": "assumed",
+   "note": "threaded rod M10 with thin nuts through the mast top and a steel ring (thickness, outer diameter) stop lifting. The structure file has a second pipe clamp here, but its ears hit the stator plate when the head turns"
+  }
+ },
+ "tail": {
+  "point": {
+   "value": [
+    -251.0,
+    -139.0,
+    0.0
+   ],
+   "source": "structure",
+   "note": "H frame"
+  },
+  "axis": {
+   "value": [
+    -0.0746,
+    -0.1756,
+    0.9816
+   ],
+   "source": "structure",
+   "note": "11 degrees off vertical"
+  },
+  "rest_dir": {
+   "value": [
+    -0.906,
+    -0.423
+   ],
+   "source": "structure",
+   "note": ""
+  },
+  "travel": {
+   "value": 112.0,
+   "source": "structure",
+   "note": "from rest until the second rubber is touched"
+  },
+  "travel_steel": {
+   "value": [
+    -5.0,
+    117.0
+   ],
+   "source": "structure",
+   "note": "steel stops"
+  },
+  "pin_front": {
+   "value": 80.0,
+   "source": "structure",
+   "note": "pin in front of the outer face of the rear flange"
+  },
+  "ears": {
+   "value": [
+    76.0,
+    8.0
+   ],
+   "source": "structure",
+   "note": "free width, thickness"
+  },
+  "pin": {
+   "value": [
+    20.0,
+    130.0
+   ],
+   "source": "structure",
+   "note": ""
+  },
+  "plate": {
+   "value": [
+    100.0,
+    300.0,
+    6.0
+   ],
+   "source": "structure",
+   "note": ""
+  },
+  "bush_od": {
+   "value": 23.0,
+   "source": "structure",
+   "note": ""
+  },
+  "boom": {
+   "value": [
+    60.0,
+    54.0,
+    30.0,
+    1690.0
+   ],
+   "source": "structure",
+   "note": "aluminum: outer, inner diameter, start behind the pin, length"
+  },
+  "vane": {
+   "value": [
+    500.0,
+    1000.0,
+    3.0,
+    1500.0
+   ],
+   "source": "structure",
+   "note": "length, height, thickness, center from the pin"
+  },
+  "angle": {
+   "value": [
+    25.0,
+    3.0,
+    970.0
+   ],
+   "source": "structure",
+   "note": ""
+  },
+  "angle_x": {
+   "value": [
+    1350.0,
+    1650.0
+   ],
+   "source": "structure",
+   "note": ""
+  },
+  "stop": {
+   "value": [
+    16.0,
+    30.0,
+    100.0
+   ],
+   "source": "structure",
+   "note": "bolt, steel tube, distance from the pin"
+  },
+  "rubber": {
+   "value": [
+    70.0,
+    60.0,
+    150.0
+   ],
+   "source": "structure",
+   "note": "rubber buffer: diameter, length, distance from the pin along the boom"
+  }
+ },
+ "deflection": {
+  "tip": {
+   "value": 69.0,
+   "source": "structure",
+   "note": "blade tip toward the mast, worst case"
+  },
+  "tip_running": {
+   "value": 8.5,
+   "source": "structure",
+   "note": ""
+  }
+ }
+}

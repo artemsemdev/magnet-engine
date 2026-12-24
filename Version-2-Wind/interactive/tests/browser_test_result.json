@@ -1,0 +1,654 @@
+{
+ "page": "Wind-Generator.html",
+ "date": "2026-12-24 17:44",
+ "browser": "Chrome",
+ "passed": 129,
+ "failed": 0,
+ "checks": [
+  {
+   "name": "answer: cost, gain, payback of the data files",
+   "passed": true,
+   "info": "A wind generator with 3D printed blades charges an Anker battery. The battery su"
+  },
+  {
+   "name": "answer: not built, magnets give no energy, solar first",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "answer: link to version 1 leads to a file",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "film: player when the file exists, a short text when not",
+   "passed": true,
+   "info": "film is there"
+  },
+  {
+   "name": "calculator equals the simulation at 3.0 m/s",
+   "passed": true,
+   "info": "160.0 and 160 kWh"
+  },
+  {
+   "name": "calculator: payback at 3.0 m/s as in the parts list",
+   "passed": true,
+   "info": "203.5 and 203.5 years"
+  },
+  {
+   "name": "calculator equals the simulation at 3.5 m/s",
+   "passed": true,
+   "info": "261.7 and 262 kWh"
+  },
+  {
+   "name": "calculator: payback at 3.5 m/s as in the parts list",
+   "passed": true,
+   "info": "82.3 and 82.2 years"
+  },
+  {
+   "name": "calculator equals the simulation at 4.0 m/s",
+   "passed": true,
+   "info": "368.8 and 369 kWh"
+  },
+  {
+   "name": "calculator: payback at 4.0 m/s as in the parts list",
+   "passed": true,
+   "info": "50.6 and 50.6 years"
+  },
+  {
+   "name": "calculator equals the simulation at 4.5 m/s",
+   "passed": true,
+   "info": "474.0 and 474 kWh"
+  },
+  {
+   "name": "calculator: payback at 4.5 m/s as in the parts list",
+   "passed": true,
+   "info": "36.7 and 36.7 years"
+  },
+  {
+   "name": "calculator equals the simulation at 5.0 m/s",
+   "passed": true,
+   "info": "571.6 and 572 kWh"
+  },
+  {
+   "name": "calculator: payback at 5.0 m/s as in the parts list",
+   "passed": true,
+   "info": "29.3 and 29.2 years"
+  },
+  {
+   "name": "calculator equals the simulation at 5.5 m/s",
+   "passed": true,
+   "info": "658.7 and 659 kWh"
+  },
+  {
+   "name": "calculator: payback at 5.5 m/s as in the parts list",
+   "passed": true,
+   "info": "24.8 and 24.8 years"
+  },
+  {
+   "name": "calculator equals the simulation at 6.0 m/s",
+   "passed": true,
+   "info": "733.9 and 734 kWh"
+  },
+  {
+   "name": "calculator: payback at 6.0 m/s as in the parts list",
+   "passed": true,
+   "info": "21.9 and 21.9 years"
+  },
+  {
+   "name": "calculator: hedges and houses take energy",
+   "passed": true,
+   "info": "[474, 413, 303]"
+  },
+  {
+   "name": "calculator: little wind never pays back",
+   "passed": true,
+   "info": "None"
+  },
+  {
+   "name": "calculator: slider changes the text",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "power, speed and push at 3 m/s as in the power curve",
+   "passed": true,
+   "info": "8.4 W, 173 rpm"
+  },
+  {
+   "name": "power, speed and push at 4 m/s as in the power curve",
+   "passed": true,
+   "info": "44.0 W, 178 rpm"
+  },
+  {
+   "name": "power, speed and push at 5 m/s as in the power curve",
+   "passed": true,
+   "info": "98.5 W, 185 rpm"
+  },
+  {
+   "name": "power, speed and push at 6 m/s as in the power curve",
+   "passed": true,
+   "info": "158.2 W, 194 rpm"
+  },
+  {
+   "name": "power, speed and push at 7 m/s as in the power curve",
+   "passed": true,
+   "info": "217.2 W, 202 rpm"
+  },
+  {
+   "name": "power, speed and push at 8 m/s as in the power curve",
+   "passed": true,
+   "info": "278.1 W, 210 rpm"
+  },
+  {
+   "name": "power, speed and push at 10 m/s as in the power curve",
+   "passed": true,
+   "info": "294.2 W, 212 rpm"
+  },
+  {
+   "name": "power, speed and push at 15 m/s as in the power curve",
+   "passed": true,
+   "info": "179.2 W, 196 rpm"
+  },
+  {
+   "name": "power, speed and push at 20 m/s as in the power curve",
+   "passed": true,
+   "info": "150.2 W, 192 rpm"
+  },
+  {
+   "name": "power, speed and push at 25 m/s as in the power curve",
+   "passed": true,
+   "info": "162.1 W, 194 rpm"
+  },
+  {
+   "name": "rotor turned away as in the storm curve",
+   "passed": true,
+   "info": "17 winds, largest difference 0.000 degrees"
+  },
+  {
+   "name": "no wind: nothing from the generator, the battery supplies the house",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "batteries full, no demand: all goes to the dump load",
+   "passed": true,
+   "info": "278"
+  },
+  {
+   "name": "brake closed: no power, the rotor creeps",
+   "passed": true,
+   "info": "7"
+  },
+  {
+   "name": "power cut: only the backup socket, mains 0",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "energy balance in 8,568 states",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "system: light and good wind, energy flows to the Anker, rotor turns",
+   "passed": true,
+   "info": "['backup', 'backup_2', 'backup_3', 'to_meter', 'house_circuits', 'line', 'converter', 'input', 'generator']"
+  },
+  {
+   "name": "system: storm turns rotor and tail to the calculated angles",
+   "passed": true,
+   "info": "80 and 104 degrees"
+  },
+  {
+   "name": "system: full batteries send the energy to the heater",
+   "passed": true,
+   "info": "['generator', 'dump']"
+  },
+  {
+   "name": "system: power cut, backup only",
+   "passed": true,
+   "info": "['backup', 'backup_2', 'backup_3', 'line', 'converter', 'input', 'generator']"
+  },
+  {
+   "name": "system: no wind, the rotor stands still",
+   "passed": true,
+   "info": "No wind. The rotor stands still.The Anker battery supplies t"
+  },
+  {
+   "name": "system: click on a name explains the part",
+   "passed": true,
+   "info": "11"
+  },
+  {
+   "name": "generator: turns at 8 m/s, values of the power curve",
+   "passed": true,
+   "info": "36322 pixels changed"
+  },
+  {
+   "name": "generator: stands still without wind, 0 W",
+   "passed": true,
+   "info": "0 pixels changed"
+  },
+  {
+   "name": "generator: exploded view",
+   "passed": true,
+   "info": "1"
+  },
+  {
+   "name": "generator: storm view has the calculated angle",
+   "passed": true,
+   "info": "84 degrees, tail 108"
+  },
+  {
+   "name": "generator: 32 magnets, 12 coils, 3 blades",
+   "passed": true,
+   "info": "[32, 12, 3]"
+  },
+  {
+   "name": "generator: every part that the CAD puts on the machine is in the model",
+   "passed": true,
+   "info": "102"
+  },
+  {
+   "name": "generator: click on a part shows name, material, weight",
+   "passed": true,
+   "info": "Frame, bent from 8 mm steel"
+  },
+  {
+   "name": "generator: the mouse turns the view",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "map: all regions equal regions.csv",
+   "passed": true,
+   "info": "47 regions"
+  },
+  {
+   "name": "map: best region with wind, gain, payback, verdict",
+   "passed": true,
+   "info": "Fehmarn  Schleswig-Holstein, 233 km\u00b2. Middle of the region; in brackets the windiest tenth"
+  },
+  {
+   "name": "map: town search",
+   "passed": true,
+   "info": "Husum  Middle of the town area, Nordfriesland  Good wind, only with the stronger"
+  },
+  {
+   "name": "map: wind rose of the nearest station",
+   "passed": true,
+   "info": "Strucklahnungsh\u00f6rn"
+  },
+  {
+   "name": "map: click on the map",
+   "passed": true,
+   "info": "G\u00f6ttingen  The square kilometer that you clicked  Too little wind for this machi"
+  },
+  {
+   "name": "map: the wind goes to the calculator",
+   "passed": true,
+   "info": "3.1"
+  },
+  {
+   "name": "proof: every numbered proof is there",
+   "passed": true,
+   "info": "['1', '2', '3', '4', '5', '6', '7', '8']"
+  },
+  {
+   "name": "proof: charts are drawn",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "schematic: zoom and back",
+   "passed": true,
+   "info": "[1224, 856.8]"
+  },
+  {
+   "name": "parts: sorting by price",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "parts: groups and total add up",
+   "passed": true,
+   "info": "4640.42"
+  },
+  {
+   "name": "tests: complete and unchecked",
+   "passed": true,
+   "info": "15"
+  },
+  {
+   "name": "tests: a mark survives a reload",
+   "passed": true,
+   "info": "Before you buy the generator 1 of 3 passed"
+  },
+  {
+   "name": "no broken words, no em dash",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "no promise that it pays off",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "[TEST] is never used as evidence",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "no private path in the page",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "page is below 15 MB",
+   "passed": true,
+   "info": "4.96 MB"
+  },
+  {
+   "name": "no console message, no request",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1440x900: page is ready",
+   "passed": true,
+   "info": "0.64 s"
+  },
+  {
+   "name": "1440x900: both 3D views run",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "1440x900: 3D views follow the window",
+   "passed": true,
+   "info": "[True, True]"
+  },
+  {
+   "name": "1440x900: nothing is wider than the window at the start",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "1440x900: all buttons, sliders and regions were used",
+   "passed": true,
+   "info": "76 buttons, 21 slider positions, 47 regions"
+  },
+  {
+   "name": "1440x900: nothing is wider than the window with everything open",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1440x900: no console message",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1440x900: no network request",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1024x768: page is ready",
+   "passed": true,
+   "info": "0.62 s"
+  },
+  {
+   "name": "1024x768: both 3D views run",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "1024x768: 3D views follow the window",
+   "passed": true,
+   "info": "[True, True]"
+  },
+  {
+   "name": "1024x768: nothing is wider than the window at the start",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "1024x768: all buttons, sliders and regions were used",
+   "passed": true,
+   "info": "77 buttons, 21 slider positions, 47 regions"
+  },
+  {
+   "name": "1024x768: nothing is wider than the window with everything open",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1024x768: no console message",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1024x768: no network request",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "390x844: page is ready",
+   "passed": true,
+   "info": "0.6 s"
+  },
+  {
+   "name": "390x844: both 3D views run",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "390x844: 3D views follow the window",
+   "passed": true,
+   "info": "[True, True]"
+  },
+  {
+   "name": "390x844: nothing is wider than the window at the start",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "390x844: all buttons, sliders and regions were used",
+   "passed": true,
+   "info": "70 buttons, 21 slider positions, 47 regions"
+  },
+  {
+   "name": "390x844: nothing is wider than the window with everything open",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "390x844: no console message",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "390x844: no network request",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "start page: first place, 1440: two cards, nothing too wide, pictures there",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "start page: first place, 1440: fits on one screen",
+   "passed": true,
+   "info": "900"
+  },
+  {
+   "name": "start page: first place, 1024: two cards, nothing too wide, pictures there",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "start page: first place, 1024: fits on one screen",
+   "passed": true,
+   "info": "768"
+  },
+  {
+   "name": "start page: first place, 390: two cards, nothing too wide, pictures there",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "start page: first place: links lead to files",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "start page: first place: #film leads to Magnetic-Generator.html#film",
+   "passed": true,
+   "info": "Magnetic-Generator.html#film"
+  },
+  {
+   "name": "start page: first place: #system leads to Magnetic-Generator.html#system",
+   "passed": true,
+   "info": "Magnetic-Generator.html#system"
+  },
+  {
+   "name": "start page: first place: #generator leads to Magnetic-Generator.html#generator",
+   "passed": true,
+   "info": "Magnetic-Generator.html#generator"
+  },
+  {
+   "name": "start page: first place: #calculator leads to Magnetic-Generator.html#calculator",
+   "passed": true,
+   "info": "Magnetic-Generator.html#calculator"
+  },
+  {
+   "name": "start page: first place: #wind leads to Wind-Generator.html#generator",
+   "passed": true,
+   "info": "Wind-Generator.html#generator"
+  },
+  {
+   "name": "start page: first place: #wind-film leads to Wind-Generator.html#film",
+   "passed": true,
+   "info": "Wind-Generator.html#film"
+  },
+  {
+   "name": "start page: first place: #wind-where leads to Wind-Generator.html#where",
+   "passed": true,
+   "info": "Wind-Generator.html#where"
+  },
+  {
+   "name": "start page: first place: #other leads to #other",
+   "passed": true,
+   "info": "start.html#other"
+  },
+  {
+   "name": "start page: root, 1440: two cards, nothing too wide, pictures there",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "start page: root, 1440: fits on one screen",
+   "passed": true,
+   "info": "900"
+  },
+  {
+   "name": "start page: root, 1440: no console message",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "start page: root, 1024: two cards, nothing too wide, pictures there",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "start page: root, 1024: fits on one screen",
+   "passed": true,
+   "info": "768"
+  },
+  {
+   "name": "start page: root, 1024: no console message",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "start page: root, 390: two cards, nothing too wide, pictures there",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "start page: root, 390: no console message",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "start page: root: links lead to files",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "start page: root: #film leads to Magnetic-Generator.html#film",
+   "passed": true,
+   "info": "Magnetic-Generator.html#film"
+  },
+  {
+   "name": "start page: root: #system leads to Magnetic-Generator.html#system",
+   "passed": true,
+   "info": "Magnetic-Generator.html#system"
+  },
+  {
+   "name": "start page: root: #generator leads to Magnetic-Generator.html#generator",
+   "passed": true,
+   "info": "Magnetic-Generator.html#generator"
+  },
+  {
+   "name": "start page: root: #calculator leads to Magnetic-Generator.html#calculator",
+   "passed": true,
+   "info": "Magnetic-Generator.html#calculator"
+  },
+  {
+   "name": "start page: root: #wind leads to Wind-Generator.html#generator",
+   "passed": true,
+   "info": "Wind-Generator.html#generator"
+  },
+  {
+   "name": "start page: root: #wind-film leads to Wind-Generator.html#film",
+   "passed": true,
+   "info": "Wind-Generator.html#film"
+  },
+  {
+   "name": "start page: root: #wind-where leads to Wind-Generator.html#where",
+   "passed": true,
+   "info": "Wind-Generator.html#where"
+  },
+  {
+   "name": "start page: root: #other leads to #other",
+   "passed": true,
+   "info": "index.html#other"
+  },
+  {
+   "name": "start page: numbers of both cards equal the data files",
+   "passed": true,
+   "info": "[100, 158.24]"
+  },
+  {
+   "name": "start page: says that nothing is built",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "build: runs",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "build: the page is up to date with the project files",
+   "passed": true,
+   "info": ""
+  }
+ ]
+}

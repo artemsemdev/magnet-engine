@@ -1,0 +1,16 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "en-us-milo",
+ "style": "American English narrator of a short, witty explainer film. Natural General American pronunciation. Confident, playful and curious, like a friend who has found something surprising, with dry humor and energy, never shouting, never an advertising voice. Brisk pace. A short dramatic pause before each punch line and between paragraphs. Keep one recognizable voice and clear endings. Read the transcript verbatim, including its ending.",
+ "scenes": [
+  ["hook", "Some wind rotors on the internet promise ninety percent efficiency. Physics stops at fifty-nine."],
+  ["contest", "So we put sixteen rotors into a simulation, with twenty years of real German wind. Our pick is not the pretty one. Three slender blades."],
+  ["print", "You print them at home, piece by piece, and slide them onto a carbon tube."],
+  ["generator", "They turn thirty-two magnets past twelve copper coils. A small battery catches every gust, and the big one runs the house."],
+  ["storm", "Then, the storm comes. The tail folds the rotor out of the wind. And if everything else fails, the generator stops itself. Even without power."],
+  ["map", "Where is the wind strong enough? We checked fifty-eight million hours of measured wind. Open land in the far north: yes. Your garden in Munich? Keep your money."],
+  ["winter", "Its best season is winter. Exactly when your solar panels are asleep."],
+  ["proof", "Nobody has built it yet. But every number comes with its proof. Check us."],
+  ["end", "Water, or wind. Pick your version."]
+ ]
+}

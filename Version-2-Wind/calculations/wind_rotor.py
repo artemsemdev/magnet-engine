@@ -4,9 +4,9 @@ wind_rotor.py [diameter] [design tip speed ratio]   writes rotor.json: blade tab
 import json, os, sys, warnings
 import numpy as np
 warnings.filterwarnings("ignore"); H = os.path.dirname(os.path.abspath(__file__)); RHO, NU = 1.225, 1.46e-5
-AL = np.arange(-6., 30.1, .5); RE = np.array([3e4, 6e4, 1e5, 1.6e5, 2.5e5, 4e5]); TC = np.linspace(0, 1, 5)                       # TC: 0 = SG6040, 1 = SG6043
+AL = np.arange(-6., 90.1, .5); RE = np.array([3e4, 6e4, 1e5, 1.6e5, 2.5e5, 4e5]); TC = np.linspace(0, 1, 5)                       # TC: 0 = SG6040, 1 = SG6043
 def polars():
-    """lift and drag tables [blend, Reynolds number, angle]; beyond the model range flat plate values are mixed in"""
+    """lift and drag tables [blend, Reynolds number, angle]; beyond 14 degrees the values of a flat plate are mixed in, above 22 degrees only these"""
     f = os.path.join(H, "polars.npz")
     if os.path.exists(f): z = np.load(f); return z["cl"], z["cd"]
     import aerosandbox as asb, neuralfoil as nf

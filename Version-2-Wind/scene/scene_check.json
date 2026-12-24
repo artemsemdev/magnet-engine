@@ -1,0 +1,43 @@
+{
+ "result": "pass",
+ "parts": 605,
+ "largest_place_error_mm": 0.0002,
+ "joints": {
+  "wind_generator": "mast_place < Wind generator < Energy system",
+  "mast": "wind_generator < mast_place < Wind generator",
+  "head": "wind_generator < mast_place < Wind generator",
+  "rotor_axis": "head < wind_generator < mast_place",
+  "rotor": "rotor_axis < head < wind_generator",
+  "tail_hinge": "head < wind_generator < mast_place",
+  "tail": "tail_hinge < head < wind_generator"
+ },
+ "anchors": [
+  "battery",
+  "battery_front",
+  "box",
+  "buffer",
+  "cable",
+  "converter",
+  "generator",
+  "guy_block",
+  "guy_rope",
+  "heater",
+  "house",
+  "house_socket",
+  "mast",
+  "meter",
+  "modules",
+  "refrigerator",
+  "rotor",
+  "tail"
+ ],
+ "hub_height_m": 8.5,
+ "distance_mast_house_m": 20.8,
+ "scale_not_1": [],
+ "missing_material": [],
+ "glb_nodes": 1362,
+ "glb_triangles": 599565,
+ "glb_MB": 5.94,
+ "blend_MB": 4.8,
+ "private_path_in_glb": false
+}

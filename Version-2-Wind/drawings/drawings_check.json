@@ -1,0 +1,99 @@
+{
+ "about": "Checks of the laser files by cad/drawings.py. [CALC], nothing has been cut.",
+ "files": {
+  "rotor_disc_rear": {
+   "contours": 31,
+   "size_mm": [
+    300.0,
+    300.0
+   ],
+   "smallest_web_mm": 2.5,
+   "area_times_thickness_against_solid_pct": 0.0
+  },
+  "rotor_disc_front": {
+   "contours": 39,
+   "size_mm": [
+    300.0,
+    300.0
+   ],
+   "smallest_web_mm": 2.5,
+   "area_times_thickness_against_solid_pct": 0.0
+  },
+  "blade_plate": {
+   "contours": 27,
+   "size_mm": [
+    303.8,
+    265.8
+   ],
+   "smallest_web_mm": 5.8,
+   "area_times_thickness_against_solid_pct": -0.01
+  },
+  "stator_plate": {
+   "contours": 25,
+   "size_mm": [
+    390.0,
+    390.0
+   ],
+   "smallest_web_mm": 4.1,
+   "area_times_thickness_against_solid_pct": 0.01
+  },
+  "tail_plate": {
+   "contours": 8,
+   "size_mm": [
+    300.0,
+    100.0
+   ],
+   "smallest_web_mm": 6.8,
+   "area_times_thickness_against_solid_pct": 0.0
+  },
+  "bar_clamp": {
+   "contours": 3,
+   "size_mm": [
+    60.0,
+    100.0
+   ],
+   "smallest_web_mm": 11.2,
+   "area_times_thickness_against_solid_pct": 0.0
+  },
+  "lift_ring": {
+   "contours": 2,
+   "size_mm": [
+    92.0,
+    92.0
+   ],
+   "smallest_web_mm": 7.6,
+   "area_times_thickness_against_solid_pct": 0.0
+  },
+  "ballast_disc": {
+   "contours": 2,
+   "size_mm": [
+    70.0,
+    70.0
+   ],
+   "smallest_web_mm": 30.7,
+   "area_times_thickness_against_solid_pct": 0.0
+  },
+  "frame_flat": {
+   "contours": 20,
+   "size_mm": [
+    396.7,
+    677.7
+   ],
+   "smallest_web_mm": 9.6,
+   "area_times_thickness_against_solid_pct": 0.04,
+   "check": "area compared with K = 0.5, where the flat area must match the volume",
+   "k_factor_of_the_file": 0.42
+  },
+  "hinge_bracket_flat": {
+   "contours": 19,
+   "size_mm": [
+    462.4,
+    300.9
+   ],
+   "smallest_web_mm": 5.3,
+   "area_times_thickness_against_solid_pct": 0.14,
+   "check": "area compared with K = 0.5, where the flat area must match the volume",
+   "k_factor_of_the_file": 0.42
+  }
+ }
+}

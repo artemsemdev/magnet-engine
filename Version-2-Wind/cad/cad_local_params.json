@@ -1,0 +1,484 @@
+{
+ "about": "Sizes that only the CAD needs, in mm. Everything else comes from design_params.json and structure_sizes.json.",
+ "blade": {
+  "chord_axis": {
+   "value": 0.3,
+   "note": "share of the chord where the spar runs; the axis sits in the middle of the profile thickness"
+  },
+  "te_thickness": {
+   "value": 1.0,
+   "note": "trailing edge, two lines of a 0.4 mm nozzle; the profile is opened like a wedge toward the edge"
+  },
+  "tip_round": {
+   "value": 42.0,
+   "note": "the last part of the blade is rounded like an ellipse"
+  },
+  "tip_scale": {
+   "value": 0.25,
+   "note": "chord share of the last section"
+  },
+  "glue_gap": {
+   "value": 0.25,
+   "note": "gap around the spar on the radius, filled with epoxy"
+  },
+  "wall_min": {
+   "value": 1.2,
+   "note": "smallest wall between spar channel and blade surface"
+  },
+  "pin_d": {
+   "value": 4.0,
+   "note": "alignment pin, glass fiber or stainless steel rod"
+  },
+  "pin_hole": {
+   "value": 4.25,
+   "note": ""
+  },
+  "pin_depth": {
+   "value": 20.5,
+   "note": "in each segment"
+  },
+  "pin_len": {
+   "value": 40.0,
+   "note": ""
+  },
+  "pin_front": {
+   "value": 0.115,
+   "note": "share of the chord"
+  },
+  "pin_rear": {
+   "value": 0.6,
+   "note": "share of the chord"
+  },
+  "lip_out": {
+   "value": 1.8,
+   "note": "tongue starts this far inside the surface"
+  },
+  "lip_w": {
+   "value": 2.2,
+   "note": "tongue width"
+  },
+  "lip_h": {
+   "value": 5.0,
+   "note": "tongue height, on the outer end of a segment"
+  },
+  "lip_gap": {
+   "value": 0.2,
+   "note": "glue gap at the tongue"
+  },
+  "vent_d": {
+   "value": 2.6,
+   "note": "glue holes on the wind side, fit a syringe"
+  },
+  "drain_d": {
+   "value": 3.2,
+   "note": "duct from the end of the spar to the tip"
+  },
+  "root_chamfer": {
+   "value": 60.0,
+   "note": "corner of the trailing edge at the root cut at 45 degrees, so that the blade stays clear of the stator"
+  }
+ },
+ "holder": {
+  "r_in": {
+   "value": 82.0,
+   "note": ""
+  },
+  "r_out": {
+   "value": 149.0,
+   "note": "a full ring of 298 mm does not fit the bed of 256 mm; a half ring needs 254 mm and leaves no room for a brim, so the ring is split in 4 equal quarters"
+  },
+  "t": {
+   "value": 8.0,
+   "note": "2 mm lower than the magnets, so the magnet face stays the first thing that comes near the stator"
+  },
+  "pocket_fit": {
+   "value": 0.25,
+   "note": "added to the width and the length of the magnet"
+  },
+  "screw_r": {
+   "value": 129.0,
+   "note": ""
+  },
+  "screw_a0": {
+   "value": 22.5,
+   "note": "8 screws M4 countersunk per disc, every 45 degrees"
+  },
+  "joint_gap": {
+   "value": 0.15,
+   "note": ""
+  }
+ },
+ "disc": {
+  "vent_r": {
+   "value": 75.0,
+   "note": ""
+  },
+  "vent_d": {
+   "value": 9.0,
+   "note": "16 holes for cooling air, just outside the hub flange"
+  },
+  "index_d": {
+   "value": 3.0,
+   "note": "mark at 0 degrees; not needed for the poles, only to bring the discs back in the same place after balancing"
+  },
+  "index_r": {
+   "value": 146.0,
+   "note": ""
+  },
+  "jack_r": {
+   "value": 50.0,
+   "note": ""
+  },
+  "jack_a0": {
+   "value": 22.5,
+   "note": "4 jack holes; the disc is turned over for the other side, so every jack screw ends on full steel"
+  },
+  "jack_hole": {
+   "value": 9.0,
+   "note": "M8"
+  },
+  "plate_screw_a0": {
+   "value": 0.0,
+   "note": "4 screws M4 for the jack plate"
+  },
+  "m4": {
+   "value": 4.5,
+   "note": ""
+  }
+ },
+ "stator": {
+  "bore_r": {
+   "value": 70.0,
+   "note": "free space for sleeves and air"
+  },
+  "pocket_gap": {
+   "value": 0.3,
+   "note": ""
+  },
+  "island_drop": {
+   "value": 0.6,
+   "note": "islands and coil cores end below the resin surface"
+  },
+  "channel_r": {
+   "value": 172.0,
+   "note": "cable channel from the coil ends to this radius"
+  },
+  "channel_depth": {
+   "value": 6.5,
+   "note": ""
+  },
+  "key_r": {
+   "value": 183.5,
+   "note": ""
+  },
+  "key_w0": {
+   "value": 9.0,
+   "note": ""
+  },
+  "key_w1": {
+   "value": 13.0,
+   "note": ""
+  },
+  "key_l": {
+   "value": 7.0,
+   "note": ""
+  },
+  "key_gap": {
+   "value": 0.15,
+   "note": ""
+  },
+  "exit_w": {
+   "value": 16.0,
+   "note": "cable outlet toward the back"
+  },
+  "sensor_r": {
+   "value": 150.5,
+   "note": ""
+  },
+  "sensor_d": {
+   "value": 6.5,
+   "note": "two pockets, each touches two coils"
+  },
+  "exit_a": {
+   "value": 20.0,
+   "note": "degrees beside the stud, toward the mast"
+  },
+  "exit_r": {
+   "value": 181.0,
+   "note": ""
+  },
+  "nut_depth": {
+   "value": 6.0,
+   "note": "the front nuts sit in pockets, flush with the stator, because the blades pass close by"
+  },
+  "nut_d": {
+   "value": 17.4,
+   "note": ""
+  },
+  "boss_r": {
+   "value": 10.6,
+   "note": ""
+  },
+  "exit_screw": {
+   "value": 16.0,
+   "note": "two holes M4 beside the cable outlet"
+  }
+ },
+ "former": {
+  "cheek": {
+   "value": 6.0,
+   "note": ""
+  },
+  "cheek_over": {
+   "value": 4.0,
+   "note": ""
+  },
+  "height_add": {
+   "value": 0.1,
+   "note": ""
+  }
+ },
+ "tools": {
+  "gauge": {
+   "value": [
+    1.2,
+    1.5,
+    1.8
+   ],
+   "note": ""
+  },
+  "jig_t": {
+   "value": 8.0,
+   "note": ""
+  },
+  "jig_r": {
+   "value": 92.0,
+   "note": ""
+  },
+  "jig_pilot": {
+   "value": 4.2,
+   "note": ""
+  },
+  "jack_plate_t": {
+   "value": 8.0,
+   "note": ""
+  }
+ },
+ "dome": {
+  "r": {
+   "value": 124.0,
+   "note": ""
+  },
+  "wall": {
+   "value": 2.4,
+   "note": ""
+  },
+  "skirt": {
+   "value": 20.0,
+   "note": "straight part"
+  },
+  "nose_r": {
+   "value": 16.0,
+   "note": ""
+  },
+  "screw_r": {
+   "value": 112.0,
+   "note": "3 screws M5 in threads cut into the front blade plate, core hole 4.2"
+  }
+ },
+ "plate": {
+  "core_r": {
+   "value": 112.0,
+   "note": ""
+  },
+  "ring_r": {
+   "value": 162.0,
+   "note": ""
+  },
+  "spoke_w": {
+   "value": 30.0,
+   "note": ""
+  },
+  "cable_hole": {
+   "value": 19.0,
+   "note": "hole for the cable in the stator plate"
+  }
+ },
+ "cover": {
+  "gap": {
+   "value": 0.6,
+   "note": "free space around stator and stator plate"
+  },
+  "wall": {
+   "value": 2.4,
+   "note": ""
+  },
+  "lap": {
+   "value": 9.0,
+   "note": ""
+  },
+  "screw_in": {
+   "value": 9.0,
+   "note": "M5 screws this far inside the edge of the stator plate"
+  }
+ },
+ "angle": {
+  "z": {
+   "value": 83.0,
+   "note": "middle of the two steel angles above and below the rotor axis"
+  },
+  "pitch": {
+   "value": 28.0,
+   "note": ""
+  },
+  "hole": {
+   "value": 35.0,
+   "note": "M8, from the corner"
+  }
+ },
+ "frame": {
+  "relief_x": {
+   "value": -100.0,
+   "note": "top and bottom flange end here, free space for the rear bend"
+  },
+  "rear_z": {
+   "value": 117.0,
+   "note": "rear flange ends where the bends of the other flanges start"
+  },
+  "front_gap": {
+   "value": 0.5,
+   "note": "front edge of the frame is cut parallel to the stator plate"
+  },
+  "k": {
+   "value": 0.42,
+   "note": "neutral axis for the flat pattern, ask the bending shop"
+  },
+  "grip": {
+   "value": [
+    30.0,
+    -62.0,
+    39.6
+   ],
+   "note": "strain relief on the top flange, H frame: x, y, height of the cable above the flange"
+  }
+ },
+ "bracket": {
+  "bolt_y": {
+   "value": 45.0,
+   "note": ""
+  },
+  "bolt_z": {
+   "value": 16.0,
+   "note": ""
+  },
+  "web_y": {
+   "value": [
+    -86.0,
+    84.0
+   ],
+   "note": ""
+  },
+  "ear_r": {
+   "value": 24.0,
+   "note": "steel around pin and stops"
+  },
+  "block": {
+   "value": [
+    40.0,
+    26.0
+   ],
+   "note": "square steel bar that carries the rubber buffer, half size of the ear around it"
+  },
+  "block_screw": {
+   "value": 11.0,
+   "note": "two screws M8 at each end of the bar, distance from its middle"
+  }
+ },
+ "tail": {
+  "plate_front": {
+   "value": 30.0,
+   "note": "plate length on the other side of the pin"
+  },
+  "nose": {
+   "value": 24.0,
+   "note": "half width at the front end"
+  },
+  "beside": {
+   "value": [
+    [
+     114.0,
+     38.0
+    ],
+    [
+     254.0,
+     38.0
+    ]
+   ],
+   "note": "bolts beside the boom"
+  },
+  "through": {
+   "value": [
+    160.0,
+    215.0
+   ],
+   "note": ""
+  },
+  "saddle": {
+   "value": 6.0,
+   "note": ""
+  },
+  "corner": {
+   "value": 60.0,
+   "note": ""
+  },
+  "ubolt_x": {
+   "value": [
+    1350.0,
+    1450.0,
+    1550.0,
+    1650.0
+   ],
+   "note": ""
+  },
+  "ballast_x": {
+   "value": 1700.0,
+   "note": "cross hole 8.4 for the ballast discs"
+  }
+ },
+ "hood": {
+  "r": {
+   "value": 51.5,
+   "note": "inside, round part over the mast: the stop rod turns inside it"
+  },
+  "nose_y": {
+   "value": -88.0,
+   "note": "inside end of the narrow part for the cable, H frame"
+  },
+  "nose_x": {
+   "value": 29.0,
+   "note": "half inner width of the narrow part"
+  },
+  "h": {
+   "value": 100.0,
+   "note": ""
+  },
+  "wall": {
+   "value": 2.4,
+   "note": ""
+  },
+  "slot": {
+   "value": [
+    -8.5,
+    14.0,
+    40.0
+   ],
+   "note": "cable opening: x, half width, height of the middle"
+  }
+ },
+ "cable": {
+  "d": {
+   "value": 13.5,
+   "note": "rubber cable 4 x 4 mm2, measure it"
+  }
+ }
+}

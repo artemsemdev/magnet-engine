@@ -1,0 +1,48 @@
+region,state,km2,elevation_m,wind,wind_best_tenth,gain_kwh,gain_best_tenth_kwh,saves_eur,saves_best_tenth_eur,payback_years,payback_best_tenth_years,rule,verdict,share_recommended,share_possible_or_better,storm_share,stations,stations_measured,stations_map
+Fehmarn,Schleswig-Holstein,233,3,5.3,6.4,620,785,205,259,27,20,"free outside of towns, up to 15 m",recommended,0.948,0.996,0.0,1,6.1,6.0
+North Frisian mainland,Schleswig-Holstein,1261,5,4.8,5.0,518,564,171,186,33,30,"free outside of towns, up to 15 m",recommended,0.793,0.992,0.0,1,4.7,4.7
+Schleswig-Flensburg,Schleswig-Holstein,2072,21,4.7,4.9,500,538,165,178,34,31,"free outside of towns, up to 15 m",recommended,0.727,0.981,0.0,4,4.2,4.3
+Dithmarschen,Schleswig-Holstein,1131,2,4.5,4.7,459,515,151,170,38,33,"free outside of towns, up to 15 m","possible, recommended in the windiest places",0.41,0.982,0.0,0,,
+Rügen and Hiddensee,Mecklenburg-Western Pomerania,1282,6,4.5,5.2,458,598,151,197,38,28,permit needed in residential and mixed areas,"possible, recommended in the windiest places",0.456,0.975,0.0,2,5.0,5.2
+"Aurich, Wittmund, Friesland, Emden",Lower Saxony,2134,2,4.4,4.9,443,539,146,178,40,31,free in village and mixed areas and outside of towns,"possible, recommended in the windiest places",0.331,0.952,0.0,2,4.2,4.4
+Leer district,Lower Saxony,1074,1,4.4,4.8,439,520,145,172,40,33,free in village and mixed areas and outside of towns,"possible, recommended in the windiest places",0.351,0.973,0.0,0,,
+Rendsburg-Eckernförde with Kiel,Schleswig-Holstein,2404,17,4.3,4.6,428,489,141,161,42,35,"free outside of towns, up to 15 m","possible, recommended in the windiest places",0.219,0.945,0.0,2,3.9,3.9
+Cuxhaven,Lower Saxony,1710,3,4.2,4.4,403,443,133,146,45,40,free in village and mixed areas and outside of towns,possible,0.002,0.955,0.0,1,4.6,4.6
+Ammerland and Wesermarsch,Lower Saxony,1352,2,4.2,4.3,400,427,132,141,46,42,free in village and mixed areas and outside of towns,possible,0.001,0.946,0.0,1,4.2,4.2
+Plön and East Holstein,Schleswig-Holstein,2392,31,4.1,4.6,387,479,128,158,48,36,"free outside of towns, up to 15 m","possible, recommended in the windiest places",0.105,0.94,0.0,3,4.3,4.8
+Steinburg and Pinneberg,Schleswig-Holstein,1720,6,4.1,4.3,383,437,126,144,48,41,"free outside of towns, up to 15 m",possible,0.026,0.873,0.0,2,3.1,4.0
+Stralsund and Darß,Mecklenburg-Western Pomerania,2304,11,4.1,4.6,380,491,125,162,49,35,permit needed in residential and mixed areas,"possible, recommended in the windiest places",0.122,0.874,0.0,2,4.8,4.7
+Stade and the lower Elbe,Lower Saxony,1179,6,4.0,4.3,364,423,120,140,51,42,free in village and mixed areas and outside of towns,possible,0.014,0.898,0.0,1,4.7,4.3
+Greifswald and Usedom,Mecklenburg-Western Pomerania,4092,11,4.0,4.3,364,421,120,139,52,43,permit needed in residential and mixed areas,possible,0.021,0.782,0.0,3,4.6,4.2
+Emsland and Bentheim,Lower Saxony,3909,21,3.9,4.2,344,407,113,134,56,45,free in village and mixed areas and outside of towns,possible,0.0,0.799,0.0,3,3.0,3.4
+Cloppenburg and Vechta,Lower Saxony,2199,32,3.9,4.2,343,402,113,133,56,45,free in village and mixed areas and outside of towns,possible,0.0,0.852,0.0,1,3.9,4.3
+Coast from Wismar to Rostock,Mecklenburg-Western Pomerania,5907,37,3.9,4.1,339,386,112,128,57,48,permit needed in residential and mixed areas,possible,0.034,0.85,0.0,5,4.5,4.1
+Uckermark,Brandenburg,2987,56,3.8,4.1,323,378,107,125,over 60,49,"free, not in pure residential areas",possible,0.0,0.652,0.0,2,3.8,3.8
+Rhön,Bavaria,907,595,3.8,4.6,305,463,101,153,over 60,38,free up to 15 m,"possible, recommended in the windiest places",0.143,0.686,0.0,0,,
+Sauerland,North Rhine-Westphalia,2004,524,3.7,4.4,298,422,98,139,over 60,42,permit needed in residential and mixed areas,possible,0.063,0.643,0.0,2,4.4,4.2
+Eifel,Rhineland-Palatinate,3165,491,3.7,4.3,290,416,96,137,over 60,43,permit needed,possible,0.051,0.626,0.0,3,3.6,4.1
+Mecklenburg Lake District,Mecklenburg-Western Pomerania,5584,65,3.7,4.0,301,371,99,122,over 60,50,permit needed in residential and mixed areas,possible,0.001,0.623,0.0,4,3.7,3.6
+Münsterland,North Rhine-Westphalia,5932,58,3.6,3.9,288,342,95,113,over 60,56,permit needed in residential and mixed areas,possible,0.0,0.642,0.0,2,3.2,3.7
+Westerwald,Rhineland-Palatinate,803,462,3.6,4.2,272,381,90,126,over 60,48,permit needed,possible,0.026,0.568,0.0,1,3.4,3.4
+Ore Mountains,Saxony,1866,613,3.6,4.3,265,403,87,133,over 60,45,"free, not in pure residential areas",possible,0.05,0.53,0.0,1,2.8,3.8
+Hunsrück,Rhineland-Palatinate,1912,463,3.5,4.0,263,359,87,118,over 60,53,permit needed,possible,0.001,0.517,0.0,2,4.0,3.8
+Lower Rhine,North Rhine-Westphalia,4126,35,3.5,3.8,262,333,87,110,over 60,58,permit needed in residential and mixed areas,only in the windiest open places,0.0,0.428,0.0,1,2.7,3.7
+Vogelsberg,Hesse,758,454,3.4,4.0,247,349,82,115,over 60,54,"free, not in pure residential areas",only in the windiest open places,0.021,0.433,0.0,2,4.2,4.2
+Soest Börde and Paderborn,North Rhine-Westphalia,2625,176,3.4,3.7,245,309,81,102,over 60,over 60,permit needed in residential and mixed areas,only in the windiest open places,0.0,0.33,0.0,3,3.6,3.4
+Bavarian Forest,Bavaria,1966,617,3.2,3.8,199,308,66,102,over 60,over 60,free up to 15 m,only in the windiest open places,0.002,0.252,0.0,1,1.9,2.7
+Altmark,Saxony-Anhalt,4626,37,3.2,3.4,210,255,69,84,over 60,over 60,permit needed,not recommended,0.0,0.017,0.0,2,3.0,2.9
+Hannover and Hildesheim,Lower Saxony,3922,69,3.2,3.5,209,261,69,86,over 60,over 60,free in village and mixed areas and outside of towns,not recommended,0.0,0.043,0.0,3,3.5,3.1
+Swabian Jura,Baden-Wuerttemberg,2670,720,3.1,3.9,186,321,61,106,over 60,over 60,free,only in the windiest open places,0.004,0.267,0.0,2,3.4,4.0
+Magdeburger Börde,Saxony-Anhalt,2565,88,3.1,3.3,195,231,64,76,over 60,over 60,permit needed,not recommended,0.0,0.012,0.0,2,3.3,3.1
+Upper Lusatia,Saxony,4622,177,3.1,3.6,189,281,63,93,over 60,over 60,"free, not in pure residential areas",only in the windiest open places,0.0,0.146,0.0,3,3.0,3.2
+Thuringian Basin,Thuringia,3457,227,3.0,3.3,171,224,57,74,over 60,over 60,"free, not in pure residential areas",not recommended,0.0,0.011,0.0,2,3.7,2.9
+Leipzig lowland,Saxony,3990,128,2.9,3.2,165,217,54,72,over 60,over 60,"free, not in pure residential areas",not recommended,0.0,0.004,0.0,1,3.4,2.9
+Saarland,Saarland,2513,296,2.9,3.5,162,259,53,85,over 60,over 60,free up to 15 m,not recommended,0.0,0.088,0.0,4,4.0,3.6
+Alpine foreland,Bavaria,8034,620,2.7,3.2,120,206,39,68,never,over 60,free up to 15 m,not recommended,0.0,0.022,0.0,9,2.4,2.8
+Fläming,Brandenburg,2496,106,2.6,3.2,118,209,39,69,never,over 60,"free, not in pure residential areas",not recommended,0.0,0.002,0.0,3,3.1,3.0
+Franconian Basin,Bavaria,5771,388,2.6,3.0,114,178,38,59,never,over 60,free up to 15 m,not recommended,0.0,0.001,0.0,5,2.8,2.7
+Munich and the Danube lowland,Bavaria,7467,465,2.5,2.8,94,133,31,44,never,never,free up to 15 m,not recommended,0.0,0.009,0.0,4,2.6,2.4
+Upper Rhine valley,Baden-Wuerttemberg,5775,123,2.5,2.9,95,157,31,52,never,never,free,not recommended,0.0,0.0,0.0,5,2.9,2.4
+North Sea islands,Schleswig-Holstein,726,1,7.0,7.3,860,890,284,294,18,18,"free outside of towns, up to 15 m","storm limit, not recommended",0.0,0.0,1.0,5,7.2,6.9
+"North Sea shore, first 5 km",Schleswig-Holstein,2329,1,5.6,6.8,675,837,223,276,24,19,"free outside of towns, up to 15 m","good wind, only with the stronger mast",0.0,0.0,1.0,4,5.6,5.7
+Low mountain tops above 800 m,Baden-Wuerttemberg,3818,884,3.8,4.7,292,468,96,155,over 60,37,free,"storm limit, not recommended",0.0,0.0,1.0,10,5.7,5.3

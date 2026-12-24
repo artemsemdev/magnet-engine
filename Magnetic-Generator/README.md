@@ -1,8 +1,45 @@
-# Version 1: water. Project files
+# Version 1: water
 
-What the project is, what it gives and what it costs: [front page](../README.md). The wind version: [Version 2](../Version-2-Wind/README.md). This page is for people who want to check, change or rebuild something.
+[![Film of the water version, 72 seconds](11-Animations/film-cover.jpg)](https://artemsemdev.github.io/magnet-engine/#film)
+
+*Click the picture for the film, 72 seconds with sound, and the 3D model. Or open [the video alone](https://artemsemdev.github.io/magnet-engine/Magnetic-Generator/11-Animations/magnet-engine-film.mp4).*
+
+A stream turns 32 magnets past copper coils: 100 watts, day and night. Together with solar modules it charges the Anker battery that supplies the house. No stream, but open and windy land? See [version 2: wind](../Version-2-Wind/README.md).
 
 **Nothing has been built or tested.** Labels in all documents: `[CALC]` formula, `[SIM]` script that was run, `ESTIMATE` assumption, `UNVERIFIED` not confirmed.
+
+## How it works
+
+1. **Sun.** Four solar modules make electricity during the day.
+2. **Water.** A stream turns a small wheel. The wheel turns 32 magnets past 12 copper coils. That makes 100 watts, day and night, except in hard frost and low water.
+3. **Battery.** Both charge one battery, the Anker SOLIX Solarbank 4 E5000 Pro. You buy it ready-made.
+4. **House.** The battery feeds the house, the public power grid adds what is missing. If the grid fails, a backup socket keeps the most important devices running.
+
+**Can the magnets run it alone?** No. In every full turn they take back exactly the energy they gave. Something has to turn the shaft, and here it is water. [Read why](01-Research/01-physics-and-hypothesis.md)
+
+## Turn it yourself
+
+Click a picture. It opens in the browser, nothing to install.
+
+| [**The whole system**](https://artemsemdev.github.io/magnet-engine/#system) | [**The magnet generator**](https://artemsemdev.github.io/magnet-engine/#generator) |
+|---|---|
+| [![The whole system in 3D](11-Animations/3d-system.gif)](https://artemsemdev.github.io/magnet-engine/#system) | [![The magnet generator in 3D](11-Animations/3d-generator.gif)](https://artemsemdev.github.io/magnet-engine/#generator) |
+| Turn it, switch the sun off, cut the power, see where the energy goes | Cut it open, pull it apart, look at the magnets and the coils |
+
+## What it gives and what it costs
+
+For a house that uses 3,500 kWh a year. Prices are from Germany, December 2026; the [parts list](13-Bill-of-Materials/bom-anker.md) marks estimates.
+
+| | Stage 1: battery and sun | Stage 2: add the magnet generator |
+|---|---|---|
+| You need | a normal grid connection | a stream: 11 m of drop, 2.2 liters per second, usually a permit |
+| Parts | 2,795 EUR | 2,004 EUR more |
+| Electricity in a year | 1,297 kWh | 506 kWh more |
+| Share of what the house uses | 37 % | 52 % together |
+| Pays for itself in | 7 to 8 years | 14 to 17 years |
+| Your work in a year | about 1 hour | 4 to 8 hours more |
+
+**No stream?** Build stage 1 only, or look at [wind](../Version-2-Wind/README.md). **No grid connection?** Then this system is not enough.
 
 ## Folders
 

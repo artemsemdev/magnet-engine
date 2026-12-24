@@ -1,0 +1,42 @@
+{
+ "A": {
+  "tip_speed_ratio": 4.5,
+  "betz": 0.593,
+  "ideal_with_swirl": 0.567,
+  "ideal_three_blades": 0.518,
+  "model_without_drag": 0.481,
+  "model": 0.431,
+  "used_in_the_energy_model": 0.366
+ },
+ "B": {
+  "power_from_torque_W": 257.8,
+  "thrust_times_speed_in_the_rotor_plane_W": 340.1,
+  "share": 0.758
+ },
+ "C": {
+  "7": {
+   "tip_speed_ratio": 5.42,
+   "measured": 0.3696,
+   "model": 0.3563,
+   "difference_pct": -4
+  },
+  "10": {
+   "tip_speed_ratio": 3.79,
+   "measured": 0.2094,
+   "model": 0.2517,
+   "difference_pct": 20
+  },
+  "13": {
+   "tip_speed_ratio": 2.92,
+   "measured": 0.094,
+   "model": 0.1275,
+   "difference_pct": 36
+  },
+  "15": {
+   "tip_speed_ratio": 2.53,
+   "measured": 0.0544,
+   "model": 0.0762,
+   "difference_pct": 40
+  }
+ }
+}

@@ -1,0 +1,3421 @@
+{
+ "evidence": "[CALC] and [SIM]; nothing built or tested",
+ "wind_class": {
+  "standard": "IEC 61400-2, special class S: gust of wind zone 4 on the mainland, 45 m/s; the 10 minute mean is the gust / 1.4; stronger than class IV (42 m/s), weaker than class III (52.5 m/s)",
+  "V_ref": 32.0,
+  "V_ave": 7.0,
+  "V_design": 9.799999999999999,
+  "V_e50": 45.0,
+  "I15": 0.18,
+  "gust_pressure_Pa": 1240,
+  "germany": "gust speed that belongs to the pressure of DIN EN 1991-1-4/NA up to 10 m height, m/s",
+  "zones": {
+   "zone 1 inland": 28.3,
+   "zone 2 inland": 32.2,
+   "zone 3 inland": 35.8,
+   "zone 4 inland": 39.0,
+   "zone 4 coast": 44.7,
+   "North Sea islands": 47.3
+  }
+ },
+ "blade": {
+  "mass_outside_the_hub_kg": 1.329,
+  "center_of_gravity_radius_mm": 542,
+  "inertia_kgm2": 0.491,
+  "mass_in_the_hub_kg": 0.896,
+  "side_area_m2": 0.171,
+  "rotor_inertia_with_generator_kgm2": 1.641,
+  "load_cases": {
+   "running at 8.5 m/s": {
+    "root_moment_Nm": 30.5,
+    "root_shear_N": 45.4,
+    "centrifugal_N": 440,
+    "stress_MPa": 27.6,
+    "at_radius_mm": 875,
+    "printed_shell_MPa": 1.0,
+    "tip_deflection_mm": 8.5
+   },
+   "gust 15 m/s from the front, charging, tail has not moved": {
+    "root_moment_Nm": 27.8,
+    "root_shear_N": 49.8,
+    "centrifugal_N": 335,
+    "stress_MPa": 20.1,
+    "at_radius_mm": 875,
+    "printed_shell_MPa": 0.7,
+    "tip_deflection_mm": 6.9
+   },
+   "15 m/s from the front, no load, full speed, tail blocked (upper bound)": {
+    "root_moment_Nm": 184.6,
+    "root_shear_N": 252.5,
+    "centrifugal_N": 10934,
+    "stress_MPa": 238.0,
+    "at_radius_mm": 875,
+    "printed_shell_MPa": 11.4,
+    "tip_deflection_mm": 25.2
+   },
+   "simulation, normal and storm, charging": {
+    "root_moment_Nm": 338.9,
+    "root_shear_N": 600.0,
+    "centrifugal_N": 750,
+    "stress_MPa": 230.8,
+    "at_radius_mm": 875,
+    "printed_shell_MPa": 7.9,
+    "tip_deflection_mm": 79.4
+   },
+   "simulation, brake closed": {
+    "root_moment_Nm": 182.2,
+    "root_shear_N": 316.9,
+    "centrifugal_N": 47,
+    "stress_MPa": 127.3,
+    "at_radius_mm": 875,
+    "printed_shell_MPa": 4.3,
+    "tip_deflection_mm": 47.6
+   },
+   "simulation, lost load": {
+    "root_moment_Nm": 246.9,
+    "root_shear_N": 456.0,
+    "centrifugal_N": 4124,
+    "stress_MPa": 171.1,
+    "at_radius_mm": 345,
+    "printed_shell_MPa": 6.3,
+    "tip_deflection_mm": 39.0
+   },
+   "simulation, storm and lost load together": {
+    "root_moment_Nm": 546.0,
+    "root_shear_N": 1002.0,
+    "centrifugal_N": 7301,
+    "stress_MPa": 373.0,
+    "at_radius_mm": 345,
+    "printed_shell_MPa": 13.5,
+    "tip_deflection_mm": 67.9
+   },
+   "IEC case B, yawing at the largest yaw rate": {
+    "root_moment_Nm": 101.1,
+    "root_shear_N": 188.2,
+    "centrifugal_N": 440,
+    "stress_MPa": 65.7,
+    "at_radius_mm": 345,
+    "printed_shell_MPa": 2.1,
+    "tip_deflection_mm": 23.3
+   },
+   "IEC case C, yaw error": {
+    "root_moment_Nm": 80.4,
+    "root_shear_N": 116.8,
+    "centrifugal_N": 440,
+    "stress_MPa": 75.1,
+    "at_radius_mm": 875,
+    "printed_shell_MPa": 2.8,
+    "tip_deflection_mm": 23.3
+   },
+   "IEC case H, standing still in the 45 m/s gust": {
+    "root_moment_Nm": 147.5,
+    "root_shear_N": 318.3,
+    "centrifugal_N": 0,
+    "stress_MPa": 89.3,
+    "at_radius_mm": 345,
+    "printed_shell_MPa": 2.7,
+    "tip_deflection_mm": 33.6
+   }
+  },
+  "frequencies_Hz_by_rpm": {
+   "0": [
+    23.0,
+    68.4,
+    144.1
+   ],
+   "150": [
+    23.3,
+    68.7,
+    144.5
+   ],
+   "250": [
+    23.7,
+    69.3,
+    145.1
+   ],
+   "300": [
+    24.0,
+    69.6,
+    145.5
+   ],
+   "400": [
+    24.7,
+    70.6,
+    146.6
+   ],
+   "700": [
+    27.9,
+    75.1,
+    151.5
+   ],
+   "1000": [
+    32.0,
+    81.4,
+    158.8
+   ]
+  },
+  "highest_steady_charging_speed_rpm": 235,
+  "blade_frequency_equals_3_per_turn_at_rpm": 520,
+  "blade_frequency_equals_1_per_turn_at_rpm": null,
+  "IEC_yaw_rate_rad_s": 2.97,
+  "torque_at_8_5_m_s_Nm": 24.4,
+  "rpm_at_8_5_m_s": 236,
+  "rpm_at_15_m_s_no_load_from_the_front": 1177,
+  "tip": {
+   "distance_to_mast_unloaded_mm": 269,
+   "largest_deflection_mm": 79.4,
+   "case": "simulation, normal and storm, charging",
+   "distance_left_mm": 189
+  },
+  "proof_load": {
+   "hang_kg": 61,
+   "at_radius_mm": 800,
+   "root_moment_Nm": 385,
+   "stress_MPa": 254,
+   "note": "1.1 times the largest load in a storm with working brake and load; do it once with every blade before the first start"
+  },
+  "design_speed_rpm": 1200,
+  "centrifugal_force_N": {
+   "300": 808,
+   "663": 3946,
+   "962": 8301,
+   "1200": 12928
+  }
+ },
+ "furling_curves": {
+  "expected": {
+   "charging": {
+    "wind_m_s": [
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     8.5,
+     9.0,
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     16.0,
+     18.0,
+     20.0,
+     25.0,
+     32.0,
+     38.0,
+     45.0
+    ],
+    "yaw_deg": [
+     6.8,
+     13.2,
+     12.7,
+     13.4,
+     14.8,
+     18.0,
+     21.0,
+     23.5,
+     26.5,
+     29.1,
+     31.8,
+     35.0,
+     39.2,
+     47.3,
+     63.6,
+     77.7,
+     83.6,
+     87.4,
+     87.4,
+     87.4
+    ],
+    "rpm": [
+     174.0,
+     180.0,
+     189.0,
+     199.0,
+     211.0,
+     222.0,
+     224.0,
+     226.0,
+     230.0,
+     231.0,
+     230.0,
+     229.0,
+     232.0,
+     234.0,
+     219.0,
+     187.0,
+     177.0,
+     149.0,
+     168.0,
+     174.0
+    ],
+    "thrust_N": [
+     27.0,
+     41.0,
+     58.0,
+     76.0,
+     92.0,
+     107.0,
+     109.0,
+     110.0,
+     116.0,
+     118.0,
+     119.0,
+     121.0,
+     127.0,
+     136.0,
+     123.0,
+     62.0,
+     43.0,
+     27.0,
+     38.0,
+     54.0
+    ],
+    "shaft_torque_Nm": [
+     0.9,
+     3.3,
+     6.7,
+     10.9,
+     15.3,
+     19.4,
+     20.2,
+     20.9,
+     22.3,
+     22.5,
+     22.4,
+     21.8,
+     23.1,
+     23.7,
+     18.3,
+     6.1,
+     2.2,
+     0.0,
+     0.0,
+     0.9
+    ],
+    "shaft_power_W": [
+     16.0,
+     62.0,
+     133.0,
+     228.0,
+     337.0,
+     452.0,
+     474.0,
+     496.0,
+     538.0,
+     543.0,
+     540.0,
+     522.0,
+     563.0,
+     581.0,
+     418.0,
+     118.0,
+     41.0,
+     0.0,
+     0.0,
+     17.0
+    ]
+   },
+   "no load": {
+    "wind_m_s": [
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     8.5,
+     9.0,
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     16.0,
+     18.0,
+     20.0,
+     25.0,
+     32.0,
+     38.0,
+     45.0
+    ],
+    "yaw_deg": [
+     7.0,
+     14.8,
+     17.4,
+     24.4,
+     34.8,
+     48.1,
+     59.0,
+     67.3,
+     73.6,
+     76.3,
+     78.0,
+     79.0,
+     79.8,
+     81.6,
+     83.2,
+     84.0,
+     85.9,
+     87.4,
+     87.4,
+     87.4
+    ],
+    "rpm": [
+     198.0,
+     291.0,
+     379.0,
+     462.0,
+     533.0,
+     564.0,
+     517.0,
+     445.0,
+     391.0,
+     360.0,
+     343.0,
+     329.0,
+     316.0,
+     314.0,
+     288.0,
+     258.0,
+     210.0,
+     149.0,
+     168.0,
+     202.0
+    ],
+    "thrust_N": [
+     28.0,
+     49.0,
+     76.0,
+     104.0,
+     125.0,
+     129.0,
+     111.0,
+     92.0,
+     71.0,
+     60.0,
+     54.0,
+     50.0,
+     47.0,
+     44.0,
+     38.0,
+     34.0,
+     28.0,
+     27.0,
+     38.0,
+     53.0
+    ],
+    "shaft_torque_Nm": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shaft_power_W": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "tail turns late": {
+   "charging": {
+    "wind_m_s": [
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     8.5,
+     9.0,
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     16.0,
+     18.0,
+     20.0,
+     25.0,
+     32.0,
+     38.0,
+     45.0
+    ],
+    "yaw_deg": [
+     6.3,
+     12.3,
+     11.9,
+     11.8,
+     12.3,
+     15.1,
+     18.0,
+     20.6,
+     24.2,
+     27.4,
+     30.9,
+     34.5,
+     38.8,
+     46.5,
+     58.9,
+     73.3,
+     81.4,
+     87.3,
+     87.4,
+     87.4
+    ],
+    "rpm": [
+     174.0,
+     180.0,
+     189.0,
+     200.0,
+     212.0,
+     224.0,
+     227.0,
+     230.0,
+     235.0,
+     232.0,
+     232.0,
+     229.0,
+     232.0,
+     235.0,
+     229.0,
+     201.0,
+     182.0,
+     155.0,
+     168.0,
+     174.0
+    ],
+    "thrust_N": [
+     27.0,
+     41.0,
+     59.0,
+     77.0,
+     95.0,
+     111.0,
+     114.0,
+     117.0,
+     122.0,
+     120.0,
+     121.0,
+     121.0,
+     128.0,
+     137.0,
+     136.0,
+     96.0,
+     57.0,
+     28.0,
+     38.0,
+     55.0
+    ],
+    "shaft_torque_Nm": [
+     0.9,
+     3.3,
+     6.8,
+     11.1,
+     15.7,
+     20.1,
+     21.2,
+     22.2,
+     23.9,
+     22.9,
+     22.9,
+     21.8,
+     23.1,
+     23.9,
+     21.8,
+     11.6,
+     4.2,
+     0.0,
+     0.0,
+     1.0
+    ],
+    "shaft_power_W": [
+     16.0,
+     62.0,
+     134.0,
+     232.0,
+     348.0,
+     471.0,
+     504.0,
+     536.0,
+     588.0,
+     557.0,
+     557.0,
+     523.0,
+     562.0,
+     588.0,
+     521.0,
+     244.0,
+     81.0,
+     0.0,
+     0.0,
+     18.0
+    ]
+   },
+   "no load": {
+    "wind_m_s": [
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     8.5,
+     9.0,
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     16.0,
+     18.0,
+     20.0,
+     25.0,
+     32.0,
+     38.0,
+     45.0
+    ],
+    "yaw_deg": [
+     6.5,
+     13.5,
+     14.3,
+     17.6,
+     22.8,
+     28.4,
+     32.4,
+     35.9,
+     41.0,
+     47.7,
+     55.9,
+     65.7,
+     74.5,
+     79.0,
+     81.4,
+     83.9,
+     86.1,
+     87.4,
+     87.4,
+     87.4
+    ],
+    "rpm": [
+     198.0,
+     291.0,
+     378.0,
+     463.0,
+     545.0,
+     624.0,
+     658.0,
+     688.0,
+     748.0,
+     780.0,
+     769.0,
+     681.0,
+     537.0,
+     435.0,
+     370.0,
+     305.0,
+     209.0,
+     148.0,
+     168.0,
+     203.0
+    ],
+    "thrust_N": [
+     28.0,
+     50.0,
+     78.0,
+     111.0,
+     144.0,
+     178.0,
+     191.0,
+     203.0,
+     232.0,
+     246.0,
+     242.0,
+     206.0,
+     128.0,
+     80.0,
+     60.0,
+     40.0,
+     27.0,
+     27.0,
+     38.0,
+     53.0
+    ],
+    "shaft_torque_Nm": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shaft_power_W": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "tail turns early": {
+   "charging": {
+    "wind_m_s": [
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     8.5,
+     9.0,
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     16.0,
+     18.0,
+     20.0,
+     25.0,
+     32.0,
+     38.0,
+     45.0
+    ],
+    "yaw_deg": [
+     6.9,
+     13.5,
+     13.0,
+     14.0,
+     15.7,
+     19.0,
+     22.2,
+     24.6,
+     27.4,
+     29.8,
+     32.3,
+     35.3,
+     39.5,
+     47.7,
+     66.6,
+     78.5,
+     84.0,
+     87.4,
+     87.4,
+     87.4
+    ],
+    "rpm": [
+     174.0,
+     180.0,
+     189.0,
+     199.0,
+     210.0,
+     221.0,
+     223.0,
+     225.0,
+     229.0,
+     230.0,
+     230.0,
+     229.0,
+     232.0,
+     234.0,
+     213.0,
+     184.0,
+     176.0,
+     148.0,
+     167.0,
+     174.0
+    ],
+    "thrust_N": [
+     27.0,
+     41.0,
+     58.0,
+     75.0,
+     91.0,
+     105.0,
+     106.0,
+     108.0,
+     114.0,
+     117.0,
+     119.0,
+     121.0,
+     127.0,
+     136.0,
+     112.0,
+     56.0,
+     39.0,
+     27.0,
+     38.0,
+     54.0
+    ],
+    "shaft_torque_Nm": [
+     0.9,
+     3.3,
+     6.7,
+     10.8,
+     15.1,
+     19.1,
+     19.7,
+     20.5,
+     21.8,
+     22.3,
+     22.2,
+     21.8,
+     23.1,
+     23.6,
+     15.9,
+     5.0,
+     1.8,
+     0.0,
+     0.0,
+     0.9
+    ],
+    "shaft_power_W": [
+     16.0,
+     62.0,
+     133.0,
+     226.0,
+     333.0,
+     443.0,
+     461.0,
+     482.0,
+     523.0,
+     538.0,
+     533.0,
+     521.0,
+     564.0,
+     578.0,
+     353.0,
+     97.0,
+     32.0,
+     0.0,
+     0.0,
+     17.0
+    ]
+   },
+   "no load": {
+    "wind_m_s": [
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0,
+     8.5,
+     9.0,
+     10.0,
+     11.0,
+     12.0,
+     13.0,
+     14.0,
+     16.0,
+     18.0,
+     20.0,
+     25.0,
+     32.0,
+     38.0,
+     45.0
+    ],
+    "yaw_deg": [
+     7.3,
+     15.3,
+     18.9,
+     27.6,
+     41.1,
+     58.5,
+     68.2,
+     72.9,
+     75.5,
+     77.4,
+     78.6,
+     79.5,
+     80.3,
+     82.0,
+     83.3,
+     84.0,
+     85.9,
+     87.4,
+     87.4,
+     87.4
+    ],
+    "rpm": [
+     198.0,
+     291.0,
+     379.0,
+     460.0,
+     518.0,
+     495.0,
+     409.0,
+     356.0,
+     344.0,
+     330.0,
+     317.0,
+     306.0,
+     298.0,
+     296.0,
+     277.0,
+     252.0,
+     209.0,
+     149.0,
+     167.0,
+     202.0
+    ],
+    "thrust_N": [
+     28.0,
+     49.0,
+     76.0,
+     100.0,
+     113.0,
+     100.0,
+     79.0,
+     62.0,
+     55.0,
+     50.0,
+     46.0,
+     44.0,
+     42.0,
+     40.0,
+     36.0,
+     33.0,
+     28.0,
+     27.0,
+     38.0,
+     53.0
+    ],
+    "shaft_torque_Nm": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "shaft_power_W": [
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0,
+     0.0
+    ]
+   }
+  }
+ },
+ "furl_curve": {
+  "evidence": "[SIM] expected case; steady wind up to 8.5 m/s, above that mean power in turbulent wind (600 s each), held constant above 32 m/s",
+  "wind_m_s": [
+   0.0,
+   3.0,
+   4.0,
+   5.0,
+   6.0,
+   7.0,
+   8.0,
+   8.5,
+   9.0,
+   10.0,
+   11.0,
+   12.0,
+   13.0,
+   14.0,
+   16.0,
+   18.0,
+   20.0,
+   25.0,
+   32.0,
+   38.0,
+   45.0
+  ],
+  "effective_m_s": [
+   0.0,
+   3.0,
+   3.96,
+   4.96,
+   5.87,
+   6.74,
+   7.56,
+   7.71,
+   7.76,
+   7.82,
+   7.59,
+   7.31,
+   6.82,
+   6.34,
+   6.0,
+   5.81,
+   5.75,
+   5.95,
+   6.95,
+   6.95,
+   6.95
+  ],
+  "low_m_s": [
+   0.0,
+   3.0,
+   3.95,
+   4.95,
+   5.85,
+   6.71,
+   7.51,
+   7.62,
+   7.76,
+   8.03,
+   8.11,
+   8.09,
+   8.01,
+   8.27,
+   8.35,
+   6.87,
+   4.49,
+   3.43,
+   3.0,
+   3.0,
+   3.08
+  ],
+  "high_m_s": [
+   0.0,
+   3.0,
+   3.96,
+   4.97,
+   5.9,
+   6.83,
+   7.69,
+   7.9,
+   8.1,
+   8.41,
+   8.23,
+   8.22,
+   8.03,
+   8.26,
+   8.41,
+   8.01,
+   6.0,
+   4.25,
+   3.0,
+   3.0,
+   3.1
+  ],
+  "note": "effective_m_s = wind that gives the same shaft power to a rotor that faces the wind. low and high: steady wind, tail turns early or late"
+ },
+ "turbulent_mean": {
+  "expected": {
+   "wind_m_s": [
+    6.0,
+    8.5,
+    10.0,
+    12.0,
+    14.0,
+    17.0,
+    20.0,
+    25.0,
+    32.0
+   ],
+   "shaft_power_W": [
+    236.0,
+    389.0,
+    430.0,
+    414.0,
+    287.0,
+    224.0,
+    214.0,
+    238.0,
+    363.0
+   ],
+   "rpm": [
+    199.0,
+    216.0,
+    220.0,
+    218.0,
+    205.0,
+    198.0,
+    197.0,
+    200.0,
+    212.0
+   ],
+   "torque_rms_Nm": [
+    12.3,
+    17.6,
+    18.9,
+    18.3,
+    14.0,
+    11.8,
+    11.5,
+    12.5,
+    17.4
+   ]
+  },
+  "tail turns late": {
+   "wind_m_s": [
+    6.0,
+    8.5,
+    10.0,
+    12.0,
+    14.0,
+    17.0,
+    20.0,
+    25.0,
+    32.0
+   ],
+   "shaft_power_W": [
+    251.0,
+    417.0,
+    450.0,
+    446.0,
+    381.0,
+    279.0,
+    254.0,
+    265.0,
+    387.0
+   ],
+   "rpm": [
+    201.0,
+    218.0,
+    222.0,
+    221.0,
+    215.0,
+    204.0,
+    201.0,
+    202.0,
+    215.0
+   ],
+   "torque_rms_Nm": [
+    12.9,
+    18.6,
+    19.5,
+    19.3,
+    17.3,
+    13.9,
+    13.0,
+    13.6,
+    18.2
+   ]
+  },
+  "tail turns early": {
+   "wind_m_s": [
+    6.0,
+    8.5,
+    10.0,
+    12.0,
+    14.0,
+    17.0,
+    20.0,
+    25.0,
+    32.0
+   ],
+   "shaft_power_W": [
+    230.0,
+    380.0,
+    421.0,
+    396.0,
+    261.0,
+    213.0,
+    200.0,
+    231.0,
+    353.0
+   ],
+   "rpm": [
+    199.0,
+    215.0,
+    219.0,
+    216.0,
+    202.0,
+    197.0,
+    195.0,
+    199.0,
+    211.0
+   ],
+   "torque_rms_Nm": [
+    12.0,
+    17.3,
+    18.6,
+    17.7,
+    13.1,
+    11.4,
+    10.9,
+    12.2,
+    17.1
+   ]
+  }
+ },
+ "check_against_field_tests": {
+  "what": "same model with the tail of a tested 2.4 m machine (weight moment 55 N m, hinge 20 degrees, rest 20 degrees; offset 125 mm UNVERIFIED; generator with 0.6 ohm per phase, ESTIMATE), shaft power W at 8, 10, 12, 14 m/s",
+  "yaw moment factor 0.25 (expected)": [
+   548.0,
+   991.0,
+   1260.0,
+   1210.0
+  ],
+  "factor 1 (late)": [
+   565.0,
+   1073.0,
+   1659.0,
+   2172.0
+  ],
+  "factor 0 (early)": [
+   541.0,
+   942.0,
+   1111.0,
+   1034.0
+  ],
+  "measured": "385 W at 8 m/s, 490 W at 10 m/s, about 525 W at 12.5 m/s into the battery; with 55 to 65 % efficiency about 600 to 700, 750 to 890, 800 to 950 W at the shaft"
+ },
+ "simulated_extremes": {
+  "expected": {
+   "turbulent wind 8.5 m/s, charging": {
+    "speed_rpm": 245.7,
+    "thrust_N": 150.5,
+    "generator_torque_Nm": 27.8,
+    "yaw_rate_rad_s": 1.4,
+    "blade_root_moment_Nm": 50.5,
+    "of_it_gyroscopic_Nm": 25.5,
+    "vane_force_N": 48.2,
+    "stop_torque_Nm": 188.2,
+    "yaw_rate_x_speed": 26.0
+   },
+   "turbulent wind 8.5 m/s, no load": {
+    "speed_rpm": 549.2,
+    "thrust_N": 212.5,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 1.3,
+    "blade_root_moment_Nm": 100.4,
+    "of_it_gyroscopic_Nm": 51.0,
+    "vane_force_N": 46.5,
+    "stop_torque_Nm": 155.7,
+    "yaw_rate_x_speed": 51.9
+   },
+   "turbulent wind 12 m/s, charging": {
+    "speed_rpm": 245.2,
+    "thrust_N": 174.3,
+    "generator_torque_Nm": 27.6,
+    "yaw_rate_rad_s": 1.0,
+    "blade_root_moment_Nm": 73.7,
+    "of_it_gyroscopic_Nm": 17.3,
+    "vane_force_N": 82.6,
+    "stop_torque_Nm": 71.3,
+    "yaw_rate_x_speed": 17.6
+   },
+   "turbulent wind 12 m/s, no load": {
+    "speed_rpm": 487.8,
+    "thrust_N": 215.3,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 1.7,
+    "blade_root_moment_Nm": 102.4,
+    "of_it_gyroscopic_Nm": 62.9,
+    "vane_force_N": 82.0,
+    "stop_torque_Nm": 153.3,
+    "yaw_rate_x_speed": 64.0
+   },
+   "turbulent wind 18 m/s, charging": {
+    "speed_rpm": 257.2,
+    "thrust_N": 243.0,
+    "generator_torque_Nm": 31.7,
+    "yaw_rate_rad_s": 2.7,
+    "blade_root_moment_Nm": 120.1,
+    "of_it_gyroscopic_Nm": 51.1,
+    "vane_force_N": 134.6,
+    "stop_torque_Nm": 255.0,
+    "yaw_rate_x_speed": 52.0
+   },
+   "turbulent wind 18 m/s, no load": {
+    "speed_rpm": 589.5,
+    "thrust_N": 407.9,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 3.0,
+    "blade_root_moment_Nm": 204.0,
+    "of_it_gyroscopic_Nm": 140.2,
+    "vane_force_N": 137.3,
+    "stop_torque_Nm": 351.7,
+    "yaw_rate_x_speed": 142.7
+   },
+   "turbulent wind 25 m/s, charging": {
+    "speed_rpm": 268.8,
+    "thrust_N": 367.4,
+    "generator_torque_Nm": 35.5,
+    "yaw_rate_rad_s": 3.6,
+    "blade_root_moment_Nm": 206.0,
+    "of_it_gyroscopic_Nm": 71.4,
+    "vane_force_N": 247.2,
+    "stop_torque_Nm": 443.7,
+    "yaw_rate_x_speed": 72.7
+   },
+   "turbulent wind 25 m/s, no load": {
+    "speed_rpm": 717.1,
+    "thrust_N": 660.3,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 3.5,
+    "blade_root_moment_Nm": 402.5,
+    "of_it_gyroscopic_Nm": 209.8,
+    "vane_force_N": 237.0,
+    "stop_torque_Nm": 458.1,
+    "yaw_rate_x_speed": 213.5
+   },
+   "turbulent wind 32 m/s, charging": {
+    "speed_rpm": 301.6,
+    "thrust_N": 561.3,
+    "generator_torque_Nm": 45.8,
+    "yaw_rate_rad_s": 4.5,
+    "blade_root_moment_Nm": 310.6,
+    "of_it_gyroscopic_Nm": 97.3,
+    "vane_force_N": 358.8,
+    "stop_torque_Nm": 551.6,
+    "yaw_rate_x_speed": 99.1
+   },
+   "turbulent wind 32 m/s, no load": {
+    "speed_rpm": 834.3,
+    "thrust_N": 862.5,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 4.2,
+    "blade_root_moment_Nm": 501.4,
+    "of_it_gyroscopic_Nm": 298.4,
+    "vane_force_N": 411.4,
+    "stop_torque_Nm": 604.3,
+    "yaw_rate_x_speed": 303.8
+   },
+   "gust 8.5 to 15 m/s in 1 s, charging": {
+    "speed_rpm": 227.9,
+    "thrust_N": 133.3,
+    "generator_torque_Nm": 21.5,
+    "yaw_rate_rad_s": 0.1,
+    "blade_root_moment_Nm": 46.3,
+    "of_it_gyroscopic_Nm": 2.0,
+    "vane_force_N": 15.4,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 2.0
+   },
+   "gust 8.5 to 15 m/s in 1 s and the load is lost": {
+    "speed_rpm": 459.7,
+    "thrust_N": 272.1,
+    "generator_torque_Nm": 20.5,
+    "yaw_rate_rad_s": 1.7,
+    "blade_root_moment_Nm": 146.5,
+    "of_it_gyroscopic_Nm": 79.8,
+    "vane_force_N": 25.9,
+    "stop_torque_Nm": 138.4,
+    "yaw_rate_x_speed": 81.3
+   },
+   "load is lost at 8.5 m/s": {
+    "speed_rpm": 577.5,
+    "thrust_N": 153.1,
+    "generator_torque_Nm": 20.5,
+    "yaw_rate_rad_s": 0.2,
+    "blade_root_moment_Nm": 49.9,
+    "of_it_gyroscopic_Nm": 9.0,
+    "vane_force_N": 11.4,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 9.1
+   },
+   "storm front 8 to 32 m/s in 5 s, charging": {
+    "speed_rpm": 237.5,
+    "thrust_N": 198.7,
+    "generator_torque_Nm": 24.9,
+    "yaw_rate_rad_s": 1.3,
+    "blade_root_moment_Nm": 111.4,
+    "of_it_gyroscopic_Nm": 30.5,
+    "vane_force_N": 33.8,
+    "stop_torque_Nm": 137.1,
+    "yaw_rate_x_speed": 31.1
+   },
+   "storm front 8 to 32 m/s in 5 s, no load": {
+    "speed_rpm": 545.7,
+    "thrust_N": 183.1,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 0.7,
+    "blade_root_moment_Nm": 102.7,
+    "of_it_gyroscopic_Nm": 41.9,
+    "vane_force_N": 10.0,
+    "stop_torque_Nm": 5.2,
+    "yaw_rate_x_speed": 42.7
+   },
+   "gust 32 to 45 m/s in 4 s, no load": {
+    "speed_rpm": 256.1,
+    "thrust_N": 58.1,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 0.0,
+    "blade_root_moment_Nm": 54.3,
+    "of_it_gyroscopic_Nm": 0.0,
+    "vane_force_N": 10.1,
+    "stop_torque_Nm": 9.3,
+    "yaw_rate_x_speed": 0.0
+   },
+   "wind turns +49 degrees in 6 s at 8.5 m/s": {
+    "speed_rpm": 235.7,
+    "thrust_N": 132.0,
+    "generator_torque_Nm": 24.3,
+    "yaw_rate_rad_s": 0.3,
+    "blade_root_moment_Nm": 36.5,
+    "of_it_gyroscopic_Nm": 6.1,
+    "vane_force_N": 9.1,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 6.2
+   },
+   "wind turns -49 degrees in 6 s at 8.5 m/s": {
+    "speed_rpm": 226.6,
+    "thrust_N": 112.9,
+    "generator_torque_Nm": 21.0,
+    "yaw_rate_rad_s": 0.2,
+    "blade_root_moment_Nm": 29.9,
+    "of_it_gyroscopic_Nm": 3.3,
+    "vane_force_N": 10.6,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 3.3
+   },
+   "wind turns +39 degrees in 6 s at 15 m/s": {
+    "speed_rpm": 231.0,
+    "thrust_N": 133.1,
+    "generator_torque_Nm": 22.6,
+    "yaw_rate_rad_s": 0.0,
+    "blade_root_moment_Nm": 49.4,
+    "of_it_gyroscopic_Nm": 0.5,
+    "vane_force_N": 9.6,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 0.5
+   },
+   "wind turns -39 degrees in 6 s at 15 m/s": {
+    "speed_rpm": 210.5,
+    "thrust_N": 101.2,
+    "generator_torque_Nm": 15.1,
+    "yaw_rate_rad_s": 0.2,
+    "blade_root_moment_Nm": 40.6,
+    "of_it_gyroscopic_Nm": 3.6,
+    "vane_force_N": 8.6,
+    "stop_torque_Nm": 19.3,
+    "yaw_rate_x_speed": 3.7
+   },
+   "wind turns +32 degrees in 6 s at 32 m/s": {
+    "speed_rpm": 181.4,
+    "thrust_N": 65.0,
+    "generator_torque_Nm": 3.9,
+    "yaw_rate_rad_s": 0.1,
+    "blade_root_moment_Nm": 39.2,
+    "of_it_gyroscopic_Nm": 2.8,
+    "vane_force_N": 5.1,
+    "stop_torque_Nm": 1.6,
+    "yaw_rate_x_speed": 2.8
+   },
+   "wind turns -32 degrees in 6 s at 32 m/s": {
+    "speed_rpm": 166.3,
+    "thrust_N": 27.8,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 0.1,
+    "blade_root_moment_Nm": 26.0,
+    "of_it_gyroscopic_Nm": 2.0,
+    "vane_force_N": 9.6,
+    "stop_torque_Nm": 6.8,
+    "yaw_rate_x_speed": 2.1
+   },
+   "brake closed, turbulent wind 12 m/s": {
+    "speed_rpm": 24.7,
+    "thrust_N": 185.6,
+    "generator_torque_Nm": 14.6,
+    "yaw_rate_rad_s": 1.9,
+    "blade_root_moment_Nm": 32.8,
+    "of_it_gyroscopic_Nm": 3.3,
+    "vane_force_N": 77.6,
+    "stop_torque_Nm": 291.5,
+    "yaw_rate_x_speed": 3.3
+   },
+   "brake closed, turbulent wind 18 m/s": {
+    "speed_rpm": 27.7,
+    "thrust_N": 222.8,
+    "generator_torque_Nm": 16.3,
+    "yaw_rate_rad_s": 2.2,
+    "blade_root_moment_Nm": 49.5,
+    "of_it_gyroscopic_Nm": 4.9,
+    "vane_force_N": 141.1,
+    "stop_torque_Nm": 224.8,
+    "yaw_rate_x_speed": 5.0
+   },
+   "brake closed, turbulent wind 32 m/s": {
+    "speed_rpm": 70.9,
+    "thrust_N": 842.6,
+    "generator_torque_Nm": 41.3,
+    "yaw_rate_rad_s": 5.0,
+    "blade_root_moment_Nm": 181.1,
+    "of_it_gyroscopic_Nm": 36.0,
+    "vane_force_N": 368.0,
+    "stop_torque_Nm": 726.7,
+    "yaw_rate_x_speed": 36.6
+   },
+   "brake closes while running in 8.5 m/s": {
+    "speed_rpm": 225.2,
+    "thrust_N": 110.2,
+    "generator_torque_Nm": 116.8,
+    "yaw_rate_rad_s": 0.7,
+    "blade_root_moment_Nm": 29.7,
+    "of_it_gyroscopic_Nm": 2.9,
+    "vane_force_N": 11.6,
+    "stop_torque_Nm": 54.5,
+    "yaw_rate_x_speed": 2.9
+   },
+   "brake closes while running in 12 m/s": {
+    "speed_rpm": 214.2,
+    "thrust_N": 96.7,
+    "generator_torque_Nm": 112.9,
+    "yaw_rate_rad_s": 0.5,
+    "blade_root_moment_Nm": 35.1,
+    "of_it_gyroscopic_Nm": 2.5,
+    "vane_force_N": 9.0,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 2.5
+   },
+   "brake closes while running in 15 m/s": {
+    "speed_rpm": 226.8,
+    "thrust_N": 122.6,
+    "generator_torque_Nm": 116.8,
+    "yaw_rate_rad_s": 0.1,
+    "blade_root_moment_Nm": 47.8,
+    "of_it_gyroscopic_Nm": 0.6,
+    "vane_force_N": 8.6,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 0.7
+   },
+   "brake closes at full speed without load, 12 m/s": {
+    "speed_rpm": 351.5,
+    "thrust_N": 73.1,
+    "generator_torque_Nm": 142.2,
+    "yaw_rate_rad_s": 0.7,
+    "blade_root_moment_Nm": 19.2,
+    "of_it_gyroscopic_Nm": 3.4,
+    "vane_force_N": 9.4,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 3.4
+   }
+  },
+  "tail turns late": {
+   "turbulent wind 8.5 m/s, charging": {
+    "speed_rpm": 248.2,
+    "thrust_N": 153.1,
+    "generator_torque_Nm": 28.6,
+    "yaw_rate_rad_s": 1.2,
+    "blade_root_moment_Nm": 49.2,
+    "of_it_gyroscopic_Nm": 23.6,
+    "vane_force_N": 46.7,
+    "stop_torque_Nm": 165.8,
+    "yaw_rate_x_speed": 24.0
+   },
+   "turbulent wind 8.5 m/s, no load": {
+    "speed_rpm": 795.6,
+    "thrust_N": 375.7,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 1.4,
+    "blade_root_moment_Nm": 158.0,
+    "of_it_gyroscopic_Nm": 83.6,
+    "vane_force_N": 53.3,
+    "stop_torque_Nm": 164.8,
+    "yaw_rate_x_speed": 85.1
+   },
+   "turbulent wind 12 m/s, charging": {
+    "speed_rpm": 247.5,
+    "thrust_N": 173.9,
+    "generator_torque_Nm": 28.4,
+    "yaw_rate_rad_s": 0.9,
+    "blade_root_moment_Nm": 73.6,
+    "of_it_gyroscopic_Nm": 19.9,
+    "vane_force_N": 81.6,
+    "stop_torque_Nm": 94.9,
+    "yaw_rate_x_speed": 20.3
+   },
+   "turbulent wind 12 m/s, no load": {
+    "speed_rpm": 782.1,
+    "thrust_N": 398.6,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 1.4,
+    "blade_root_moment_Nm": 163.3,
+    "of_it_gyroscopic_Nm": 83.9,
+    "vane_force_N": 80.2,
+    "stop_torque_Nm": 158.6,
+    "yaw_rate_x_speed": 85.4
+   },
+   "turbulent wind 18 m/s, charging": {
+    "speed_rpm": 257.5,
+    "thrust_N": 237.6,
+    "generator_torque_Nm": 31.8,
+    "yaw_rate_rad_s": 2.3,
+    "blade_root_moment_Nm": 116.7,
+    "of_it_gyroscopic_Nm": 42.8,
+    "vane_force_N": 138.0,
+    "stop_torque_Nm": 225.2,
+    "yaw_rate_x_speed": 43.6
+   },
+   "turbulent wind 18 m/s, no load": {
+    "speed_rpm": 722.7,
+    "thrust_N": 517.6,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 2.7,
+    "blade_root_moment_Nm": 249.2,
+    "of_it_gyroscopic_Nm": 161.4,
+    "vane_force_N": 131.4,
+    "stop_torque_Nm": 323.4,
+    "yaw_rate_x_speed": 164.4
+   },
+   "turbulent wind 25 m/s, charging": {
+    "speed_rpm": 280.5,
+    "thrust_N": 387.0,
+    "generator_torque_Nm": 39.3,
+    "yaw_rate_rad_s": 3.5,
+    "blade_root_moment_Nm": 218.6,
+    "of_it_gyroscopic_Nm": 68.2,
+    "vane_force_N": 245.5,
+    "stop_torque_Nm": 427.1,
+    "yaw_rate_x_speed": 69.5
+   },
+   "turbulent wind 25 m/s, no load": {
+    "speed_rpm": 789.9,
+    "thrust_N": 770.7,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 3.4,
+    "blade_root_moment_Nm": 380.8,
+    "of_it_gyroscopic_Nm": 206.9,
+    "vane_force_N": 229.7,
+    "stop_torque_Nm": 439.3,
+    "yaw_rate_x_speed": 210.6
+   },
+   "turbulent wind 32 m/s, charging": {
+    "speed_rpm": 308.2,
+    "thrust_N": 696.5,
+    "generator_torque_Nm": 47.8,
+    "yaw_rate_rad_s": 4.5,
+    "blade_root_moment_Nm": 341.9,
+    "of_it_gyroscopic_Nm": 117.2,
+    "vane_force_N": 358.1,
+    "stop_torque_Nm": 613.2,
+    "yaw_rate_x_speed": 119.3
+   },
+   "turbulent wind 32 m/s, no load": {
+    "speed_rpm": 961.5,
+    "thrust_N": 1054.0,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 4.3,
+    "blade_root_moment_Nm": 551.0,
+    "of_it_gyroscopic_Nm": 332.0,
+    "vane_force_N": 377.9,
+    "stop_torque_Nm": 575.2,
+    "yaw_rate_x_speed": 338.0
+   },
+   "gust 8.5 to 15 m/s in 1 s, charging": {
+    "speed_rpm": 230.4,
+    "thrust_N": 137.6,
+    "generator_torque_Nm": 22.4,
+    "yaw_rate_rad_s": 0.1,
+    "blade_root_moment_Nm": 44.2,
+    "of_it_gyroscopic_Nm": 2.4,
+    "vane_force_N": 15.5,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 2.4
+   },
+   "gust 8.5 to 15 m/s in 1 s and the load is lost": {
+    "speed_rpm": 500.7,
+    "thrust_N": 299.4,
+    "generator_torque_Nm": 21.5,
+    "yaw_rate_rad_s": 1.3,
+    "blade_root_moment_Nm": 143.5,
+    "of_it_gyroscopic_Nm": 62.5,
+    "vane_force_N": 13.8,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 63.6
+   },
+   "load is lost at 8.5 m/s": {
+    "speed_rpm": 661.0,
+    "thrust_N": 196.9,
+    "generator_torque_Nm": 21.5,
+    "yaw_rate_rad_s": 0.1,
+    "blade_root_moment_Nm": 59.1,
+    "of_it_gyroscopic_Nm": 3.7,
+    "vane_force_N": 8.9,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 3.8
+   },
+   "storm front 8 to 32 m/s in 5 s, charging": {
+    "speed_rpm": 239.0,
+    "thrust_N": 202.3,
+    "generator_torque_Nm": 25.4,
+    "yaw_rate_rad_s": 1.1,
+    "blade_root_moment_Nm": 112.3,
+    "of_it_gyroscopic_Nm": 28.2,
+    "vane_force_N": 28.1,
+    "stop_torque_Nm": 109.9,
+    "yaw_rate_x_speed": 28.7
+   },
+   "storm front 8 to 32 m/s in 5 s, no load": {
+    "speed_rpm": 758.0,
+    "thrust_N": 365.7,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 0.8,
+    "blade_root_moment_Nm": 178.5,
+    "of_it_gyroscopic_Nm": 62.9,
+    "vane_force_N": 12.9,
+    "stop_torque_Nm": 48.2,
+    "yaw_rate_x_speed": 64.1
+   },
+   "gust 32 to 45 m/s in 4 s, no load": {
+    "speed_rpm": 248.3,
+    "thrust_N": 58.5,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 0.0,
+    "blade_root_moment_Nm": 54.5,
+    "of_it_gyroscopic_Nm": 0.0,
+    "vane_force_N": 9.8,
+    "stop_torque_Nm": 8.7,
+    "yaw_rate_x_speed": 0.0
+   },
+   "wind turns +49 degrees in 6 s at 8.5 m/s": {
+    "speed_rpm": 236.0,
+    "thrust_N": 132.7,
+    "generator_torque_Nm": 24.4,
+    "yaw_rate_rad_s": 0.3,
+    "blade_root_moment_Nm": 36.6,
+    "of_it_gyroscopic_Nm": 6.2,
+    "vane_force_N": 8.8,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 6.4
+   },
+   "wind turns -49 degrees in 6 s at 8.5 m/s": {
+    "speed_rpm": 228.9,
+    "thrust_N": 117.5,
+    "generator_torque_Nm": 21.9,
+    "yaw_rate_rad_s": 0.2,
+    "blade_root_moment_Nm": 30.3,
+    "of_it_gyroscopic_Nm": 4.8,
+    "vane_force_N": 10.5,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 4.9
+   },
+   "wind turns +39 degrees in 6 s at 15 m/s": {
+    "speed_rpm": 231.6,
+    "thrust_N": 133.5,
+    "generator_torque_Nm": 22.8,
+    "yaw_rate_rad_s": 0.1,
+    "blade_root_moment_Nm": 49.7,
+    "of_it_gyroscopic_Nm": 1.7,
+    "vane_force_N": 9.8,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 1.7
+   },
+   "wind turns -39 degrees in 6 s at 15 m/s": {
+    "speed_rpm": 219.1,
+    "thrust_N": 112.6,
+    "generator_torque_Nm": 18.3,
+    "yaw_rate_rad_s": 0.1,
+    "blade_root_moment_Nm": 44.3,
+    "of_it_gyroscopic_Nm": 2.5,
+    "vane_force_N": 9.3,
+    "stop_torque_Nm": 15.9,
+    "yaw_rate_x_speed": 2.6
+   },
+   "wind turns +32 degrees in 6 s at 32 m/s": {
+    "speed_rpm": 185.0,
+    "thrust_N": 74.9,
+    "generator_torque_Nm": 5.4,
+    "yaw_rate_rad_s": 0.1,
+    "blade_root_moment_Nm": 43.2,
+    "of_it_gyroscopic_Nm": 2.8,
+    "vane_force_N": 5.2,
+    "stop_torque_Nm": 1.6,
+    "yaw_rate_x_speed": 2.9
+   },
+   "wind turns -32 degrees in 6 s at 32 m/s": {
+    "speed_rpm": 159.6,
+    "thrust_N": 27.5,
+    "generator_torque_Nm": 0.0,
+    "yaw_rate_rad_s": 0.1,
+    "blade_root_moment_Nm": 26.1,
+    "of_it_gyroscopic_Nm": 2.0,
+    "vane_force_N": 9.6,
+    "stop_torque_Nm": 6.7,
+    "yaw_rate_x_speed": 2.1
+   },
+   "brake closed, turbulent wind 12 m/s": {
+    "speed_rpm": 25.2,
+    "thrust_N": 190.2,
+    "generator_torque_Nm": 14.9,
+    "yaw_rate_rad_s": 1.9,
+    "blade_root_moment_Nm": 33.3,
+    "of_it_gyroscopic_Nm": 3.2,
+    "vane_force_N": 76.7,
+    "stop_torque_Nm": 281.1,
+    "yaw_rate_x_speed": 3.3
+   },
+   "brake closed, turbulent wind 18 m/s": {
+    "speed_rpm": 28.2,
+    "thrust_N": 229.8,
+    "generator_torque_Nm": 16.6,
+    "yaw_rate_rad_s": 1.9,
+    "blade_root_moment_Nm": 47.7,
+    "of_it_gyroscopic_Nm": 5.0,
+    "vane_force_N": 141.6,
+    "stop_torque_Nm": 214.3,
+    "yaw_rate_x_speed": 5.1
+   },
+   "brake closed, turbulent wind 32 m/s": {
+    "speed_rpm": 77.3,
+    "thrust_N": 900.6,
+    "generator_torque_Nm": 44.9,
+    "yaw_rate_rad_s": 5.2,
+    "blade_root_moment_Nm": 183.8,
+    "of_it_gyroscopic_Nm": 39.7,
+    "vane_force_N": 359.5,
+    "stop_torque_Nm": 785.2,
+    "yaw_rate_x_speed": 40.4
+   },
+   "brake closes while running in 8.5 m/s": {
+    "speed_rpm": 227.9,
+    "thrust_N": 115.6,
+    "generator_torque_Nm": 118.0,
+    "yaw_rate_rad_s": 0.6,
+    "blade_root_moment_Nm": 30.1,
+    "of_it_gyroscopic_Nm": 2.6,
+    "vane_force_N": 11.7,
+    "stop_torque_Nm": 42.4,
+    "yaw_rate_x_speed": 2.6
+   },
+   "brake closes while running in 12 m/s": {
+    "speed_rpm": 221.7,
+    "thrust_N": 106.9,
+    "generator_torque_Nm": 115.9,
+    "yaw_rate_rad_s": 0.5,
+    "blade_root_moment_Nm": 37.9,
+    "of_it_gyroscopic_Nm": 2.5,
+    "vane_force_N": 9.4,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 2.5
+   },
+   "brake closes while running in 15 m/s": {
+    "speed_rpm": 227.3,
+    "thrust_N": 123.5,
+    "generator_torque_Nm": 117.6,
+    "yaw_rate_rad_s": 0.1,
+    "blade_root_moment_Nm": 47.9,
+    "of_it_gyroscopic_Nm": 0.8,
+    "vane_force_N": 8.7,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 0.8
+   },
+   "brake closes at full speed without load, 12 m/s": {
+    "speed_rpm": 585.7,
+    "thrust_N": 160.8,
+    "generator_torque_Nm": 181.6,
+    "yaw_rate_rad_s": 0.8,
+    "blade_root_moment_Nm": 58.4,
+    "of_it_gyroscopic_Nm": 4.9,
+    "vane_force_N": 9.8,
+    "stop_torque_Nm": 0.0,
+    "yaw_rate_x_speed": 5.0
+   }
+  }
+ },
+ "largest_values_by_group": {
+  "normal and storm, charging": {
+   "speed_rpm": 308.2,
+   "thrust_N": 696.5,
+   "generator_torque_Nm": 47.8,
+   "yaw_rate_rad_s": 4.5,
+   "blade_root_moment_Nm": 341.9,
+   "of_it_gyroscopic_Nm": 117.2,
+   "vane_force_N": 358.8,
+   "stop_torque_Nm": 613.2,
+   "yaw_rate_x_speed": 119.3
+  },
+  "brake closed": {
+   "speed_rpm": 227.9,
+   "thrust_N": 900.6,
+   "generator_torque_Nm": 118.0,
+   "yaw_rate_rad_s": 5.2,
+   "blade_root_moment_Nm": 183.8,
+   "of_it_gyroscopic_Nm": 39.7,
+   "vane_force_N": 368.0,
+   "stop_torque_Nm": 785.2,
+   "yaw_rate_x_speed": 40.4
+  },
+  "lost load": {
+   "speed_rpm": 795.6,
+   "thrust_N": 517.6,
+   "generator_torque_Nm": 181.6,
+   "yaw_rate_rad_s": 3.0,
+   "blade_root_moment_Nm": 249.2,
+   "of_it_gyroscopic_Nm": 161.4,
+   "vane_force_N": 137.3,
+   "stop_torque_Nm": 351.7,
+   "yaw_rate_x_speed": 164.4
+  },
+  "storm and lost load together": {
+   "speed_rpm": 961.5,
+   "thrust_N": 1054.0,
+   "generator_torque_Nm": 0.0,
+   "yaw_rate_rad_s": 4.3,
+   "blade_root_moment_Nm": 551.0,
+   "of_it_gyroscopic_Nm": 332.0,
+   "vane_force_N": 411.4,
+   "stop_torque_Nm": 604.3,
+   "yaw_rate_x_speed": 338.0
+  }
+ },
+ "largest_values": {
+  "speed_rpm": {
+   "value": 961.5,
+   "case": "turbulent wind 32 m/s, no load (tail turns late)"
+  },
+  "thrust_N": {
+   "value": 1054.0,
+   "case": "turbulent wind 32 m/s, no load (tail turns late)"
+  },
+  "generator_torque_Nm": {
+   "value": 181.6,
+   "case": "brake closes at full speed without load, 12 m/s (tail turns late)"
+  },
+  "yaw_rate_rad_s": {
+   "value": 5.2,
+   "case": "brake closed, turbulent wind 32 m/s (tail turns late)"
+  },
+  "blade_root_moment_Nm": {
+   "value": 551.0,
+   "case": "turbulent wind 32 m/s, no load (tail turns late)"
+  },
+  "of_it_gyroscopic_Nm": {
+   "value": 332.0,
+   "case": "turbulent wind 32 m/s, no load (tail turns late)"
+  },
+  "vane_force_N": {
+   "value": 411.4,
+   "case": "turbulent wind 32 m/s, no load (expected)"
+  },
+  "stop_torque_Nm": {
+   "value": 785.2,
+   "case": "brake closed, turbulent wind 32 m/s (tail turns late)"
+  },
+  "yaw_rate_x_speed": {
+   "value": 338.0,
+   "case": "turbulent wind 32 m/s, no load (tail turns late)"
+  }
+ },
+ "shaft": {
+  "rotor_mass_kg": 23.8,
+  "bending_moment_Nm": {
+   "IEC case B, yawing": 149,
+   "simulation, normal and storm, charging": 279,
+   "simulation, lost load": 324,
+   "simulation, storm and lost load together": 644
+  },
+  "compared": {
+   "shaft 30 mm with 2 pillow blocks UCP206, 100 mm apart": {
+    "stress_MPa": 243,
+    "disc_edge_moves_mm": 0.67,
+    "weight_kg": 3.9,
+    "discs": "need two taper bushes with flanges; hardened shaft cannot be drilled at home; bearings open to rain"
+   },
+   "trailer hub 4 x 100 with stub axle 40 x 40, 750 kg class": {
+    "stress_MPa": 167,
+    "disc_edge_moves_mm": 0.17,
+    "weight_kg": 4.5,
+    "discs": "flange with 4 threads takes discs and blades directly; sealed bearing; made for cornering loads",
+    "journal_diameter_mm": "34, UNVERIFIED, measure"
+   }
+  },
+  "choice": "trailer hub",
+  "cornering_moment_of_the_trailer_Nm": 412,
+  "cornering_note": "wheel load 375 kg, 0.4 g sideways, tire radius 280 mm; the hub is made for this again and again"
+ },
+ "air_gap": {
+  "gap_mm": 1.5,
+  "uses": {
+   "disc_bends_mm": 0.06,
+   "hub_and_axle_tilt_mm": 0.17,
+   "bearing_play_mm": 0.15,
+   "runout_and_casting_mm": 0.4
+  },
+  "left_mm": 0.72,
+  "note": "bearing play, runout and casting are ESTIMATES; measure them"
+ },
+ "head_mass_kg": {
+  "rotor_with_discs_and_magnets": 23.8,
+  "hub_and_axle": 6.0,
+  "frame_hinge_and_stops": 22.3,
+  "stator_carrier_and_bolts": 4.8,
+  "stator": 4.8,
+  "cover_and_cable": 1.8,
+  "tail": 8.9,
+  "total": 72.3
+ },
+ "tail": {
+  "largest_stop_torque_Nm": 785,
+  "largest_vane_force_N": 411,
+  "boom_moment_Nm": 785,
+  "hinge_moment_at_rest_Nm": 9.1
+ },
+ "tail_sensitivity": {
+  "as designed": {
+   "largest_steady_shaft_W": 581,
+   "at_8_5_m_s_W": 474,
+   "largest_torque_Nm": 23.7,
+   "no_load_rpm_worst": 780
+  },
+  "tail 15 % lighter": {
+   "largest_steady_shaft_W": 456,
+   "at_8_5_m_s_W": 413,
+   "largest_torque_Nm": 19.6,
+   "no_load_rpm_worst": 727
+  },
+  "tail 15 % heavier": {
+   "largest_steady_shaft_W": 708,
+   "at_8_5_m_s_W": 515,
+   "largest_torque_Nm": 27.6,
+   "no_load_rpm_worst": 831
+  },
+  "mast leans 1 degree, hinge flatter": {
+   "largest_steady_shaft_W": 500,
+   "at_8_5_m_s_W": 438,
+   "largest_torque_Nm": 21.1,
+   "no_load_rpm_worst": 752
+  },
+  "mast leans 1 degree, hinge steeper": {
+   "largest_steady_shaft_W": 659,
+   "at_8_5_m_s_W": 502,
+   "largest_torque_Nm": 26.1,
+   "no_load_rpm_worst": 810
+  },
+  "yaw bearing easy, 2.5 N m": {
+   "largest_steady_shaft_W": 524,
+   "at_8_5_m_s_W": 455,
+   "largest_torque_Nm": 21.9,
+   "no_load_rpm_worst": 739
+  },
+  "yaw bearing stiff, 9 N m": {
+   "largest_steady_shaft_W": 710,
+   "at_8_5_m_s_W": 495,
+   "largest_torque_Nm": 27.6,
+   "no_load_rpm_worst": 837
+  },
+  "offset 160 instead of 170 mm": {
+   "largest_steady_shaft_W": 678,
+   "at_8_5_m_s_W": 501,
+   "largest_torque_Nm": 26.7,
+   "no_load_rpm_worst": 840
+  },
+  "tail stops at 100 instead of 117 degrees": {
+   "largest_steady_shaft_W": 1083,
+   "at_8_5_m_s_W": 474,
+   "largest_torque_Nm": 37.6,
+   "no_load_rpm_worst": 1380
+  }
+ },
+ "brake": {
+  "synchronous_inductance_per_phase_mH": 0.47,
+  "inductance_note": "calculated from the coil shape between two steel discs, not measured",
+  "short_circuit_torque_Nm": {
+   "25 rpm": 14.3,
+   "50 rpm": 28.5,
+   "100 rpm": 56.1,
+   "200 rpm": 104.5,
+   "300 rpm": 141.0,
+   "500 rpm": 177.5,
+   "800 rpm": 178.0
+  },
+  "short_circuit_current_A_rms": {
+   "100 rpm": 28,
+   "200 rpm": 54,
+   "340 rpm": 85,
+   "420 rpm": 99,
+   "800 rpm": 141
+  },
+  "largest_torque_Nm": 182.7,
+  "at_rpm": 636,
+  "rotor_facing_the_wind": {
+   "stops_from_charging_up_to_m_s": 32.75,
+   "stops_from_full_speed_without_load_up_to_m_s": 22.5,
+   "holds_a_stopped_rotor_up_to_m_s": 45.0
+  },
+  "with_furling_tail_turbulent_wind": {
+   "12 m/s": {
+    "mean_rpm": 10.5,
+    "largest_rpm": 26,
+    "mean_heat_W": 6
+   },
+   "18 m/s": {
+    "mean_rpm": 12.0,
+    "largest_rpm": 29,
+    "mean_heat_W": 8
+   },
+   "25 m/s": {
+    "mean_rpm": 14.3,
+    "largest_rpm": 45,
+    "mean_heat_W": 12
+   },
+   "32 m/s": {
+    "mean_rpm": 19.6,
+    "largest_rpm": 79,
+    "mean_heat_W": 23
+   }
+  },
+  "stop_from_no_load_at_12_m_s": {
+   "heat_in_coils_and_cable_J": 3088,
+   "coils_get_warmer_by_K": 2.5
+  }
+ },
+ "coil_temperature": {
+  "copper_loss_W_mean_in_turbulent_wind": {
+   "expected": {
+    "8.5 m/s": 57,
+    "10 m/s": 61,
+    "12 m/s": 63,
+    "15 m/s": 31,
+    "18 m/s": 26,
+    "20 m/s": 24,
+    "22 m/s": 23,
+    "25 m/s": 27
+   },
+   "tail turns late": {
+    "8.5 m/s": 62,
+    "10 m/s": 66,
+    "12 m/s": 66,
+    "15 m/s": 50,
+    "18 m/s": 35,
+    "20 m/s": 31,
+    "22 m/s": 30,
+    "25 m/s": 32
+   },
+   "tail jammed, rotor always faces the wind": {
+    "8.5 m/s": 83,
+    "10 m/s": 80,
+    "12 m/s": 60,
+    "15 m/s": 48,
+    "18 m/s": 78,
+    "20 m/s": 115,
+    "22 m/s": 168,
+    "25 m/s": 284
+   }
+  },
+  "limit_C": 85.0,
+  "expected_tail_35_C_air": {
+   "good cooling": {
+    "coil_C": 51,
+    "heat_W": 63,
+    "conductance_W_K": 3.87,
+    "time_constant_min": 17
+   },
+   "middle cooling": {
+    "coil_C": 54,
+    "heat_W": 64,
+    "conductance_W_K": 3.43,
+    "time_constant_min": 19
+   },
+   "poor cooling": {
+    "coil_C": 57,
+    "heat_W": 64,
+    "conductance_W_K": 2.9,
+    "time_constant_min": 22
+   }
+  },
+  "late_tail_35_C_air": {
+   "good cooling": {
+    "coil_C": 52,
+    "heat_W": 66,
+    "conductance_W_K": 3.87,
+    "time_constant_min": 17
+   },
+   "middle cooling": {
+    "coil_C": 54,
+    "heat_W": 67,
+    "conductance_W_K": 3.43,
+    "time_constant_min": 19
+   },
+   "poor cooling": {
+    "coil_C": 58,
+    "heat_W": 67,
+    "conductance_W_K": 2.9,
+    "time_constant_min": 22
+   }
+  },
+  "jammed_tail_up_to_18_m_s_35_C_air": {
+   "good cooling": {
+    "coil_C": 56,
+    "heat_W": 80,
+    "conductance_W_K": 3.87,
+    "time_constant_min": 17
+   },
+   "middle cooling": {
+    "coil_C": 58,
+    "heat_W": 80,
+    "conductance_W_K": 3.43,
+    "time_constant_min": 19
+   },
+   "poor cooling": {
+    "coil_C": 63,
+    "heat_W": 82,
+    "conductance_W_K": 2.9,
+    "time_constant_min": 22
+   }
+  },
+  "jammed_tail_20_m_s_20_C_air": {
+   "good cooling": {
+    "coil_C": 48,
+    "heat_W": 109,
+    "conductance_W_K": 3.87,
+    "time_constant_min": 17
+   },
+   "middle cooling": {
+    "coil_C": 52,
+    "heat_W": 111,
+    "conductance_W_K": 3.43,
+    "time_constant_min": 19
+   },
+   "poor cooling": {
+    "coil_C": 59,
+    "heat_W": 113,
+    "conductance_W_K": 2.9,
+    "time_constant_min": 22
+   }
+  },
+  "two_states": {
+   "note": "A rotor that faces the wind and is held by the battery has two stable speeds above about 11 m/s. From a standstill or in a gust it stays in the slow, stalled one. If the load is connected to a rotor that already runs fast, it can stay in the fast one. So the brake must stop the rotor before a load is connected again.",
+   "rows": {
+    "10 m/s, started at 200 rpm": {
+     "rpm": 256,
+     "torque_Nm": 31.2,
+     "coil_heat_W": 175
+    },
+    "10 m/s, started at 600 rpm": {
+     "rpm": 256,
+     "torque_Nm": 31.2,
+     "coil_heat_W": 175
+    },
+    "12 m/s, started at 200 rpm": {
+     "rpm": 203,
+     "torque_Nm": 12.3,
+     "coil_heat_W": 26
+    },
+    "12 m/s, started at 600 rpm": {
+     "rpm": 290,
+     "torque_Nm": 42.2,
+     "coil_heat_W": 335
+    },
+    "15 m/s, started at 200 rpm": {
+     "rpm": 207,
+     "torque_Nm": 13.9,
+     "coil_heat_W": 33
+    },
+    "15 m/s, started at 600 rpm": {
+     "rpm": 422,
+     "torque_Nm": 77.8,
+     "coil_heat_W": 1306
+    },
+    "18 m/s, started at 200 rpm": {
+     "rpm": 222,
+     "torque_Nm": 19.4,
+     "coil_heat_W": 66
+    },
+    "18 m/s, started at 600 rpm": {
+     "rpm": 587,
+     "torque_Nm": 109.8,
+     "coil_heat_W": 3061
+    }
+   }
+  }
+ },
+ "gust_with_jammed_tail": {
+  "what": "8.5 to 15 m/s in 1 s, then steady; the rotor cannot turn away, battery connected",
+  "highest_torque_Nm": 25.9,
+  "highest_speed_rpm": 240,
+  "highest_coil_heat_W": 119,
+  "after_30_s": {
+   "rpm": 207,
+   "torque_Nm": 13.9,
+   "coil_heat_W": 33
+  }
+ },
+ "mast": {
+  "gust_force_at_the_rotor_axis_N": 1208,
+  "options": {
+   "scaffold tube 48.3 x 3.2, 4 ropes (first idea)": {
+    "tube": "48.3 x 3.2",
+    "yield_MPa": 235.0,
+    "largest_moment_Nm": null,
+    "at_height_m": 2.9,
+    "stress_MPa": "buckles",
+    "safety": 0.2,
+    "buckling_factor": 0.7,
+    "top_moves_mm": null,
+    "rope_force_N": 3995,
+    "foot_force_N": 6250,
+    "mast_kg": 31,
+    "frequencies_Hz": [
+     0.0,
+     2.5,
+     9.6
+    ]
+   },
+   "scaffold tube 48.3 x 3.2, 8 ropes at 7.15 and 4 m": {
+    "tube": "48.3 x 3.2",
+    "yield_MPa": 235.0,
+    "largest_moment_Nm": 1831,
+    "at_height_m": 7.1,
+    "stress_MPa": 401,
+    "safety": 0.57,
+    "buckling_factor": 2.2,
+    "top_moves_mm": 224,
+    "rope_force_N": 4496,
+    "foot_force_N": 8659,
+    "mast_kg": 31,
+    "frequencies_Hz": [
+     1.5,
+     7.4,
+     13.7
+    ]
+   },
+   "tube 60.3 x 5, 4 ropes": {
+    "tube": "60.3 x 5.0",
+    "yield_MPa": 235.0,
+    "largest_moment_Nm": 1797,
+    "at_height_m": 7.1,
+    "stress_MPa": 170,
+    "safety": 1.38,
+    "buckling_factor": 2.0,
+    "top_moves_mm": 135,
+    "rope_force_N": 4175,
+    "foot_force_N": 6671,
+    "mast_kg": 59,
+    "frequencies_Hz": [
+     1.4,
+     3.9,
+     11.4
+    ]
+   },
+   "chosen: tube 76.1 x 3.6, 4 ropes": {
+    "tube": "76.1 x 3.6",
+    "yield_MPa": 235.0,
+    "largest_moment_Nm": 1773,
+    "at_height_m": 7.2,
+    "stress_MPa": 133,
+    "safety": 1.77,
+    "buckling_factor": 3.2,
+    "top_moves_mm": 80,
+    "rope_force_N": 4387,
+    "foot_force_N": 6813,
+    "mast_kg": 56,
+    "frequencies_Hz": [
+     2.0,
+     4.9,
+     14.0
+    ]
+   },
+   "tube 88.9 x 4, 4 ropes": {
+    "tube": "88.9 x 4.0",
+    "yield_MPa": 235.0,
+    "largest_moment_Nm": 1776,
+    "at_height_m": 7.2,
+    "stress_MPa": 89,
+    "safety": 2.71,
+    "buckling_factor": 5.5,
+    "top_moves_mm": 55,
+    "rope_force_N": 4561,
+    "foot_force_N": 7119,
+    "mast_kg": 72,
+    "frequencies_Hz": [
+     2.7,
+     5.4,
+     15.2
+    ]
+   }
+  },
+  "chosen_with_storm_and_lost_load": {
+   "tube": "76.1 x 3.6",
+   "yield_MPa": 235.0,
+   "largest_moment_Nm": 2226,
+   "at_height_m": 7.2,
+   "stress_MPa": 165,
+   "safety": 1.42,
+   "buckling_factor": 3.2,
+   "top_moves_mm": 102,
+   "rope_force_N": 4224,
+   "foot_force_N": 6680,
+   "mast_kg": 56,
+   "frequencies_Hz": [
+    2.0,
+    4.9,
+    14.0
+   ]
+  },
+  "chosen_in_storm_charging": {
+   "tube": "76.1 x 3.6",
+   "yield_MPa": 235.0,
+   "largest_moment_Nm": 1562,
+   "at_height_m": 7.2,
+   "stress_MPa": 118,
+   "safety": 2.02,
+   "buckling_factor": 3.5,
+   "top_moves_mm": 65,
+   "rope_force_N": 3693,
+   "foot_force_N": 6245,
+   "mast_kg": 56,
+   "frequencies_Hz": [
+    2.0,
+    4.9,
+    14.0
+   ]
+  },
+  "speed_range_once_per_turn_Hz": [
+   2.5,
+   3.9
+  ],
+  "speed_range_three_per_turn_Hz": [
+   7.5,
+   11.7
+  ],
+  "resonance": {
+   "shaft_rpm": 294,
+   "unbalance": "10 g at the blade tip",
+   "shaking_force_N": 9.5,
+   "swing_mm": 6.2,
+   "note": "damping 2 % and 40 kg moving mass, ESTIMATE"
+  },
+  "calm_frequencies_Hz": [
+   2.1,
+   5.0,
+   14.2
+  ],
+  "working_range_rpm": [
+   174,
+   235
+  ],
+  "speeds_that_shake_the_mast_rpm": [
+   42,
+   100,
+   126,
+   284,
+   300,
+   852
+  ],
+  "nearest_below": 126,
+  "nearest_above": 284
+ },
+ "raising": {
+  "gin_pole": "scaffold tube 48.3 x 3.2, 4.0 m",
+  "rope_mast_to_gin_pole_N": 2404,
+  "winch_rope_N": 2687,
+  "push_in_gin_pole_N": 2853,
+  "side_force_at_the_hinge_N": 2098,
+  "mast_moment_at_the_guy_Nm": 1029,
+  "note": "largest at the start, mast level. The two side ropes must stay tight, their anchors stand exactly in line with the hinge"
+ },
+ "ropes_and_anchors": {
+  "largest_rope_force_N": 4387,
+  "pretension_N": 800.0,
+  "anchor_lift_N": 3578,
+  "anchor_side_N": 2538,
+  "foot_N": 6813,
+  "pull_test_for_other_anchors_N": 6600,
+  "rope_length_m": 8.6
+ },
+ "beyond_the_mainland": {
+  "note": "run structure.py 48 for the code value of the North Sea islands. Then only two factors are too small: mast 1.58 instead of 1.6 and vane stiffeners 1.45 instead of 1.5, and the blades have no reserve left (1.51, wanted 1.5). A mast of S355 and angles 30 x 30 x 3 cure the first two",
+  "islands": "not released: the strongest gust measured on Sylt in 30 years is 51 m/s"
+ },
+ "at_52_5_m_s_class_III": {
+  "blade": 4.94,
+  "mast": 1.3,
+  "turnbuckle": 2.46,
+  "anchor lift": 1.39
+ },
+ "safety_factors": [
+  {
+   "part": "Blade spar",
+   "case": "running at 8.5 m/s",
+   "load": "bending and pull in the carbon tubes",
+   "value": 27.6,
+   "limit": 600.0,
+   "unit": "MPa",
+   "safety": 21.74,
+   "wanted": 5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Blade spar",
+   "case": "gust 15 m/s from the front, charging, tail has not moved",
+   "load": "bending and pull in the carbon tubes",
+   "value": 20.1,
+   "limit": 600.0,
+   "unit": "MPa",
+   "safety": 29.85,
+   "wanted": 2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Blade spar",
+   "case": "15 m/s from the front, no load, full speed, tail blocked (upper bound)",
+   "load": "bending and pull in the carbon tubes",
+   "value": 238.0,
+   "limit": 600.0,
+   "unit": "MPa",
+   "safety": 2.52,
+   "wanted": 1.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Blade spar",
+   "case": "simulation, normal and storm, charging",
+   "load": "bending and pull in the carbon tubes",
+   "value": 230.8,
+   "limit": 600.0,
+   "unit": "MPa",
+   "safety": 2.6,
+   "wanted": 2,
+   "ok": true,
+   "note": "turbulent wind 32 m/s, charging (tail turns late)"
+  },
+  {
+   "part": "Blade spar",
+   "case": "simulation, brake closed",
+   "load": "bending and pull in the carbon tubes",
+   "value": 127.3,
+   "limit": 600.0,
+   "unit": "MPa",
+   "safety": 4.71,
+   "wanted": 2,
+   "ok": true,
+   "note": "brake closed, turbulent wind 32 m/s (tail turns late)"
+  },
+  {
+   "part": "Blade spar",
+   "case": "simulation, lost load",
+   "load": "bending and pull in the carbon tubes",
+   "value": 171.1,
+   "limit": 600.0,
+   "unit": "MPa",
+   "safety": 3.51,
+   "wanted": 2,
+   "ok": true,
+   "note": "turbulent wind 18 m/s, no load (tail turns late)"
+  },
+  {
+   "part": "Blade spar",
+   "case": "simulation, storm and lost load together",
+   "load": "bending and pull in the carbon tubes",
+   "value": 373.0,
+   "limit": 600.0,
+   "unit": "MPa",
+   "safety": 1.61,
+   "wanted": 1.5,
+   "ok": true,
+   "note": "turbulent wind 32 m/s, no load (tail turns late)"
+  },
+  {
+   "part": "Blade spar",
+   "case": "IEC case B, yawing at the largest yaw rate",
+   "load": "bending and pull in the carbon tubes",
+   "value": 65.7,
+   "limit": 600.0,
+   "unit": "MPa",
+   "safety": 9.13,
+   "wanted": 3.3,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Blade spar",
+   "case": "IEC case C, yaw error",
+   "load": "bending and pull in the carbon tubes",
+   "value": 75.1,
+   "limit": 600.0,
+   "unit": "MPa",
+   "safety": 7.99,
+   "wanted": 3.3,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Blade spar",
+   "case": "IEC case H, standing still in the 45 m/s gust",
+   "load": "bending and pull in the carbon tubes",
+   "value": 89.3,
+   "limit": 600.0,
+   "unit": "MPa",
+   "safety": 6.72,
+   "wanted": 3.3,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Printed shell",
+   "case": "simulation, storm and lost load together",
+   "load": "bending and pull across the layers",
+   "value": 13.5,
+   "limit": 32.0,
+   "unit": "MPa",
+   "safety": 2.37,
+   "wanted": 1.35,
+   "ok": true,
+   "note": "strength across the layers from the data sheet of the filament"
+  },
+  {
+   "part": "Blade root, glue between tube and stud M16",
+   "case": "1200 rpm",
+   "load": "pull",
+   "value": 1.81,
+   "limit": 11.9,
+   "unit": "MPa",
+   "safety": 6.57,
+   "wanted": 5,
+   "ok": true,
+   "note": "strength at 80 C from the data sheet, on etched aluminum; about 30 MPa at 23 C"
+  },
+  {
+   "part": "Blade root, stud M16 8.8",
+   "case": "1200 rpm",
+   "load": "pull",
+   "value": 82.35,
+   "limit": 640.0,
+   "unit": "MPa",
+   "safety": 7.77,
+   "wanted": 5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Blade root, thread M16 in the anchor block",
+   "case": "1200 rpm",
+   "load": "pull",
+   "value": 16.33,
+   "limit": 135.68,
+   "unit": "MPa",
+   "safety": 8.31,
+   "wanted": 5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Blade root, 2 bolts M10 8.8 of the anchor block",
+   "case": "1200 rpm",
+   "load": "shear",
+   "value": 55.73,
+   "limit": 480.0,
+   "unit": "MPa",
+   "safety": 8.61,
+   "wanted": 5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Hub plate at the block bolts",
+   "case": "1200 rpm",
+   "load": "bearing",
+   "value": 53.87,
+   "limit": 540.0,
+   "unit": "MPa",
+   "safety": 10.02,
+   "wanted": 5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Blade root, carbon tube in the sleeve",
+   "case": "largest root moment",
+   "load": "shear in the tube wall",
+   "value": 10.41,
+   "limit": 50.0,
+   "unit": "MPa",
+   "safety": 4.8,
+   "wanted": 1.35,
+   "ok": true,
+   "note": "the steel stud inside takes most of the shear; shear strength is an ESTIMATE"
+  },
+  {
+   "part": "Last printed segment, glue to the spar",
+   "case": "1200 rpm",
+   "load": "pull",
+   "value": 0.86,
+   "limit": 3.2,
+   "unit": "MPa",
+   "safety": 3.73,
+   "wanted": 3,
+   "ok": true,
+   "note": "segment cut at radius 960; 3.2 MPa is the data sheet value for filled ABS, ASA taken as equal, UNVERIFIED"
+  },
+  {
+   "part": "Hub plates 6 mm",
+   "case": "largest root moment",
+   "load": "bending and pull",
+   "value": 68.68,
+   "limit": 235.0,
+   "unit": "MPa",
+   "safety": 3.42,
+   "wanted": 2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Stub axle, journal 34 mm",
+   "case": "storm and lost load together",
+   "load": "bending",
+   "value": 166.82,
+   "limit": 370.0,
+   "unit": "MPa",
+   "safety": 2.22,
+   "wanted": 2,
+   "ok": true,
+   "note": "steel C45 and 34 mm UNVERIFIED"
+  },
+  {
+   "part": "Trailer hub bearing",
+   "case": "normal and storm, charging",
+   "load": "bending moment against the cornering moment of the trailer",
+   "value": 278.65,
+   "limit": 412.02,
+   "unit": "N m",
+   "safety": 1.48,
+   "wanted": 1.35,
+   "ok": true,
+   "note": "no data sheet of the hub found"
+  },
+  {
+   "part": "4 hub studs M12 x 1.5, 8.8",
+   "case": "storm and lost load together",
+   "load": "pull per stud against the clamping force",
+   "value": 6700.49,
+   "limit": 38000.0,
+   "unit": "N",
+   "safety": 5.67,
+   "wanted": 3,
+   "ok": true,
+   "note": "tighten to 80 N m, then nothing moves and nothing fatigues"
+  },
+  {
+   "part": "Air gap of the generator",
+   "case": "storm, charging",
+   "load": "gap used by bending, play and errors",
+   "value": 0.78,
+   "limit": 1.5,
+   "unit": "mm",
+   "safety": 1.92,
+   "wanted": 1.35,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Head frame 8 mm, bottom plate",
+   "case": "weight x 2 (shaking)",
+   "load": "bending",
+   "value": 116.03,
+   "limit": 235.0,
+   "unit": "MPa",
+   "safety": 2.03,
+   "wanted": 2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Head frame 8 mm, side plate",
+   "case": "brake closes at full speed",
+   "load": "bending",
+   "value": 60.18,
+   "limit": 235.0,
+   "unit": "MPa",
+   "safety": 3.9,
+   "wanted": 2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Axle clamps, 2 x 2 bolts M12 8.8",
+   "case": "storm and lost load together",
+   "load": "sliding",
+   "value": 6378.8,
+   "limit": 15000.0,
+   "unit": "N",
+   "safety": 2.35,
+   "wanted": 2,
+   "ok": true,
+   "note": "bolts at 45 N m, friction 0.15"
+  },
+  {
+   "part": "Clamp bars 60 x 20",
+   "case": "tightening",
+   "load": "bending",
+   "value": 75.0,
+   "limit": 235.0,
+   "unit": "MPa",
+   "safety": 3.13,
+   "wanted": 1.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Yaw slide bush",
+   "case": "storm and lost load together",
+   "load": "pressure",
+   "value": 5.18,
+   "limit": 20.0,
+   "unit": "MPa",
+   "safety": 3.86,
+   "wanted": 2,
+   "ok": true,
+   "note": "POM-C, 20 MPa is an ESTIMATE; for printed iglidur I150 the maker gives no value"
+  },
+  {
+   "part": "6 stator studs M8 in tubes 12 x 1.8",
+   "case": "brake closes at full speed",
+   "load": "bending",
+   "value": 57.06,
+   "limit": 235.0,
+   "unit": "MPa",
+   "safety": 4.12,
+   "wanted": 2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Tail boom, aluminum 60 x 3, EN AW-6082 T6",
+   "case": "brake closed, turbulent wind 32 m/s (tail turns late)",
+   "load": "bending at the hinge",
+   "value": 107.67,
+   "limit": 250.0,
+   "unit": "MPa",
+   "safety": 2.32,
+   "wanted": 2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Tail hinge bushes 20/23 x 11.5",
+   "case": "same",
+   "load": "pressure",
+   "value": 17.07,
+   "limit": 80.0,
+   "unit": "MPa",
+   "safety": 4.69,
+   "wanted": 2,
+   "ok": true,
+   "note": "iglidur G, short time"
+  },
+  {
+   "part": "Tail stop bolts M16 8.8",
+   "case": "same",
+   "load": "shear, two planes",
+   "value": 25.01,
+   "limit": 384.0,
+   "unit": "MPa",
+   "safety": 15.36,
+   "wanted": 3,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Vane stiffeners, aluminum angle 25 x 25 x 3",
+   "case": "45 m/s across the vane",
+   "load": "bending",
+   "value": 97.17,
+   "limit": 160.0,
+   "unit": "MPa",
+   "safety": 1.65,
+   "wanted": 1.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Short-circuit brake",
+   "case": "closes while charging, tail blocked",
+   "load": "wind speed it can stop",
+   "value": 8.5,
+   "limit": 32.75,
+   "unit": "m/s",
+   "safety": 3.85,
+   "wanted": 1.1,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Short-circuit brake",
+   "case": "closes at full speed without load, tail works",
+   "load": "wind speed seen after the tail has turned (12 m/s wind)",
+   "value": 8.12,
+   "limit": 22.5,
+   "unit": "m/s",
+   "safety": 2.77,
+   "wanted": 1.2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Coils",
+   "case": "expected tail, windiest hours, 35 C air, poor cooling",
+   "load": "temperature rise",
+   "value": 22.0,
+   "limit": 50.0,
+   "unit": "K",
+   "safety": 2.27,
+   "wanted": 1,
+   "ok": true,
+   "note": "limit 85 C, there the brake closes"
+  },
+  {
+   "part": "Coils",
+   "case": "tail turns late, 35 C air, poor cooling",
+   "load": "temperature rise",
+   "value": 23.0,
+   "limit": 50.0,
+   "unit": "K",
+   "safety": 2.17,
+   "wanted": 1,
+   "ok": true,
+   "note": "limit 85 C, there the brake closes"
+  },
+  {
+   "part": "Coils",
+   "case": "tail jammed, 8 to 18 m/s, 35 C air, poor cooling",
+   "load": "temperature rise",
+   "value": 28.0,
+   "limit": 50.0,
+   "unit": "K",
+   "safety": 1.79,
+   "wanted": 1,
+   "ok": true,
+   "note": "limit 85 C, there the brake closes"
+  },
+  {
+   "part": "Coils",
+   "case": "tail jammed, 20 m/s, 20 C air, poor cooling",
+   "load": "temperature rise",
+   "value": 39.0,
+   "limit": 65.0,
+   "unit": "K",
+   "safety": 1.67,
+   "wanted": 1,
+   "ok": true,
+   "note": "limit 85 C, there the brake closes"
+  },
+  {
+   "part": "Mast 76.1 x 3.6, S235",
+   "case": "45 m/s gust, rotor stands and faces the wind",
+   "load": "wind loads until the steel yields, with buckling",
+   "value": 1.0,
+   "limit": 1.77,
+   "unit": "x load",
+   "safety": 1.77,
+   "wanted": 1.6,
+   "ok": true,
+   "note": "1.6 as recommended for towers with IEC 61400-2 and as in the building codes"
+  },
+  {
+   "part": "Mast 76.1 x 3.6, S235",
+   "case": "storm, charging",
+   "load": "wind loads until the steel yields, with buckling",
+   "value": 1.0,
+   "limit": 2.02,
+   "unit": "x load",
+   "safety": 2.02,
+   "wanted": 1.6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Mast 76.1 x 3.6, S235",
+   "case": "storm and lost load together",
+   "load": "wind loads until the steel yields, with buckling",
+   "value": 1.0,
+   "limit": 1.42,
+   "unit": "x load",
+   "safety": 1.42,
+   "wanted": 1.35,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Mast joint at 2.65 m, outer tube 88.9 x 5",
+   "case": "45 m/s gust and raising added up",
+   "load": "bending",
+   "value": 40.04,
+   "limit": 235.0,
+   "unit": "MPa",
+   "safety": 5.87,
+   "wanted": 1.6,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Wire rope 8 mm, 6 x 7",
+   "case": "45 m/s gust",
+   "load": "pull, with rope clips (80 %)",
+   "value": 4387.0,
+   "limit": 30087.17,
+   "unit": "N",
+   "safety": 6.86,
+   "wanted": 3,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Turnbuckle M16, DIN 1480",
+   "case": "45 m/s gust",
+   "load": "pull against the working load",
+   "value": 4387.0,
+   "limit": 14715.0,
+   "unit": "N",
+   "safety": 3.35,
+   "wanted": 2,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Anchor, concrete 0.7 x 0.7 x 0.6 m",
+   "case": "45 m/s gust",
+   "load": "lifting force against its own weight",
+   "value": 3578.4,
+   "limit": 6777.73,
+   "unit": "N",
+   "safety": 1.89,
+   "wanted": 1.5,
+   "ok": true,
+   "note": "soil not counted"
+  },
+  {
+   "part": "Anchor, concrete 0.7 x 0.7 x 0.6 m",
+   "case": "45 m/s gust",
+   "load": "sliding",
+   "value": 2537.87,
+   "limit": 8403.66,
+   "unit": "N",
+   "safety": 3.31,
+   "wanted": 1.5,
+   "ok": true,
+   "note": "friction 0.5 and soil in front, ESTIMATE"
+  },
+  {
+   "part": "Winch rope and hand winch",
+   "case": "mast just leaves the ground",
+   "load": "pull against 500 kg working load",
+   "value": 2687.3,
+   "limit": 4905.0,
+   "unit": "N",
+   "safety": 1.83,
+   "wanted": 1.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Gin pole 48.3 x 3.2, 4 m",
+   "case": "mast just leaves the ground",
+   "load": "buckling",
+   "value": 2852.69,
+   "limit": 15007.88,
+   "unit": "N",
+   "safety": 5.26,
+   "wanted": 2.5,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Mast 76.1 x 3.6, S235",
+   "case": "raising",
+   "load": "bending",
+   "value": 108.79,
+   "limit": 235.0,
+   "unit": "MPa",
+   "safety": 2.16,
+   "wanted": 1.5,
+   "ok": true,
+   "note": "1.5 for jerks"
+  },
+  {
+   "part": "Mast, distance of the working speed to resonance",
+   "case": "126 rpm below",
+   "load": "working range from",
+   "value": 1.0,
+   "limit": 1.38,
+   "unit": "x",
+   "safety": 1.38,
+   "wanted": 1.1,
+   "ok": true,
+   "note": ""
+  },
+  {
+   "part": "Mast, distance of the working speed to resonance",
+   "case": "284 rpm above",
+   "load": "working range up to",
+   "value": 1.0,
+   "limit": 1.21,
+   "unit": "x",
+   "safety": 1.21,
+   "wanted": 1.1,
+   "ok": true,
+   "note": ""
+  }
+ ],
+ "sizes": {
+  "offset": 170.0,
+  "rotor_x": 223.5,
+  "stator_x": 161.0,
+  "tilt": 4.0,
+  "root_r": 160.0,
+  "hub_height": 8.5,
+  "furl": {
+   "hinge_x": -251.0,
+   "hinge_y": 31.0,
+   "boom": 1500.0,
+   "vane": [
+    500.0,
+    1000.0
+   ],
+   "weight_moment": 71.0,
+   "hinge_deg": 11.0,
+   "lowest_deg": 42.0,
+   "rest_deg": 25.0,
+   "travel_deg": 112.0,
+   "steel_stop_deg": 117.0,
+   "rubber_Nm_per_rad": 9000.0,
+   "damper": 0.0,
+   "yaw_friction": 5.0
+  },
+  "tubes": [
+   {
+    "od": 30.0,
+    "id": 27.0,
+    "r0": 98.0,
+    "r1": 340.0,
+    "E": 90000000000.0,
+    "rho": 1600.0
+   },
+   {
+    "od": 25.0,
+    "id": 22.0,
+    "r0": 98.0,
+    "r1": 545.0,
+    "E": 90000000000.0,
+    "rho": 1600.0
+   },
+   {
+    "od": 20.0,
+    "id": 17.0,
+    "r0": 98.0,
+    "r1": 725.0,
+    "E": 90000000000.0,
+    "rho": 1600.0
+   },
+   {
+    "od": 15.0,
+    "id": 12.0,
+    "r0": 325.0,
+    "r1": 865.0,
+    "E": 90000000000.0,
+    "rho": 1600.0
+   },
+   {
+    "od": 10.0,
+    "id": 0.0,
+    "r0": 500.0,
+    "r1": 1030.0,
+    "E": 120000000000.0,
+    "rho": 1600.0
+   }
+  ],
+  "stud": {
+   "d": 16.0,
+   "core": 13.5,
+   "r0": 62.0,
+   "r1": 240.0
+  },
+  "sleeve": {
+   "a": 35.0,
+   "t": 2.0,
+   "r0": 98.0,
+   "r1": 158.0
+  },
+  "mast": {
+   "d": 76.1,
+   "t": 3.6,
+   "fy": 235000000.0,
+   "guy_h": 7.15,
+   "anchor_r": 5.0
+  },
+  "rope": {
+   "d": 8.0,
+   "A": 2.36e-05,
+   "mbf": 37608.96,
+   "E": 95000000000.0
+  }
+ },
+ "run_time_s": 21.4,
+ "checks": [
+  {
+   "result_of": "Push of the wind at 8.5 m/s",
+   "method": "blade element model with 12 blade positions, this file",
+   "input": "8.5 m/s, 236 rpm",
+   "result": 133.606,
+   "second_method": "ring model of wind_rotor.py",
+   "second_result": 136.74,
+   "unit": "N",
+   "difference_percent": 2.3,
+   "note": ""
+  },
+  {
+   "result_of": "Rotor torque at 8.5 m/s",
+   "method": "blade element model with 12 blade positions, this file",
+   "input": "8.5 m/s, 236 rpm",
+   "result": 25.053,
+   "second_method": "ring model of wind_rotor.py",
+   "second_result": 25.528,
+   "unit": "N m",
+   "difference_percent": 1.9,
+   "note": ""
+  },
+  {
+   "result_of": "Wind at which the tail starts to turn",
+   "method": "time simulation of head, tail and rotor, 2 degrees of tail travel",
+   "input": "offset 170 mm, tail 71 N m, hinge 11 degrees",
+   "result": 6.066,
+   "second_method": "hand balance: push x offset = tail torque x lever, without friction",
+   "second_result": 5.639,
+   "unit": "m/s",
+   "difference_percent": -7.0,
+   "note": ""
+  },
+  {
+   "result_of": "Largest bending of a blade in a storm without load",
+   "method": "time simulation, step 2 ms",
+   "input": "32 m/s mean wind, 300 s, one storm",
+   "result": 536.827,
+   "second_method": "same storm, step 1 ms",
+   "second_result": 538.717,
+   "unit": "N m",
+   "difference_percent": 0.4,
+   "note": ""
+  },
+  {
+   "result_of": "Blade root bending in the 45 m/s gust",
+   "method": "sum over 104 blade slices",
+   "input": "1.5 x 1240 Pa x 0.171 m2",
+   "result": 147.5,
+   "second_method": "hand formula, load spread evenly: force x half the length",
+   "second_result": 165.5,
+   "unit": "N m",
+   "difference_percent": 12.2,
+   "note": "the blade is narrower outside, so the hand value is higher"
+  },
+  {
+   "result_of": "Pull of a blade at 1,200 rpm",
+   "method": "sum over 104 blade slices",
+   "input": "1.329 kg",
+   "result": 11372.011,
+   "second_method": "13 parts, each mass x its own radius x speed squared; masses of the printed segments from the CAD model",
+   "second_result": 11441.014,
+   "unit": "N",
+   "difference_percent": 0.6,
+   "note": ""
+  },
+  {
+   "result_of": "Largest stress in the carbon tubes",
+   "method": "tubes and shell bend together",
+   "input": "simulation, storm and lost load together, radius 345 mm",
+   "result": 373.0,
+   "second_method": "tubes alone, bending moment / section modulus + pull / area",
+   "second_result": 399.054,
+   "unit": "MPa",
+   "difference_percent": 7.0,
+   "note": "without the help of the shell, so higher"
+  },
+  {
+   "result_of": "Tip deflection in the 45 m/s gust",
+   "method": "beam elements",
+   "input": "blade standing",
+   "result": 33.6,
+   "second_method": "double integration of bending moment / stiffness",
+   "second_result": 33.971,
+   "unit": "mm",
+   "difference_percent": 1.1,
+   "note": ""
+  },
+  {
+   "result_of": "Natural frequency of a blade, standing",
+   "method": "beam elements, eigenvalue",
+   "input": "stiffness and mass of tubes, glue and shell",
+   "result": 23.0,
+   "second_method": "Rayleigh: energy of an assumed bending line",
+   "second_result": 23.058,
+   "unit": "Hz",
+   "difference_percent": 0.3,
+   "note": ""
+  },
+  {
+   "result_of": "Bending of the rear disc under the magnets",
+   "method": "thin plate finite elements, 16 magnets",
+   "input": "2263 N, 8 mm steel",
+   "result": 0.042,
+   "second_method": "closed plate formula, load as a ring",
+   "second_result": 0.041,
+   "unit": "mm",
+   "difference_percent": -4.0,
+   "note": ""
+  },
+  {
+   "result_of": "Inductance per phase",
+   "method": "line integral between 6 x 6 loops of every pair of coils (Neumann)",
+   "input": "40 turns, 36 mm between the discs",
+   "result": 0.468,
+   "second_method": "magnetic field of one coil summed over the area of the windings",
+   "second_result": 0.481,
+   "unit": "mH",
+   "difference_percent": 2.8,
+   "note": ""
+  },
+  {
+   "result_of": "Time to brake from full charging speed to 100 rpm, 8.5 m/s",
+   "method": "time simulation",
+   "input": "inertia 1.64 kg m2, 231 rpm",
+   "result": 0.301,
+   "second_method": "inertia x speed / (mean brake torque - rotor torque)",
+   "second_result": 0.326,
+   "unit": "s",
+   "difference_percent": 8.4,
+   "note": ""
+  },
+  {
+   "result_of": "Coil temperature, windiest hours, 35 C air",
+   "method": "heat network: gap, discs, rim",
+   "input": "64 W",
+   "result": 54.0,
+   "second_method": "one surface: heat / (15 W/m2K x both faces of the stator)",
+   "second_result": 55.5,
+   "unit": "C",
+   "difference_percent": 2.8,
+   "note": "15 W/m2K is an ESTIMATE for slowly moving air"
+  },
+  {
+   "result_of": "Bending of the mast at the ropes, 45 m/s gust",
+   "method": "beam elements with the effect of the weight",
+   "input": "1208 N at 8.5 m",
+   "result": 1773.0,
+   "second_method": "force x lever + wind on the free end",
+   "second_result": 1758.625,
+   "unit": "N m",
+   "difference_percent": -0.8,
+   "note": ""
+  },
+  {
+   "result_of": "Rope force, 45 m/s gust",
+   "method": "beam elements",
+   "input": "ropes at 7.15 m, anchors 5 m away",
+   "result": 4387.0,
+   "second_method": "moments around the foot of the mast + pretension",
+   "second_result": 4307.493,
+   "unit": "N",
+   "difference_percent": -1.8,
+   "note": ""
+  },
+  {
+   "result_of": "Buckling of the mast, factor",
+   "method": "beam elements, eigenvalue",
+   "input": "tube 76.1 x 3.6",
+   "result": 3.2,
+   "second_method": "Euler: pi2 E I / length2 / force at the foot",
+   "second_result": 3.214,
+   "unit": "-",
+   "difference_percent": 0.4,
+   "note": "the force acts partly at the top, partly along the mast"
+  },
+  {
+   "result_of": "First swing of the mast",
+   "method": "beam elements, eigenvalue",
+   "input": "head 72 kg, ropes 8 mm",
+   "result": 2.1,
+   "second_method": "Rayleigh: energy of an assumed bending line",
+   "second_result": 2.026,
+   "unit": "Hz",
+   "difference_percent": -3.5,
+   "note": ""
+  }
+ ],
+ "rotor_inertia_kgm2": 1.641,
+ "phase_inductance_H": 0.0004677
+}

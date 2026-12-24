@@ -1,0 +1,65 @@
+{
+ "evidence": "calculated curve against published measurements",
+ "points": {
+  "5": {
+   "ours": 98,
+   "study_mean": 100,
+   "difference_pct": -2,
+   "lowest": 72,
+   "highest": 126
+  },
+  "6": {
+   "ours": 158,
+   "study_mean": 164,
+   "difference_pct": -4,
+   "lowest": 118,
+   "highest": 207
+  },
+  "7": {
+   "ours": 217,
+   "study_mean": 239,
+   "difference_pct": -9,
+   "lowest": 167,
+   "highest": 295
+  },
+  "8": {
+   "ours": 278,
+   "study_mean": 312,
+   "difference_pct": -11,
+   "lowest": 206,
+   "highest": 385
+  }
+ },
+ "measured": {
+  "Athens, university test site": [
+   108,
+   183,
+   273,
+   373
+  ],
+  "Scotland, machine B, long cable": [
+   85,
+   147,
+   222,
+   298
+  ],
+  "Scotland, machine E": [
+   115,
+   207,
+   294,
+   376
+  ],
+  "Scotland, machine G after repair": [
+   126,
+   203,
+   295,
+   385
+  ],
+  "Scotland, machine G before repair": [
+   72,
+   118,
+   167,
+   206
+  ]
+ }
+}

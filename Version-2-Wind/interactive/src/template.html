@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wind generator with 3D printed blades charges an Anker battery</title>
+<meta name="description" content="Open design of a small wind generator: 3D model, where in Germany the wind is strong enough, calculator, proof, parts. Calculated and simulated, not built.">
+<link rel="icon" href="data:,">
+<style>/*{{CSS}}*/</style>
+</head>
+<body>
+<a class="skip" href="#system">Skip to the 3D view</a>
+<header id="nav">
+  <a class="brand" href="#answer">WG-24<span>wind, with Anker battery</span></a>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="toc">Contents</button>
+  <nav id="toc" aria-label="Sections"></nav>
+  <p class="nav-other"><a href="{{ V1_PAGE }}">Version 1: water</a></p>
+  <p class="nav-status">Calculated and simulated.<br>Not built, not tested.</p>
+</header>
+<main>
+
+<section id="answer" data-nav="Answer">
+  <div class="hero">
+    <div>
+      <h1>A wind generator with 3D printed blades charges an Anker battery. The battery supplies the house.</h1>
+      <p class="lead">It is made for open, windy land. The rotor is {{ g(P['rotor']['diameter']/1000) }} m wide and turns {{ P['generator']['magnets_total'] }} magnets past {{ V['coils'] }} copper coils. With a mean wind of 4.5 m/s it brings the house {{ mid }} kWh a year, most of it in winter.</p>
+      <p class="status"><strong>Nothing has been built or tested.</strong> All results on this page are calculations and simulations.</p>
+    </div>
+    <table class="stages">
+      <thead><tr><th></th><th>This machine<span>Wind, mast of {{ g(P['tower']['hub_height']/1000) }} m</span></th><th>Four more<span>solar modules</span></th></tr></thead>
+      <tbody>
+        <tr><th>For</th><td>open land, {{ V['far'] }} m away from houses and trees</td><td>every place with sun</td></tr>
+        <tr><th>Parts</th><td class="big">{{ f(B['total_eur']) }} EUR</td><td class="big">{{ V['solar_eur'] }} EUR</td></tr>
+        <tr><th>Energy a year</th><td class="big">{{ low }} to {{ high }} kWh<small>at 3 to 5 m/s of mean wind</small></td><td class="big">{{ YEAR['more_solar'] }} kWh</td></tr>
+        <tr><th>Pays back after</th><td>{{ G['ten_best'][0]['payback_years'] }} years in the best region, more than 60 years on typical land</td><td>about {{ V['solar_years'] }}</td></tr>
+        <tr><th>From October to March</th><td>{{ N['winter_half_house'] }} % of the energy</td><td>{{ N['winter_half_sun'] }} % of the energy</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="plain">
+    <li><strong>Buy solar modules first.</strong> They bring more energy for less money, everywhere in Germany. As an investment this machine is weak, even at the best places. It is for people with windy land who like to build and who want energy in winter and at night.</li>
+    <li><strong>Magnets alone give no energy.</strong> They take back in every turn exactly what they gave. Something has to turn the shaft. Here it is the wind, in <a href="{{ V1_PAGE }}">version 1</a> it is falling water.</li>
+  </ul>
+</section>
+
+<section id="film" data-nav="The film">
+  <h2>The film</h2>
+  <video id="film-v" controls preload="none" playsinline{{ POSTER + ' src="../film/wind-film.mp4"' if film else ' hidden' }}></video>
+  <p class="fine" id="film-t">{{ f'{seconds} seconds, with sound. An illustration from the 3D model and the calculations, not a test.' if film else 'The film of the wind version is not finished yet.' }}</p>
+  <p class="fine">The <a href="{{ V1_PAGE }}#film">film of version 1</a> shows why magnets do not run forever.</p>
+</section>
+
+<section id="system" data-nav="The system">
+  <h2>The system</h2>
+  <div class="bench">
+    <div class="stage" id="sys-stage"><div class="gl" id="sys-gl"></div><p class="stage-note" id="sys-note"></p><div class="stage-bar" id="sys-views" role="group" aria-label="View"></div></div>
+    <div class="side">
+      <div class="seg" id="sys-cases" role="group" aria-label="Examples"></div>
+      <div id="sys-sliders"></div>
+      <div class="toggles" id="sys-toggles" role="group" aria-label="What is happening"></div>
+      <div class="state" id="sys-state" aria-live="polite"></div>
+      <dl class="reads" id="sys-reads"></dl>
+      <div class="panel" id="sys-part" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="fine">Power and speed are mean values: in steady wind up to 8.5 m/s, in gusty wind above it. The position of the tail is calculated for steady wind; in gusts it swings. The solar modules are left out of the numbers. The mast is drawn close to the house to show all at once. In the 3D scene of the film it stands {{ SYS["away"] }} m away, and more is better. Losses as in the yearly simulation: buffer battery {{ f(100-100*A['buffer']) }} %, converter {{ f(100-100*A['converter']) }} %, own use {{ g(A['own_use_W']) }} W, ESTIMATE.</p>
+</section>
+
+<section id="generator" data-nav="The wind generator">
+  <h2>The wind generator</h2>
+  <div class="bench">
+    <div class="stage" id="gen-stage"><div class="gl" id="gen-gl"></div><p class="stage-note" id="gen-note"></p><div class="stage-bar" id="gen-views" role="group" aria-label="View"></div></div>
+    <div class="side">
+      <p class="lab">Wind at the rotor</p>
+      <div class="seg" id="gen-wind" role="group" aria-label="Wind at the rotor"></div>
+      <dl class="reads" id="gen-reads"></dl>
+      <p class="fine" id="gen-text" aria-live="polite"></p>
+      <div id="gen-sliders"></div>
+      <div class="toggles" id="gen-toggles" role="group" aria-label="Show"></div>
+      <div class="panel" id="gen-part" aria-live="polite"></div>
+      <div class="chips" id="gen-parts" role="group" aria-label="Main parts"></div>
+    </div>
+  </div>
+  <p class="fine">Shapes and positions from the CAD model. The colors are those of the film. {{ P['generator']['turns'] }} turns of {{ P['generator']['strands'] }} wires with {{ g(P['generator']['wire_d_bare']) }} mm make each coil. Charging starts at about {{ f(P['derived']['charging_starts_at_rpm']) }} turns a minute. Power, speed and heat: [SIM] with the wind of 20 years.</p>
+</section>
+
+<section id="where" data-nav="Where in Germany">
+  <h2>Where in Germany is the wind strong enough?</h2>
+  <p class="prose">From {{ N['hours_million'] }} million measured hours at {{ N['stations'] }} weather stations, 1996 to 2025. Click the map, type a town or choose a region.</p>
+  <div class="where">
+    <div class="map-col">
+      <div class="seg" id="map-modes" role="group" aria-label="What the map shows"></div>
+      <div class="map" id="map"></div>
+      <div class="legend map-legend" id="map-legend"></div>
+    </div>
+    <div class="side">
+      <div class="search"><label for="town">Town</label><input id="town" type="text" autocomplete="off" spellcheck="false" placeholder="for example Husum" role="combobox" aria-expanded="false" aria-controls="town-list" aria-autocomplete="list"><ul id="town-list" role="listbox" aria-label="Towns" hidden></ul></div>
+      <div class="search"><label for="region">Region</label><select id="region"></select></div>
+      <div id="place" aria-live="polite"><h3 id="place-name"></h3><p class="fine" id="place-sub"></p><p class="verdict-line" id="place-verdict"></p><dl class="facts" id="place-facts"></dl><p id="place-text"></p><button type="button" id="place-calc">Take this wind to the calculator</button></div>
+      <div class="rose-box"><div id="rose"></div><div><h3 id="rose-name"></h3><p class="legend"><span class="key"><i class="box" style="--c:#3f97ee"></i>energy</span><span class="key"><i class="box" style="--c:#5a6367"></i>time</span></p><p class="fine" id="rose-text"></p></div></div>
+    </div>
+  </div>
+  <p class="fine">Mean wind at {{ g(P['tower']['hub_height']/1000) }} m over open land, better half of every square kilometer. Between hedges about {{ V['hedge'] }} % of the gain is left, in a village about {{ V['village'] }} %. Typical error {{ g(N['error_rms']) }} m/s: the map finds the region, only a measurement tells you about your field. Price of electricity {{ f(D['price'],2) }} EUR per kWh, spare parts {{ f(D['upkeep']) }} EUR a year, ESTIMATE. Data: Deutscher Wetterdienst, CC BY 4.0, and BKG, dl-de/by-2-0, both processed.</p>
+  <details class="more"><summary>Do I need a permit? The rules in all 16 states</summary><p class="prose">This is research, not legal advice. Ask the building office in writing before you buy parts. In many states up to 10 m need no permit, but often not in residential areas.</p>{{ table([r[:5] for r in rows(RULES, "2. All 16 states")], "stack rules") }}</details>
+</section>
+
+<section id="calculator" data-nav="Calculator">
+  <h2>What would it give at your place?</h2>
+  <div class="calc">
+    <div id="calc-controls"></div>
+    <div>
+      <p class="verdict" id="calc-verdict" aria-live="polite"></p>
+      <dl class="facts" id="calc-facts"></dl>
+      <div class="formula" id="calc-formula"></div>
+      <p class="fine" id="calc-more"></p>
+      <div id="calc-chart"></div>
+    </div>
+  </div>
+  <p class="fine">The gain comes from the simulation of a house with four solar modules, both batteries and this machine, hour by hour over 20 years. [SIM] The page draws straight lines between the calculated winds. The months are rounded and do not add up exactly to the year. A single mean wind cannot describe a place completely: at 3 m/s the measured stations gave {{ low }} kWh, the map model {{ N['by_wind']['3.0']['gain_kwh'] }} kWh. Permit, foundations by a company and your own work are not in the price.</p>
+</section>
+
+<section id="proof" data-nav="Proof">
+  <h2>Proof: what the design is based on</h2>
+  <p class="prose">Every size comes from a calculation, and every main result was calculated a second time in a different way. This does not prove that the machine works. Only the tests can do that.</p>
+  {{ PROOF }}
+  <details class="more"><summary>Where the inputs come from</summary>{{ section(EV, "Where the inputs come from") }}</details>
+</section>
+
+<section id="schematic" data-nav="Schematic">
+  <h2>Schematic</h2>
+  <div class="paper" data-name="Schematic: wind generator, connection box, buffer battery, converter, Anker battery, house">{{ svg }}</div>
+  <div class="cols">
+    <div class="prose"><h3>Four barriers against storm and too much voltage</h3><ol>
+      <li><strong>The tail.</strong> It turns the rotor out of the wind. No electronics needed.</li>
+      <li><strong>The dump load.</strong> When all batteries are full, a heater takes the energy. The rotor stays loaded.</li>
+      <li><strong>The brake.</strong> Two relays short the coils and the rotor almost stops. Without power they close by themselves.</li>
+      <li><strong>The trip board.</strong> At {{ V['trip'] }} V it loads the generator within microseconds, also when the controller hangs.</li></ol>
+      <p><strong>One rule for you.</strong> Work on the wires only with the brake closed and the rotor standing still.</p></div>
+    <div><h3>What the controller does</h3>{{ table(rows(BOX, "Settings of the controller"), "stack") }}</div>
+  </div>
+  <h3>What happens when something breaks</h3>
+  {{ table(rows(BOX, "Protection, step by step"), "stack") }}
+</section>
+
+<section id="parts" data-nav="Parts and prices">
+  <h2>Parts and prices</h2>
+  <p class="prose">{{ len(D['L']) }} positions, {{ f(B['total_eur']) }} EUR together. {{ f(est) }} EUR of this are ESTIMATE. The Anker battery and the solar modules are not in this list, see <a href="{{ V1_PAGE }}#parts">version 1</a>. <strong>Order nothing for the generator before tests W1 to W3 are passed.</strong> Prices of {{ V['day'] }}.</p>
+  <div class="scroll">{{ BOM }}</div>
+</section>
+
+<section id="tests" data-nav="Tests">
+  <h2>Tests W1 to W{{ NTESTS }}</h2>
+  <p class="prose">None of these tests has been run. Do them in this order. Check a box when you have passed a test. The marks stay in this browser only.</p>
+  <ul class="gates">{{ GATES }}</ul>
+  {{ TESTLIST }}
+  <h3>Weights and loads for the tests</h3>
+  <div class="prose">{{ test_values() }}</div>
+</section>
+
+<section id="open" data-nav="Open questions">
+  <h2>Open questions</h2>
+  <div class="cols">
+    <div class="prose"><h3 class="first">What only a test can show</h3>{{ section(EV, "What only a test can show").replace("in tests.md", "in the section Tests") }}</div>
+    <div class="prose"><h3 class="first">Weak or unknown in the calculation</h3>{{ section(STRUCT, "Weak or unknown") }}</div>
+  </div>
+  <h3>Two questions for you</h3>
+  <div class="prose"><ol><li>How strong is the wind at your place? Measure it for at least 8 weeks in winter. Below {{ g(MAP['limits'][0]) }} m/s do not build the machine.</li><li>What does your building office say? Ask in writing: height, distance, noise.</li></ol></div>
+</section>
+
+<section id="licenses" data-nav="Licenses">
+  <h2>Licenses</h2>
+  <div class="prose">
+    <p><a href="https://github.com/artemsemdev/magnet-engine" target="_blank" rel="noreferrer">Magnet Engine</a>, designed by Artem Semenov. Free for your home under the Magnet Engine License, © 2026 Artem Semenov. The author must always be named. Commercial use of more than 10 machines needs a written agreement with the author.</p>
+    <p>Parts made by others: weather data from <a href="https://www.dwd.de" target="_blank" rel="noreferrer">Deutscher Wetterdienst</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noreferrer">CC BY 4.0</a>, processed. Borders and names: © <a href="https://www.bkg.bund.de" target="_blank" rel="noreferrer">BKG</a> 2026, <a href="https://www.govdata.de/dl-de/by-2-0" target="_blank" rel="noreferrer">dl-de/by-2-0</a>, processed. three.js: MIT License, © three.js authors. Sofia Sans: SIL Open Font License 1.1.</p>
+    <details><summary>Magnet Engine License, full text</summary><pre>{{ esc(open(os.path.join(C.REPO, "LICENSE"), encoding="utf-8").read()) }}</pre></details>
+    <details><summary>Licenses of three.js and Sofia Sans</summary><pre>{{ esc(rd("vendor/LICENSES.txt")) }}</pre></details>
+  </div>
+</section>
+</main>
+<footer>
+  <p>Built from the project files of version 2. [CALC] formula, [SIM] script that was run, ESTIMATE assumption, UNVERIFIED not confirmed.</p>
+</footer>
+<script id="data" type="application/json">{{DATA}}</script>
+<script id="geo" type="text/plain">{{GEO}}</script>
+<script id="glb" type="text/plain">{{GLB}}</script>
+<script id="mapdata" type="text/plain">{{MAP}}</script>
+<script>/*{{JS}}*/</script>
+</body>
+</html>
