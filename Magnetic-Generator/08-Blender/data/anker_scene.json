@@ -1,0 +1,131 @@
+{
+ "note": "Made by prepare_anker.py, do not edit. Evidence: [CALC] and [SIM], nothing has been built or tested.",
+ "sources": {
+  "house": "05-Simulations/anker_house.json",
+  "design": "03-Engineering/design_params.json",
+  "stream": "05-Simulations/stream_map.json",
+  "netlist": "06-Electronics/anker/anker-netlist.csv"
+ },
+ "dimensions": {
+  "battery_mm": [
+   460.0,
+   305.0,
+   355.0
+  ],
+  "module_mm": [
+   1762.0,
+   1134.0,
+   30.0
+  ],
+  "tilt_deg": 35.0,
+  "capacitor_mm": [
+   18.0,
+   35.5
+  ],
+  "box_mm": [
+   400.0,
+   200.0,
+   130.0
+  ],
+  "bridge_mm": [
+   28.5,
+   28.5,
+   10.0
+  ],
+  "resistor_mm": [
+   65.0,
+   47.5,
+   26.0
+  ],
+  "supply_box_mm": [
+   110.0,
+   130.0,
+   75.0
+  ],
+  "arrester_box_mm": [
+   110.0,
+   110.0,
+   60.0
+  ],
+  "buffer_battery_mm": [
+   65.0,
+   151.0,
+   95.0
+  ],
+  "fuse_holder_mm": [
+   18.0,
+   80.0,
+   60.0
+  ],
+  "isolator_mm": [
+   36.0,
+   82.0,
+   68.0
+  ],
+  "controller_mm": [
+   72.0,
+   90.0,
+   60.0
+  ],
+  "motor_valve_mm": [
+   105.0,
+   70.0,
+   105.0
+  ],
+  "pipe_mm": 63.0,
+  "hose_mm": 33.0,
+  "slab_mm": [
+   400.0,
+   400.0,
+   50.0
+  ],
+  "slabs": 28,
+  "drop_drawn_m": 1.95
+ },
+ "numbers": {
+  "case": "4 modules + 1 generator, 100 W",
+  "modules": 4,
+  "module_W": 440.0,
+  "solar_W": 1760.0,
+  "generator_W": 100,
+  "water_L_s": 2.1,
+  "drop_m": 11.0,
+  "generator_rpm": 865,
+  "battery_Wh": 5024.0,
+  "output_W": 800.0,
+  "backup_W": 2500.0,
+  "house_kwh": 3500,
+  "to_house_kwh": 1803,
+  "lowest": 1689,
+  "highest": 1959,
+  "share_pct": 52,
+  "mains_kwh": 1697,
+  "solar_alone_kwh": 1297,
+  "generator_adds_kwh": 506,
+  "december_kwh_day": 1.9,
+  "july_kwh_day": 7.0,
+  "outage_h": {
+   "40": 73.3,
+   "100": 34.8,
+   "200": 18.5,
+   "400": 9.6,
+   "800": 4.9
+  },
+  "outage_h_reserve_30": {
+   "40": 20.3,
+   "100": 9.7,
+   "200": 5.1,
+   "400": 2.7,
+   "800": 1.4
+  }
+ },
+ "parts": {
+  "C1": "1000 uF 100 V",
+  "R2": "1 ohm 100 W, on metal plate",
+  "F1": "10 A gPV",
+  "Q1": "16 A, 100 V DC or more",
+  "H1": "24 V",
+  "PS1": "27.6 V 1.4 A, floating (Mean Well DRC-60B)",
+  "BT1": "2 x 12 V 7 Ah AGM in series"
+ }
+}

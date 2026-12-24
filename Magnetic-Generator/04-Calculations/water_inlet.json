@@ -1,0 +1,181 @@
+{
+ "evidence": "[CALC]; loss factors, fitting bores and runner efficiency are ESTIMATES",
+ "note": "table for 10 m of NET head and 25 m of 50 mm pipe. The machine allows 11 m of STATIC drop; what it really gives there, also with 63 mm pipe: 05-Simulations/free_running.json",
+ "net_head_m": 10.0,
+ "nozzles": 2,
+ "jet_speed_mps": 13.59,
+ "rules": [
+  "bucket width 3.2 x jet with two nozzles, pitch circle at least 10 x jet: lecture slides, https://www.slideshare.net/ukasha1/pelton-turbine-1 (accessed 2026-12-24)",
+  "another text asks for a width of 4 to 5 x the jet: https://archive.nptel.ac.in/content/storage2/courses/112104117/chapter_7/7_5.html (accessed 2026-12-24)"
+ ],
+ "nozzle_for_2p35_L_s": {
+  "two_nozzles_mm": 10.49,
+  "chosen_mm": 10.5
+ },
+ "largest_jet_by_the_width_rule": {
+  "standard_bucket_mm": 9.4,
+  "flow_L_s": 1.88,
+  "wide_bucket_mm": 10.6
+ },
+ "nozzles_table": [
+  {
+   "nozzle_mm": 4.6,
+   "flow_L_s": 0.45,
+   "hydraulic_W": 44,
+   "shaft_W_at_65pct": 29,
+   "pitch_circle_over_jet": 32.6,
+   "pitch_circle_ok": true,
+   "standard_bucket_30mm": {
+    "width_over_jet": 6.52,
+    "width_ok": true,
+    "depth_over_jet": 1.78,
+    "notch_over_jet": 2.28
+   },
+   "wide_bucket_34mm": {
+    "width_over_jet": 7.39,
+    "width_ok": true,
+    "depth_over_jet": 2.37,
+    "notch_over_jet": 3.04
+   },
+   "speed_in_insert_bore_mps": 1.4,
+   "pipe_loss_25m_m": 0.13,
+   "fittings_loss_m": 0.07,
+   "gross_drop_for_10m_net_m": 10.2,
+   "drop_allowed": true
+  },
+  {
+   "nozzle_mm": 6.5,
+   "flow_L_s": 0.9,
+   "hydraulic_W": 88,
+   "shaft_W_at_65pct": 57,
+   "pitch_circle_over_jet": 23.1,
+   "pitch_circle_ok": true,
+   "standard_bucket_30mm": {
+    "width_over_jet": 4.62,
+    "width_ok": true,
+    "depth_over_jet": 1.26,
+    "notch_over_jet": 1.62
+   },
+   "wide_bucket_34mm": {
+    "width_over_jet": 5.23,
+    "width_ok": true,
+    "depth_over_jet": 1.68,
+    "notch_over_jet": 2.15
+   },
+   "speed_in_insert_bore_mps": 2.7,
+   "pipe_loss_25m_m": 0.43,
+   "fittings_loss_m": 0.29,
+   "gross_drop_for_10m_net_m": 10.7,
+   "drop_allowed": true
+  },
+  {
+   "nozzle_mm": 7.9,
+   "flow_L_s": 1.33,
+   "hydraulic_W": 131,
+   "shaft_W_at_65pct": 85,
+   "pitch_circle_over_jet": 19.0,
+   "pitch_circle_ok": true,
+   "standard_bucket_30mm": {
+    "width_over_jet": 3.8,
+    "width_ok": true,
+    "depth_over_jet": 1.04,
+    "notch_over_jet": 1.33
+   },
+   "wide_bucket_34mm": {
+    "width_over_jet": 4.3,
+    "width_ok": true,
+    "depth_over_jet": 1.38,
+    "notch_over_jet": 1.77
+   },
+   "speed_in_insert_bore_mps": 4.0,
+   "pipe_loss_25m_m": 0.84,
+   "fittings_loss_m": 0.63,
+   "gross_drop_for_10m_net_m": 11.5,
+   "drop_allowed": false
+  },
+  {
+   "nozzle_mm": 9.2,
+   "flow_L_s": 1.81,
+   "hydraulic_W": 177,
+   "shaft_W_at_65pct": 115,
+   "pitch_circle_over_jet": 16.3,
+   "pitch_circle_ok": true,
+   "standard_bucket_30mm": {
+    "width_over_jet": 3.26,
+    "width_ok": true,
+    "depth_over_jet": 0.89,
+    "notch_over_jet": 1.14
+   },
+   "wide_bucket_34mm": {
+    "width_over_jet": 3.7,
+    "width_ok": true,
+    "depth_over_jet": 1.18,
+    "notch_over_jet": 1.52
+   },
+   "speed_in_insert_bore_mps": 5.5,
+   "pipe_loss_25m_m": 1.44,
+   "fittings_loss_m": 1.16,
+   "gross_drop_for_10m_net_m": 12.6,
+   "drop_allowed": false
+  },
+  {
+   "nozzle_mm": 10.5,
+   "flow_L_s": 2.35,
+   "hydraulic_W": 231,
+   "shaft_W_at_65pct": 150,
+   "pitch_circle_over_jet": 14.3,
+   "pitch_circle_ok": true,
+   "standard_bucket_30mm": {
+    "width_over_jet": 2.86,
+    "width_ok": false,
+    "depth_over_jet": 0.78,
+    "notch_over_jet": 1.0
+   },
+   "wide_bucket_34mm": {
+    "width_over_jet": 3.24,
+    "width_ok": true,
+    "depth_over_jet": 1.04,
+    "notch_over_jet": 1.33
+   },
+   "speed_in_insert_bore_mps": 7.1,
+   "pipe_loss_25m_m": 2.28,
+   "fittings_loss_m": 1.97,
+   "gross_drop_for_10m_net_m": 14.2,
+   "drop_allowed": false
+  }
+ ],
+ "fittings_check": [
+  {
+   "flow_L_s": 0.9,
+   "old_half_inch_loss_m": 2.6,
+   "new_loss_m": 0.29
+  },
+  {
+   "flow_L_s": 1.33,
+   "old_half_inch_loss_m": 5.8,
+   "new_loss_m": 0.63
+  },
+  {
+   "flow_L_s": 2.35,
+   "old_half_inch_loss_m": 18.0,
+   "new_loss_m": 1.96
+  }
+ ],
+ "motorized_valve_extra_loss_m": {
+  "note": "one more valve per branch, 2 x 10.5 mm nozzles at 11 m static drop, 2.21 L/s in total; bore not stated by the maker, loss factor 1 is an ESTIMATE",
+  "bore_15_mm": 1.99,
+  "bore_20_mm": 0.63,
+  "bore_25_mm": 0.26
+ },
+ "new_fittings_at_2p35_L_s": {
+  "intake screen and entry": 0.16,
+  "tee 50 mm x 1 1/2 in, into the branch": 0.21,
+  "reducer 1 1/2 in to 1 in": 0.09,
+  "ball valve 1 in, full bore": 0.03,
+  "hose tail 1 in": 0.21,
+  "hose 25 mm, 0.6 m, one bend": 0.29,
+  "hose tail 3/4 in": 0.35,
+  "printed nozzle body": 0.23,
+  "entry of the nozzle insert": 0.39
+ }
+}

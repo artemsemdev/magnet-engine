@@ -1,0 +1,21 @@
+{
+ "objects": 610,
+ "part_objects": 399,
+ "unique_part_meshes": 56,
+ "missing_material": [],
+ "unapplied_scale": [],
+ "open_or_nonmanifold": {},
+ "inverted_normals": [],
+ "loose_vertices": [],
+ "generator_envelope_mm": [
+  271.7,
+  262.1,
+  263.2
+ ],
+ "envelope_as_in_CAD": true,
+ "magnets_N_S_toward_stator": [
+  16,
+  16
+ ],
+ "result": "pass"
+}

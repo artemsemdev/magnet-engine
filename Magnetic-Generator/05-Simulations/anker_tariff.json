@@ -1,0 +1,41 @@
+{
+ "cases": {
+  "no modules, Solarbank 3 + dynamic tariff": {
+   "bill_without_system": 1094,
+   "saved": 43,
+   "bill": 1050,
+   "charged_from_mains_kwh": 582
+  },
+  "4 modules, Solarbank 3 + fixed 0.33": {
+   "bill_without_system": 1154,
+   "saved": 465,
+   "bill": 689,
+   "charged_from_mains_kwh": 0
+  },
+  "4 modules, Solarbank 3 + dynamic tariff": {
+   "bill_without_system": 1094,
+   "saved": 456,
+   "bill": 638,
+   "charged_from_mains_kwh": 132
+  },
+  "4 modules, Solarbank 4 + fixed 0.33": {
+   "bill_without_system": 1154,
+   "saved": 517,
+   "bill": 637,
+   "charged_from_mains_kwh": 0
+  },
+  "4 modules, Solarbank 4 + dynamic tariff": {
+   "bill_without_system": 1094,
+   "saved": 511,
+   "bill": 583,
+   "charged_from_mains_kwh": 230
+  }
+ },
+ "mean_spot": {
+  "2024": 78.6,
+  "2025": 89.3,
+  "2026": 131.6
+ },
+ "fixed_part": 0.188,
+ "vat": 1.19
+}

@@ -1,0 +1,84 @@
+{
+ "evidence": "[SIM]",
+ "winding": {
+  "turns": 24,
+  "strands": 10,
+  "use": "charges a solar input of an Anker SOLIX battery (60 V absolute maximum, tracking up to 50 V on the newer model). For sites with 10 to 11 m of static drop (water surface at the intake to the nozzle); other drops: 05-Simulations/free_running.json"
+ },
+ "inductance_is_for_turns": 38,
+ "inductance": {
+  "L_coil_air_uH": 35.61539300811765,
+  "L_coil_with_steel_uH": 46.123992874415414,
+  "M_neighbor_uH": -1.7995488256040164,
+  "M_next_uH": -0.45824488017082354,
+  "L_sync_phase_uH": 193.527146320761
+ },
+ "emf_rms_phase_796": 9.111691729998626,
+ "emf_thd": 0.004287821063141788,
+ "rect_40W": {
+  "rpm": 822,
+  "V_bus": 19.861854515326048,
+  "I_dc": 2.015241068286121,
+  "P_dc": 40.026424911609176,
+  "I_phase_rms": 1.9928326460196262,
+  "P_copper": 1.2448741643728227,
+  "P_diode": 3.4259098160864054,
+  "T_em_mean": 0.5203019770385161,
+  "T_ripple_pp_pct": 190.82273438869095,
+  "balance_error_W": 0.0901973106526528,
+  "P_copper_dc_formula": 0.8486850396719773
+ },
+ "rect_70W": {
+  "rpm": 851,
+  "V_bus": 20.219904347734328,
+  "I_dc": 3.4690400818037688,
+  "P_dc": 70.14365863252867,
+  "I_phase_rms": 3.109480606349777,
+  "P_copper": 3.030815507387769,
+  "P_diode": 5.897368139066407,
+  "T_em_mean": 0.8889159114868651,
+  "T_ripple_pp_pct": 136.1520405963109,
+  "balance_error_W": 0.14524286453265667,
+  "P_copper_dc_formula": 2.5148447063813606
+ },
+ "rect_100W": {
+  "rpm": 865,
+  "V_bus": 20.20876031307756,
+  "I_dc": 4.955256030623397,
+  "P_dc": 100.13958141280033,
+  "I_phase_rms": 4.261610684210412,
+  "P_copper": 5.692870974321724,
+  "P_diode": 8.423935252059774,
+  "T_em_mean": 1.2636612397886928,
+  "T_ripple_pp_pct": 105.46712575218646,
+  "balance_error_W": 0.20931804173727997,
+  "P_copper_dc_formula": 5.131268427788544
+ },
+ "torque_check_flux_vs_lorentz_Nm": [
+  [
+   1.0,
+   0.4635733024846957,
+   0.46188070971146467
+  ],
+  [
+   6.3,
+   0.4636114150005415,
+   0.461921117554673
+  ],
+  [
+   13.700000000000001,
+   0.4636321515303006,
+   0.4619424635707629
+  ],
+  [
+   20.1,
+   0.46388630736637004,
+   0.4621771372593779
+  ],
+  [
+   33.3,
+   0.46403035755647715,
+   0.4622872906854825
+  ]
+ ]
+}

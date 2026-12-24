@@ -1,0 +1,423 @@
+{
+  "_about": "CAD-only dimensions chosen by the mechanical CAD engineer. Everything else is read from ../03-Engineering/design_params.json at run time. Units: mm unless stated. Every entry: value + reason. Fits are starting values (ESTIMATE) until calibration coupons are printed.",
+  "fits": {
+    "clear_m3": {
+      "value": 3.4,
+      "reason": "materials study section 6"
+    },
+    "clear_m4": {
+      "value": 4.5,
+      "reason": "materials study section 6"
+    },
+    "clear_m5": {
+      "value": 5.5,
+      "reason": "materials study section 6"
+    },
+    "insert_m3": {
+      "value": [
+        4.0,
+        6.7
+      ],
+      "reason": "hole diameter, depth for M3x5.7 heat-set insert (materials study)"
+    },
+    "insert_m4": {
+      "value": [
+        5.7,
+        9.1
+      ],
+      "reason": "hole diameter, depth for M4x8.1 heat-set insert"
+    },
+    "insert_m5": {
+      "value": [
+        6.5,
+        10.5
+      ],
+      "reason": "hole diameter, depth for M5x9.5 heat-set insert"
+    },
+    "coil_pocket": {
+      "value": 0.3,
+      "reason": "total width allowance of a coil pocket (print-settings-template.csv: +0.30 mm)"
+    }
+  },
+  "disc": {
+    "index_d": {
+      "value": 4.0,
+      "reason": "index hole; a 4 mm pin through both discs proves that the poles face each other and no disc is upside down"
+    },
+    "index_r": {
+      "value": 47.0,
+      "reason": "free ring between spacer sleeves (r 44) and stator bore (r 50)"
+    },
+    "index_deg": {
+      "value": 15.0,
+      "reason": "off the mirror axis of the spacer pattern, so a flipped or wrongly rotated disc cannot line up"
+    },
+    "jack_drill": {
+      "value": 5.0,
+      "reason": "core hole for M6; tapped only in the upper disc, a seat for the screw tips in the lower disc"
+    },
+    "access_deg": {
+      "value": 0.0,
+      "reason": "access holes at 0/180 deg sit between the hub screws at 45 + 90k deg"
+    },
+    "dowel_d": {
+      "value": 4.0,
+      "reason": "finished size 4 H7; the DXF holds a 3.4 mm pilot, because the holes are drilled and reamed through both parts with the centering rings on the shaft"
+    },
+    "dowel_hub": {
+      "value": [
+        26.0,
+        0.0,
+        180.0
+      ],
+      "reason": "radius, angles: in the 4 mm of hub flange between boss (r 23) and tooth gaps (r 27.2)"
+    },
+    "dowel_disc": {
+      "value": [
+        39.0,
+        90.0,
+        210.0
+      ],
+      "reason": "radius, angles: free places of the spacer circle; 90/210 deg is not symmetric, so the discs fit in one position only"
+    }
+  },
+  "spacer_bolt": {
+    "keeper_h": {
+      "value": 3.4,
+      "reason": "printed ring with hex pockets keeps the bolt heads from turning, so that the nuts can be tightened from above only"
+    }
+  },
+  "cage": {
+    "slot": {
+      "value": 0.5,
+      "reason": "radial slot length of the M3 holes: ASA grows 0.23 mm more than steel at r = 100 mm for +40 K"
+    },
+    "csk_d": {
+      "value": 6.6,
+      "reason": "M3 countersunk head; sunk 0.2 mm below the air-gap face"
+    },
+    "mark_depth": {
+      "value": 0.4,
+      "reason": "N/S marks are engraved, not raised: raised letters would use up the running clearance or lift the cage off the steel"
+    }
+  },
+  "bearing": {
+    "sleeve_od": {
+      "value": 35.0,
+      "reason": "aluminum tube 35x1.5 as bearing seat (materials study: no plastic bearing seat). Availability and bore tolerance UNVERIFIED; ream or select"
+    },
+    "sleeve_len": {
+      "value": 9.5,
+      "reason": "just shorter than the 10 mm bearing so that the cap touches the outer ring"
+    },
+    "shoulder_bore": {
+      "value": 27.5,
+      "reason": "touches only the outer ring of a 6201; abutment diameter to be checked against the bearing data sheet (UNVERIFIED)"
+    },
+    "cap_bolt_r": {
+      "value": 20.8,
+      "reason": "M3 between the sleeve pocket (r 17.6) and the boss edge (r 24)"
+    },
+    "cap_upper_t": {
+      "value": 5.0,
+      "reason": "1.7 mm wave-washer space plus 3.3 mm roof; ends at z = 46.5, 2 mm above boss_z of the design file"
+    },
+    "cap_lower_t": {
+      "value": 6.0,
+      "reason": "sunk screw heads and labyrinth groove; ends at z = -47.5, 3 mm below boss_z of the design file"
+    },
+    "wave_h": {
+      "value": 1.7,
+      "reason": "working height of the wave washer, UNVERIFIED until a dimensioned part is found; adjust with 0.1 mm shims"
+    },
+    "ring_shim": {
+      "value": [
+        12.0,
+        18.0,
+        1.0
+      ],
+      "reason": "DIN 988 12x18x1 between collar (OD 22) and inner ring so that the collar cannot rub on the shield"
+    }
+  },
+  "end_plate": {
+    "ribs": {
+      "value": 12,
+      "reason": "stiffness against rotor weight and bearing preload with ASA creep modulus"
+    },
+    "rib_w": {
+      "value": 5.0,
+      "reason": "solid rib with 2 x 5 walls"
+    },
+    "vent_n": {
+      "value": 12,
+      "reason": "cooling air inlet of the core, upper plate only"
+    },
+    "vent_w": {
+      "value": 3.0,
+      "reason": "finger-safe; cover with stainless insect mesh so that no steel chips reach the magnets"
+    }
+  },
+  "window": {
+    "panel_w": {
+      "value": 66.0,
+      "reason": "flat panels instead of bent ones: 3 mm polycarbonate cannot be bent cold to r = 117 mm"
+    },
+    "panel_r": {
+      "value": 109.0,
+      "reason": "distance of the panel mid plane from the axis; 1.35 mm wall to the housing inner radius with 3 mm sheet"
+    },
+    "slot_clear": {
+      "value": 0.3,
+      "reason": "materials study: slot for bought sheet +0.30 mm"
+    }
+  },
+  "stator": {
+    "channel": {
+      "value": [
+        104.5,
+        109.0,
+        7.0
+      ],
+      "reason": "wire channel r inner, r outer, depth; outside the coils (r 102.9), inside the tie rods (r 110.2)"
+    },
+    "conduit_offset_deg": {
+      "value": 8.0,
+      "reason": "cable shaft next to the 120 deg tie rod, inside the solid post of the window ring"
+    },
+    "conduit_d": {
+      "value": 9.0,
+      "reason": "three phase leads (10 x 0.57 mm strands, about 2.2 mm each) in sleeves, the star-point test wire and two NTC pairs"
+    },
+    "lead_groove": {
+      "value": [
+        86.5,
+        105.0,
+        6.3
+      ],
+      "reason": "r start, r end, width for 10 strands side by side (5.7 mm, winding anker60); was 4.6 for 7 strands. 0.8 mm depth does not exist in a 0.6 mm floor, so the groove goes through the floor and is closed with 0.05 mm polyimide tape from below before potting"
+    }
+  },
+  "tie_rod": {
+    "lug_floor": {
+      "value": [
+        7.5,
+        4.0,
+        4.5
+      ],
+      "reason": "depth of the core-nut pocket, floor of the drive-side flange, floor of the electronics flange"
+    },
+    "tail": {
+      "value": 1.0,
+      "reason": "thread standing out of the last nut"
+    }
+  },
+  "hydro": {
+    "wall": {
+      "value": 3.2,
+      "reason": "splash load only"
+    },
+    "nozzle_turn_deg": {
+      "value": -17.5,
+      "reason": "turns the nozzle pair so that the ports sit between the tie rods and inside the 300 mm envelope"
+    },
+    "tip_y": {
+      "value": 68.0,
+      "reason": "nozzle tip distance from the tangent point; clearance to the turning buckets is checked by verify_cad.py for both nozzle sets"
+    },
+    "body_inner_y": {
+      "value": 86.0,
+      "reason": "inner end of the nozzle body"
+    },
+    "port_y": {
+      "value": 108.0,
+      "reason": "flat port face; keeps the casing inside the 256 mm bed after the nozzle turn"
+    },
+    "body_outer_y": {
+      "value": 138.0,
+      "reason": "hose thread mouth, inside the 300 mm envelope"
+    },
+    "feet_deg": {
+      "value": [
+        73.0,
+        193.0,
+        313.0
+      ],
+      "reason": "clear of tie rods, nozzles and inspection window; three feet do not rock"
+    },
+    "foot_reach": {
+      "value": 140.0,
+      "reason": "wider stance than the casing, still inside r = 150"
+    },
+    "inspection": {
+      "value": [
+        56.0,
+        36.0,
+        270.0
+      ],
+      "reason": "opening width, height, angle: same side as the flat front of the electronics cap"
+    },
+    "foot_t": {
+      "value": 6.0,
+      "reason": "bucket root thickness"
+    },
+    "runner_plate_t": {
+      "value": 5.0,
+      "reason": "two plates + root = 16 mm, so the second taper-bush hub still fits above the shaft end"
+    },
+    "bucket_bolt_r": {
+      "value": 56.5,
+      "reason": "M4 through both plates and the bucket root"
+    },
+    "bucket_face": {
+      "value": 4.0,
+      "reason": "bucket rim plane ahead of the radial line"
+    },
+    "bucket_wall": {
+      "value": 1.6,
+      "reason": "4 lines of 0.4 mm"
+    },
+    "bucket_depth": {
+      "value": 8.2,
+      "reason": "standard bucket: 1.04 x a 7.9 mm jet"
+    },
+    "notch_w": {
+      "value": 10.5,
+      "reason": "standard bucket: 1.33 x a 7.9 mm jet"
+    },
+    "notch_r": {
+      "value": 84.0,
+      "reason": "inner end of the notch; the jet reaches r = 79"
+    },
+    "slinger_r": {
+      "value": 30.0,
+      "reason": "covers the lower bearing cap (r 24)"
+    },
+    "flange": {
+      "value": [
+        46.0,
+        17.0
+      ],
+      "reason": "nozzle flange size and half spacing of its four M4 screws"
+    },
+    "wide_bucket_width": {
+      "value": 34.0,
+      "reason": "pelton_bucket_wide: 3.2 x the 10.5 mm jet (rule of thumb for two nozzles)"
+    },
+    "wide_bucket_depth": {
+      "value": 10.9,
+      "reason": "pelton_bucket_wide: 1.04 x the 10.5 mm jet, same ratio as the standard bucket"
+    },
+    "wide_notch_w": {
+      "value": 14.0,
+      "reason": "pelton_bucket_wide: 1.33 x the 10.5 mm jet, same ratio as the standard bucket"
+    },
+    "slinger_spacer": {
+      "value": [
+        12.3,
+        20.0,
+        0.1
+      ],
+      "reason": "bore, outer diameter, axial play of the ring between runner hub and slinger: the slinger cannot slide down if its O-ring lets go (audit pass 3, C-24)"
+    },
+    "flange_inner_r": {
+      "value": 104.0,
+      "reason": "inner radius of the flanges of casing and electronics cap; clear of the ribs of the end plates (r 102)"
+    }
+  },
+  "thread": {
+    "G1/2": {
+      "value": [
+        20.955,
+        18.631,
+        1.814
+      ],
+      "reason": "ISO 228-1 major, minor, pitch (14 tpi); from memory, check with a real fitting"
+    },
+    "G3/4": {
+      "value": [
+        26.441,
+        24.117,
+        1.814
+      ],
+      "reason": "ISO 228-1 major, minor, pitch (14 tpi); from memory, check with a real fitting"
+    },
+    "allow": {
+      "value": 0.2,
+      "reason": "radial print allowance on male and female printed threads"
+    }
+  },
+  "electronics": {
+    "wall": {
+      "value": 2.4,
+      "reason": "6 lines of 0.4 mm"
+    },
+    "columns_deg": {
+      "value": [
+        30.0,
+        90.0,
+        150.0,
+        210.0,
+        330.0
+      ],
+      "reason": "lid screws, midway between the tie rods, except on the flat front"
+    },
+    "front_y": {
+      "value": -111.6,
+      "reason": "flat front, 88 mm wide, between the tie rods at 240 and 300 deg"
+    },
+    "vents": {
+      "value": [
+        [
+          5.5,
+          7.5
+        ],
+        [
+          26.0,
+          26.0
+        ]
+      ],
+      "reason": "height above the end plate and length of the two rows of slots; they feed the cooling-air inlets of the core"
+    },
+    "gland_z": {
+      "value": 36.0,
+      "reason": "height of the cable glands above the end plate"
+    },
+    "gland_holes": {
+      "value": [
+        20.5,
+        12.5
+      ],
+      "reason": "M20 gland for the generator cable to the connection box (4 x 2.5 mm2, about 11 mm outside, ESTIMATE), M12 gland for the wires of the two temperature sensors"
+    }
+  },
+  "tools": {
+    "jig_drill": {
+      "value": 3.2,
+      "reason": "3 mm pilot drill for all holes, then enlarge without the jig"
+    },
+    "jig_t": {
+      "value": 8.0,
+      "reason": "guides the drill over 2.5 diameters"
+    },
+    "template_t": {
+      "value": 4.0,
+      "reason": "thinner than the magnets, so it lifts off after gluing"
+    },
+    "gauge": {
+      "value": [
+        1.0,
+        1.2,
+        1.4,
+        1.6
+      ],
+      "reason": "tongues around the nominal 1.4 mm running clearance; multiples of the 0.2 mm layer"
+    },
+    "index_pin": {
+      "value": [
+        4.0,
+        70.0
+      ],
+      "reason": "diameter, length of the non-magnetic pin for the index holes; at least 58 mm, so that it guides the upper disc from the 50 mm start height down (audit pass 3, C-04)"
+    }
+  }
+}

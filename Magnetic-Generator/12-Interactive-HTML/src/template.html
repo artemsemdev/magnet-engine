@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Magnet generator and sun charge an Anker battery</title>
+<link rel="icon" href="data:,">
+<style>/*{{CSS}}*/</style>
+</head>
+<body>
+<a class="skip" href="#system">Skip to the 3D view</a>
+<header id="nav">
+  <a class="brand" href="#answer">MG-40<span>with Anker battery</span></a>
+  <button id="menu" type="button" aria-expanded="false" aria-controls="toc">Contents</button>
+  <nav id="toc" aria-label="Sections"></nav>
+  <p class="nav-status">Calculated and simulated.<br>Not built, not tested.</p>
+</header>
+<main>
+
+<section id="answer" data-nav="Answer">
+  <div class="hero">
+    <div>
+      <h1>Sun and a magnet generator charge an Anker battery. The battery supplies the house.</h1>
+      <p class="lead">In a house that uses {{ f(H['house_kwh']) }} kWh a year, four solar modules cover {{ full['share_pct'] }} %. With a stream, the magnet generator adds power day and night, except in frost and low water. Together they cover {{ share }} %. The mains supply the rest, so the house has power 24 hours a day.</p>
+      <p class="status"><strong>Nothing has been built or tested.</strong> All results on this page are calculations and simulations.</p>
+    </div>
+    <table class="stages">
+      <thead><tr><th></th><th>Stage 1<span>Battery and sun</span></th><th>Stage 2<span>Magnet generator</span></th></tr></thead>
+      <tbody>
+        <tr><th>For</th><td>every house with a mains connection</td><td>only with a stream: {{ g(SM['static_drop_m']) }} m of drop, {{ wide['water'] }} L/s</td></tr>
+        <tr><th>Parts</th><td class="big">{{ f(B['stage1']) }} EUR</td><td class="big">{{ f(B['stage2']) }} EUR <small>more</small></td></tr>
+        <tr><th>Energy a year</th><td class="big">{{ f(full['to_house_kwh']) }} kWh</td><td class="big">+{{ f(add) }} kWh</td></tr>
+        <tr><th>Saves a year</th><td>{{ f(full['saving_eur']) }} EUR</td><td>{{ f(add*M['price']) }} EUR more</td></tr>
+        <tr><th>Pays back after</th><td>{{ B['payback_stage1'] }}</td><td>{{ B['payback_stage2'] }}</td></tr>
+        <tr><th>Your work</th><td>about {{ V['work1'] }} hour a year</td><td>{{ V['work2'] }} hours more</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <ul class="plain">
+    <li><strong>Magnets alone give no energy.</strong> They give back in every turn exactly what they took. Something has to turn the shaft. Here it is falling water.</li>
+    <li><strong>One thing is not confirmed.</strong> Anker names its inputs for solar modules only. A bench test decides before you buy any part of the generator.</li>
+  </ul>
+</section>
+
+<section id="film" data-nav="The film">
+  <h2>The film</h2>
+  <video id="film-v" controls preload="none" playsinline poster="{{ POSTER }}" src="../11-Animations/magnet-engine-film.mp4"></video>
+  <p class="fine" id="film-t">72 seconds, with sound. An illustration from the 3D model and the simulation, not a test.</p>
+</section>
+
+<section id="system" data-nav="The system">
+  <h2>The system</h2>
+  <div class="bench">
+    <div class="stage" id="sys-stage"><div class="gl" id="sys-gl"></div><div class="stage-bar" id="sys-views" role="group" aria-label="View"></div></div>
+    <div class="side">
+      <div class="seg" id="sys-cases" role="group" aria-label="Examples"></div>
+      <div class="toggles" id="sys-toggles" role="group" aria-label="What is happening"></div>
+      <div id="sys-sliders"></div>
+      <div class="state" id="sys-state" aria-live="polite"></div>
+      <dl class="reads" id="sys-reads"></dl>
+      <div class="panel" id="sys-part" aria-live="polite"></div>
+    </div>
+  </div>
+  <p class="fine">Power of the sun: a sunny July noon in the weather records, {{ f(round(GRID['sun_w'],-1)) }} W from four modules. Losses as in the yearly simulation. The page assumes that the Anker feeds nothing into the mains, and that it slows down the modules before the generator. Test J8 has to show this. The battery keeps a reserve of {{ CTL['reserve_pct'] }} %. We assume that the backup socket may use it in a power cut; test J9 has to show this. Arrows show the direction, not the speed. The generator is drawn close to the house, and the pipe is shortened.</p>
+</section>
+
+<section id="generator" data-nav="The magnet generator">
+  <h2>The magnet generator</h2>
+  <div class="bench">
+    <div class="stage" id="gen-stage"><div class="gl" id="gen-gl"></div><p class="stage-note" id="gen-note"></p><div class="stage-bar" id="gen-views" role="group" aria-label="View"></div></div>
+    <div class="side">
+      <p class="lab">Water at {{ g(SM['static_drop_m']) }} m of drop</p>
+      <div class="seg" id="gen-water" role="group" aria-label="Water"></div>
+      <dl class="reads" id="gen-reads"></dl>
+      <p class="fine" id="gen-text" aria-live="polite"></p>
+      <div id="gen-sliders"></div>
+      <div class="toggles" id="gen-toggles" role="group" aria-label="Show"></div>
+      <div class="panel" id="gen-part" aria-live="polite"></div>
+      <div class="chips" id="gen-parts" role="group" aria-label="Main parts"></div>
+    </div>
+  </div>
+  <p class="fine">Shapes from the CAD model with the nozzles and buckets for {{ top['dc_w'] }} W. The rain cover is not drawn. {{ top['dc_w'] }} W need a {{ wide['pipe'] }} pipe, nozzles of {{ wide['nozzle'] }}, wide buckets and {{ g(top['water_l_s']) }} L/s. With standard buckets it is {{ std['w'] }} W from {{ std['water'] }} L/s. {{ W['turns'] }} turns of {{ W['strands'] }} strands keep the voltage below the {{ g(P['limits']['main_winding_input_absolute_max_V']) }} V limit of the Anker even when the wheel runs free: {{ f(sites[-1]['open_v']) }} V in the worst case. [CALC] Power, speed and temperature: simulation. The efficiency of the water wheel, {{ f(100*SM['runner_efficiency']) }} %, is an ESTIMATE.</p>
+</section>
+
+<section id="calculator" data-nav="Calculator">
+  <h2>What would it give in your house?</h2>
+  <div class="calc">
+    <div id="calc-controls"></div>
+    <div>
+      <p class="verdict" id="calc-verdict" aria-live="polite"></p>
+      <dl class="facts" id="calc-facts"></dl>
+      <p class="fine" id="calc-site"></p>
+      <div id="calc-chart"></div>
+    </div>
+  </div>
+  <p class="fine">Every value comes from the hour-by-hour simulation of {{ V['rec'] }} weather records of 20 years, run for {{ len(GRID['cases'])-len(CTRL) }} combinations. Between them the page draws straight lines. The generator stands still on {{ M['frost_days_pct'] }} % of the days because of frost and {{ f(100-100*M['uptime']) }} % of the time for other reasons, ESTIMATE. The battery is discharged down to {{ f(100*M['reserve']) }} %. In {{ len(CTRL) }} control cases the error was at most {{ f(ERR) }} kWh a year. Data: Deutscher Wetterdienst, CC BY 4.0. Prices for two modules and for three generators are derived from the parts list, ESTIMATE. Spare parts for each generator, {{ f(COST['spare']) }} EUR a year (ESTIMATE), are subtracted. The bench test for {{ f(COST['bench']) }} EUR, permits and your own work are not included.</p>
+</section>
+
+<section id="outage" data-nav="Power cut">
+  <h2>When the mains fail</h2>
+  <div class="cols">
+    <div class="prose">
+      <p>The backup socket of the Anker changes over to the battery within {{ V['ms'] }} ms (maker's value). All other sockets of the house are dead.</p>
+      <p><strong>Do not count on a full battery.</strong> With four modules it is at its lower limit during {{ full['hours_at_reserve_pct'] }} % of the year, with the generator during {{ one['hours_at_reserve_pct'] }} %. Then only the reserve is left that you set in the app.</p>
+      <p>With sun or water it lasts longer, because the inputs go on charging.</p>
+      <p><strong>Not confirmed:</strong> whether the backup socket may use the energy below the limit that you set. Ask Anker, then do test J9.</p>
+      <p class="lab">Reserve for power cuts</p><div class="seg" id="outage-reserve" role="group" aria-label="Reserve for power cuts"></div><p id="outage-text" aria-live="polite"></p>
+    </div>
+    <div><h3 class="first">Hours at the backup socket, by load</h3><p class="legend"><span class="key"><i class="box" style="--c:#35b266"></i>full battery</span><span class="key"><i class="box" style="--c:#f0a21c"></i>only the reserve</span></p><div id="outage-bars"></div><p class="fine">Without sun and without water. Full battery: [CALC] with the measured losses. Reserve: ESTIMATE, the Anker switches off at {{ CTL['empty_pct'] }} %.</p></div>
+  </div>
+  <p class="fine">This is not a system for a house without mains. With two generators power would still be missing for about {{ f(round(K['island_100_g']['hours_with_mains'],-1)) }} hours a year, in frost and low water. The Anker also needs the mains for its first start. [SIM]</p>
+</section>
+
+<section id="schematic" data-nav="Schematic">
+  <h2>Schematic</h2>
+  <div class="paper" data-name="Schematic: solar modules, generator, connection box, Anker battery, house">{{ svg }}</div>
+  <div class="cols">
+    <div class="prose"><h3>Four barriers against too much voltage</h3><ol>
+      <li><strong>The winding.</strong> {{ W['turns'] }} turns give at most {{ f(sites[-1]['open_v']) }} V, in the worst case and without load.</li>
+      <li><strong>The trip board.</strong> At {{ V['trip'] }} V it puts a resistor across the output. The wheel slows down.</li>
+      <li><strong>The water valves.</strong> They close by themselves when the Anker takes no power and in a fault. Without 24 V they close as well.</li>
+      <li><strong>One rule for you.</strong> Use the isolator and the plugs only when the wheel stands still.</li></ol></div>
+    <div><h3>What the controller of the valves does</h3>{{ table(rows(SYS_MD, "Running without a person"), "stack") }}<p class="fine">A lamp in the house is on when all is well and goes dark at every lasting fault. A button at the box starts the generator again. The 24 V come from the backup socket. A small buffer battery in the house keeps the valves working for about {{ V['buffer'] }} day without mains and without Anker. In hard frost shut the intake and empty the pipe.</p></div>
+  </div>
+</section>
+
+<section id="parts" data-nav="Parts and prices">
+  <h2>Parts and prices</h2>
+  <p class="prose">Order stage 1 when the model and the place are clear. Order nothing for the generator before {{ rows(TEST_MD, 'Tests J', '#' + text(TEST_MD))[1][1].replace(' passed', '') }} are passed. Prices of {{ V['day'] }}. Of stage 1, {{ f(est1) }} EUR are ESTIMATE, most of it the electrician.</p>
+  <div class="scroll">{{ bom }}</div>
+  <details class="more"><summary>All {{ len(GP) }} positions of the magnet generator, {{ f(B['generator_parts'],2) }} EUR</summary><div class="scroll">{{ genbom }}</div></details>
+</section>
+
+<section id="order" data-nav="Order of work">
+  <h2>Order of work, so that no money is lost</h2>
+  <div class="cols">
+    <div class="prose">{{ section(SYS_MD, "Order of work, so that no money is lost") }}
+      <h3>If the bench test fails: plan B</h3><p>{{ inline(rx(r"\*\*Plan B if the test fails:\*\* (.+)", sysmd, "plan B")[:1].upper() + rx(r"\*\*Plan B if the test fails:\*\* (.+)", sysmd, "plan B")[1:]) }}</p></div>
+    <div><h3 class="first">Why the bench test comes first</h3>
+      <p>The Anker looks for the best power of a solar module. How it reacts to a generator is not known. We simulated {{ settings }} settings of its tracker at {{ f(mp['best_w']) }} W. Share of the best possible power: [SIM]</p>
+      {{ table(tracker, "num") }}
+      <p class="fine">The lowest value belongs to the worst setting, the middle one to half of the settings.</p></div>
+  </div>
+</section>
+
+<section id="tests" data-nav="Tests">
+  <h2>Tests J1 to {{ TS[-1][0] }}</h2>
+  <p class="prose">None of these tests has been run. Check a box when you have passed a test. The marks stay in this browser only.</p>
+  <ul class="gates">{{ gate_html }}</ul>
+  <ol class="tests">{{ tests }}</ol>
+  <p class="fine">Stop at once when a plug at the Anker shows more than {{ V['stop'] }} V, when something smells or when the Anker reports a fault. Details: 15-Testing/anker-tests.md</p>
+</section>
+
+<section id="ideas" data-nav="Ideas we tested">
+  <h2>Ideas we tested</h2>
+  <p class="prose">Every idea was calculated or simulated. Nothing was built.</p>
+  {{ ideas }}
+</section>
+
+<section id="open" data-nav="Open questions">
+  <h2>Four questions for you</h2>
+  <div class="prose">{{ section(SYS_MD, "Open questions") }}</div>
+  <h3>What can still change the design</h3>
+  {{ table(rows("17-Final-Report/final-report.md", "7. What can still change the design"), "stack") }}
+</section>
+</main>
+<footer>
+  <p>Built from the project files of 2026-12-24. [CALC] formula, [SIM] script that was run, ESTIMATE assumption. This is not legal advice; the rules for Germany are in 03-Engineering/anker-system.md.</p>
+  <details><summary>Licenses</summary><p>Magnet generator, system and this page: MIT License, © 2026 Artem Semenov.</p><pre>{{ esc(rd("../../LICENSE")) }}</pre><p>Parts made by others: Weather data: Deutscher Wetterdienst, CC BY 4.0. three.js: MIT License, © three.js authors. Sofia Sans: SIL Open Font License 1.1.</p><pre>{{ esc(rd("vendor/LICENSES.txt")) }}</pre></details>
+</footer>
+<script id="data" type="application/json">{{DATA}}</script>
+<script id="geo" type="text/plain">{{GEO}}</script>
+<script id="glb" type="text/plain">{{GLB}}</script>
+<script>/*{{JS}}*/</script>
+</body>
+</html>

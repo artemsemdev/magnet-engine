@@ -1,0 +1,2460 @@
+{
+ "summary": {
+  "parts_checked": 69,
+  "printed_parts": 31,
+  "failures": [],
+  "result": "pass",
+  "runtime_s": 78
+ },
+ "evidence": "[CALC] checks on the CAD model; no part has been made or tested",
+ "parameters": {
+  "design": "A",
+  "hub": "chain sprocket 06B-1 Z20 for taper bush 1008, used as a flange hub"
+ },
+ "interference": {
+  "hydro": {
+   "instances": 399,
+   "pairs_tested": 1308,
+   "overlaps": [
+    {
+     "parts": [
+      "hub_sprocket",
+      "taper_bush"
+     ],
+     "pairs": 2,
+     "max_volume_mm3": 10.647,
+     "max_mean_depth_mm": 0.0099,
+     "example": [
+      "hub_rotor",
+      "bush_rotor"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    },
+    {
+     "parts": [
+      "shaft",
+      "taper_bush"
+     ],
+     "pairs": 2,
+     "max_volume_mm3": 1.117,
+     "max_mean_depth_mm": 0.0029,
+     "example": [
+      "bush_rotor",
+      "shaft"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    },
+    {
+     "parts": [
+      "nozzle_body",
+      "nozzle_insert_10p5"
+     ],
+     "pairs": 2,
+     "max_volume_mm3": 0.987,
+     "max_mean_depth_mm": 0.0099,
+     "example": [
+      "nozzle_body_A",
+      "nozzle_insert_A"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    },
+    {
+     "parts": [
+      "disc_steel",
+      "dowel_4x8"
+     ],
+     "pairs": 1,
+     "max_volume_mm3": 0.028,
+     "max_mean_depth_mm": 0.0012,
+     "example": [
+      "disc_lower",
+      "dowel_hub_2"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    },
+    {
+     "parts": [
+      "dowel_4x8",
+      "hub_sprocket"
+     ],
+     "pairs": 1,
+     "max_volume_mm3": 0.028,
+     "max_mean_depth_mm": 0.0012,
+     "example": [
+      "hub_rotor",
+      "dowel_hub_2"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    },
+    {
+     "parts": [
+      "disc_steel",
+      "dowel_4x40"
+     ],
+     "pairs": 4,
+     "max_volume_mm3": 0.023,
+     "max_mean_depth_mm": 0.0009,
+     "example": [
+      "disc_lower",
+      "dowel_disc_1"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    }
+   ],
+   "rotation_check": {
+    "angles_deg_vs_overlap_mm3": {
+     "0": 0.0,
+     "3.1": 0.0,
+     "7": 0.0,
+     "11.3": 0.0,
+     "15": 0.0,
+     "19.2": 0.0,
+     "23.5": 0.0,
+     "30": 0.0,
+     "37": 0.0,
+     "45": 0.0,
+     "52": 0.0,
+     "57": 0.0
+    },
+    "result": "pass"
+   }
+  },
+  "hydro_9p2": {
+   "instances": 399,
+   "pairs_tested": 1304,
+   "overlaps": [
+    {
+     "parts": [
+      "hub_sprocket",
+      "taper_bush"
+     ],
+     "pairs": 2,
+     "max_volume_mm3": 10.647,
+     "max_mean_depth_mm": 0.0099,
+     "example": [
+      "hub_rotor",
+      "bush_rotor"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    },
+    {
+     "parts": [
+      "shaft",
+      "taper_bush"
+     ],
+     "pairs": 2,
+     "max_volume_mm3": 1.117,
+     "max_mean_depth_mm": 0.0029,
+     "example": [
+      "bush_rotor",
+      "shaft"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    },
+    {
+     "parts": [
+      "nozzle_body",
+      "nozzle_insert_9p2"
+     ],
+     "pairs": 2,
+     "max_volume_mm3": 0.987,
+     "max_mean_depth_mm": 0.0099,
+     "example": [
+      "nozzle_body_A",
+      "nozzle_insert_A"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    },
+    {
+     "parts": [
+      "disc_steel",
+      "dowel_4x8"
+     ],
+     "pairs": 1,
+     "max_volume_mm3": 0.028,
+     "max_mean_depth_mm": 0.0012,
+     "example": [
+      "disc_lower",
+      "dowel_hub_2"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    },
+    {
+     "parts": [
+      "dowel_4x8",
+      "hub_sprocket"
+     ],
+     "pairs": 1,
+     "max_volume_mm3": 0.028,
+     "max_mean_depth_mm": 0.0012,
+     "example": [
+      "hub_rotor",
+      "dowel_hub_2"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    },
+    {
+     "parts": [
+      "disc_steel",
+      "dowel_4x40"
+     ],
+     "pairs": 4,
+     "max_volume_mm3": 0.023,
+     "max_mean_depth_mm": 0.0009,
+     "example": [
+      "disc_lower",
+      "dowel_disc_1"
+     ],
+     "intended": null,
+     "result": "line-to-line contact, mean depth below the 0.02 mm mesh tolerance"
+    }
+   ],
+   "rotation_check": {
+    "angles_deg_vs_overlap_mm3": {
+     "0": 0.0,
+     "3.1": 0.0,
+     "7": 0.0,
+     "11.3": 0.0,
+     "15": 0.0,
+     "19.2": 0.0,
+     "23.5": 0.0,
+     "30": 0.0,
+     "37": 0.0,
+     "45": 0.0,
+     "52": 0.0,
+     "57": 0.0
+    },
+    "result": "pass"
+   }
+  }
+ },
+ "tool_access": [
+  {
+   "fastener": "nut_rotor*",
+   "tool": "deep 8 mm socket (18 mm bore for the bolt end) from above, upper end plate not yet fitted",
+   "result": "free"
+  },
+  {
+   "fastener": "nut_core_top*",
+   "tool": "deep 8 mm socket (18 mm bore for the bolt end)",
+   "result": "free"
+  },
+  {
+   "fastener": "nut_core_bottom*",
+   "tool": "deep 8 mm socket (18 mm bore for the bolt end), held while the top nut is turned",
+   "result": "free"
+  },
+  {
+   "fastener": "screw_cap*",
+   "tool": "2.5 mm hex key",
+   "result": "free"
+  },
+  {
+   "fastener": "screw_nozzle*",
+   "tool": "3 mm hex key from outside",
+   "result": "free"
+  },
+  {
+   "fastener": "screw_foot*",
+   "tool": "4 mm hex key",
+   "result": "free"
+  },
+  {
+   "fastener": "screw_window*",
+   "tool": "2.5 mm hex key",
+   "result": "free"
+  },
+  {
+   "fastener": "screw_lid*",
+   "tool": "2.5 mm hex key",
+   "result": "free"
+  },
+  {
+   "fastener": "bush_runner*",
+   "tool": "3 mm hex key into both grub screws",
+   "result": "free"
+  },
+  {
+   "fastener": "bush_rotor*",
+   "tool": "3 mm hex key through the open top before step 6",
+   "result": "free"
+  }
+ ],
+ "distances_mm": {
+  "hub_to_sleeve": 1.7,
+  "hub_to_stator_rim": 18.366,
+  "sleeve_to_stator_rim": 6.0,
+  "hub_to_upper_disc": 6.7,
+  "dowel_to_hub_teeth": 4.7,
+  "dowel_tip_to_upper_plate": 5.826,
+  "nut_to_cage": 16.704,
+  "washer_to_cage": 15.0,
+  "sleeve_to_cage": 15.0,
+  "nut_to_upper_plate": 2.192,
+  "bolt_tip_to_upper_plate": 1.626,
+  "bolt_head_to_lower_plate": 4.0,
+  "hub_screw_to_collar": 7.217,
+  "cage_lower_to_stator": 1.4,
+  "cage_upper_to_stator": 1.4,
+  "coil_to_coil": 1.616
+ },
+ "swept_clearance": {
+  "hydro": {
+   "method": "(r, z) projection, full turn, point spacing up to 1.6 mm; intended contacts of the shaft stack excluded",
+   "smallest": [
+    {
+     "rotating": "slinger",
+     "static": "bearing_cap_lower",
+     "clearance_mm": 0.78,
+     "at_r_z": [
+      16.0,
+      -47.5
+     ]
+    },
+    {
+     "rotating": "shaft",
+     "static": "bearing_cap_lower",
+     "clearance_mm": 0.81,
+     "at_r_z": [
+      6.0,
+      -47.3
+     ]
+    },
+    {
+     "rotating": "shaft",
+     "static": "bearing_cap_upper",
+     "clearance_mm": 1.01,
+     "at_r_z": [
+      6.0,
+      44.2
+     ]
+    },
+    {
+     "rotating": "cage_lower",
+     "static": "stator_carrier",
+     "clearance_mm": 1.4,
+     "at_r_z": [
+      58.93,
+      -6.9
+     ]
+    },
+    {
+     "rotating": "cage_upper",
+     "static": "stator_carrier",
+     "clearance_mm": 1.4,
+     "at_r_z": [
+      59.66,
+      6.9
+     ]
+    },
+    {
+     "rotating": "slinger",
+     "static": "screw_m3x16",
+     "clearance_mm": 1.5,
+     "at_r_z": [
+      20.37,
+      -49.0
+     ]
+    },
+    {
+     "rotating": "screw_m3_csk",
+     "static": "stator_carrier",
+     "clearance_mm": 1.6,
+     "at_r_z": [
+      88.0,
+      -7.1
+     ]
+    },
+    {
+     "rotating": "bolt_m5_hex",
+     "static": "end_plate_upper",
+     "clearance_mm": 1.61,
+     "at_r_z": [
+      41.5,
+      26.5
+     ]
+    },
+    {
+     "rotating": "magnet",
+     "static": "stator_carrier",
+     "clearance_mm": 2.0,
+     "at_r_z": [
+      65.82,
+      -7.5
+     ]
+    },
+    {
+     "rotating": "cage_lower",
+     "static": "coil",
+     "clearance_mm": 2.0,
+     "at_r_z": [
+      58.93,
+      -6.9
+     ]
+    },
+    {
+     "rotating": "cage_upper",
+     "static": "coil",
+     "clearance_mm": 2.0,
+     "at_r_z": [
+      58.93,
+      6.9
+     ]
+    },
+    {
+     "rotating": "locknut_m5",
+     "static": "end_plate_upper",
+     "clearance_mm": 2.15,
+     "at_r_z": [
+      42.7,
+      24.5
+     ]
+    },
+    {
+     "rotating": "screw_m3_csk",
+     "static": "coil",
+     "clearance_mm": 2.2,
+     "at_r_z": [
+      88.0,
+      -7.1
+     ]
+    },
+    {
+     "rotating": "magnet",
+     "static": "coil",
+     "clearance_mm": 2.6,
+     "at_r_z": [
+      65.82,
+      -7.5
+     ]
+    },
+    {
+     "rotating": "collar",
+     "static": "end_plate_lower",
+     "clearance_mm": 2.73,
+     "at_r_z": [
+      11.0,
+      -28.75
+     ]
+    },
+    {
+     "rotating": "collar",
+     "static": "end_plate_upper",
+     "clearance_mm": 2.73,
+     "at_r_z": [
+      11.0,
+      26.69
+     ]
+    },
+    {
+     "rotating": "bolt_m5_hex",
+     "static": "end_plate_lower",
+     "clearance_mm": 4.0,
+     "at_r_z": [
+      35.0,
+      -22.0
+     ]
+    },
+    {
+     "rotating": "bolt_keeper",
+     "static": "end_plate_lower",
+     "clearance_mm": 4.1,
+     "at_r_z": [
+      32.96,
+      -21.9
+     ]
+    },
+    {
+     "rotating": "slinger",
+     "static": "end_plate_lower",
+     "clearance_mm": 4.5,
+     "at_r_z": [
+      28.24,
+      -49.0
+     ]
+    },
+    {
+     "rotating": "ring_shim",
+     "static": "end_plate_lower",
+     "clearance_mm": 4.73,
+     "at_r_z": [
+      9.0,
+      -31.0
+     ]
+    },
+    {
+     "rotating": "ring_shim",
+     "static": "end_plate_upper",
+     "clearance_mm": 4.73,
+     "at_r_z": [
+      9.0,
+      31.0
+     ]
+    },
+    {
+     "rotating": "screw_m3_csk",
+     "static": "end_plate_lower",
+     "clearance_mm": 4.9,
+     "at_r_z": [
+      89.5,
+      -21.1
+     ]
+    }
+   ]
+  },
+  "hydro_9p2": {
+   "method": "(r, z) projection, full turn, point spacing up to 1.6 mm; intended contacts of the shaft stack excluded",
+   "smallest": [
+    {
+     "rotating": "slinger",
+     "static": "bearing_cap_lower",
+     "clearance_mm": 0.78,
+     "at_r_z": [
+      16.0,
+      -47.5
+     ]
+    },
+    {
+     "rotating": "shaft",
+     "static": "bearing_cap_lower",
+     "clearance_mm": 0.81,
+     "at_r_z": [
+      6.0,
+      -47.3
+     ]
+    },
+    {
+     "rotating": "shaft",
+     "static": "bearing_cap_upper",
+     "clearance_mm": 1.01,
+     "at_r_z": [
+      6.0,
+      44.2
+     ]
+    },
+    {
+     "rotating": "cage_lower",
+     "static": "stator_carrier",
+     "clearance_mm": 1.4,
+     "at_r_z": [
+      58.93,
+      -6.9
+     ]
+    },
+    {
+     "rotating": "cage_upper",
+     "static": "stator_carrier",
+     "clearance_mm": 1.4,
+     "at_r_z": [
+      59.66,
+      6.9
+     ]
+    },
+    {
+     "rotating": "slinger",
+     "static": "screw_m3x16",
+     "clearance_mm": 1.5,
+     "at_r_z": [
+      20.37,
+      -49.0
+     ]
+    },
+    {
+     "rotating": "screw_m3_csk",
+     "static": "stator_carrier",
+     "clearance_mm": 1.6,
+     "at_r_z": [
+      88.0,
+      -7.1
+     ]
+    },
+    {
+     "rotating": "bolt_m5_hex",
+     "static": "end_plate_upper",
+     "clearance_mm": 1.61,
+     "at_r_z": [
+      41.5,
+      26.5
+     ]
+    },
+    {
+     "rotating": "magnet",
+     "static": "stator_carrier",
+     "clearance_mm": 2.0,
+     "at_r_z": [
+      65.82,
+      -7.5
+     ]
+    },
+    {
+     "rotating": "cage_lower",
+     "static": "coil",
+     "clearance_mm": 2.0,
+     "at_r_z": [
+      58.93,
+      -6.9
+     ]
+    },
+    {
+     "rotating": "cage_upper",
+     "static": "coil",
+     "clearance_mm": 2.0,
+     "at_r_z": [
+      58.93,
+      6.9
+     ]
+    },
+    {
+     "rotating": "locknut_m5",
+     "static": "end_plate_upper",
+     "clearance_mm": 2.15,
+     "at_r_z": [
+      42.7,
+      24.5
+     ]
+    },
+    {
+     "rotating": "screw_m3_csk",
+     "static": "coil",
+     "clearance_mm": 2.2,
+     "at_r_z": [
+      88.0,
+      -7.1
+     ]
+    },
+    {
+     "rotating": "magnet",
+     "static": "coil",
+     "clearance_mm": 2.6,
+     "at_r_z": [
+      65.82,
+      -7.5
+     ]
+    },
+    {
+     "rotating": "collar",
+     "static": "end_plate_lower",
+     "clearance_mm": 2.73,
+     "at_r_z": [
+      11.0,
+      -28.75
+     ]
+    },
+    {
+     "rotating": "collar",
+     "static": "end_plate_upper",
+     "clearance_mm": 2.73,
+     "at_r_z": [
+      11.0,
+      26.69
+     ]
+    },
+    {
+     "rotating": "bolt_m5_hex",
+     "static": "end_plate_lower",
+     "clearance_mm": 4.0,
+     "at_r_z": [
+      35.0,
+      -22.0
+     ]
+    },
+    {
+     "rotating": "bolt_keeper",
+     "static": "end_plate_lower",
+     "clearance_mm": 4.1,
+     "at_r_z": [
+      32.96,
+      -21.9
+     ]
+    },
+    {
+     "rotating": "slinger",
+     "static": "end_plate_lower",
+     "clearance_mm": 4.5,
+     "at_r_z": [
+      28.24,
+      -49.0
+     ]
+    },
+    {
+     "rotating": "ring_shim",
+     "static": "end_plate_lower",
+     "clearance_mm": 4.73,
+     "at_r_z": [
+      9.0,
+      -31.0
+     ]
+    },
+    {
+     "rotating": "ring_shim",
+     "static": "end_plate_upper",
+     "clearance_mm": 4.73,
+     "at_r_z": [
+      9.0,
+      31.0
+     ]
+    },
+    {
+     "rotating": "pelton_bucket",
+     "static": "nozzle_insert_9p2",
+     "clearance_mm": 4.89,
+     "at_r_z": [
+      92.77,
+      -80.25
+     ]
+    }
+   ]
+  }
+ },
+ "polarity": {
+  "facing_pairs_opposite": true,
+  "same_magnetization_direction": true,
+  "alternating": true,
+  "max_axis_offset_mm": 0.0,
+  "cages_interchangeable": {
+   "difference_mm3_after_turn_by_one_pole": 117.3,
+   "note": "the rest is the UP/LOW label; either cage fits either disc and always gives opposite facing poles"
+  }
+ },
+ "envelope_mm": {
+  "hydro": [
+   271.7,
+   262.1,
+   263.2
+  ],
+  "limit": 300,
+  "note": "z along the shaft, feet included, connection box not included",
+  "result": {
+   "hydro": "pass"
+  }
+ },
+ "mass_kg": {
+  "hydro": {
+   "total": 7.46,
+   "rotating": 4.33
+  },
+  "note": "printed parts counted solid; without cable and connection box"
+ },
+ "end_plate_stiffness": {
+  "method": "ring-stiffened plate, smeared ribs, no shear deformation and no boss tilt",
+  "running_clearance_mm": 1.4,
+  "cases": [
+   {
+    "case": "short term, 23 C",
+    "load_N": 64.3,
+    "deflection_mm": 0.041
+   },
+   {
+    "case": "1 year creep, 40 C",
+    "load_N": 64.3,
+    "deflection_mm": 0.124
+   }
+  ],
+  "note": "The rotor sinks by this amount toward the lower side; correct it once with shims."
+ },
+ "parts": {
+  "disc_steel": {
+   "id": "disc_steel",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 122402.7958010186
+  },
+  "magnet": {
+   "id": "magnet",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 3429.104930061025
+  },
+  "hub_sprocket": {
+   "id": "hub_sprocket",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 20709.873416977225
+  },
+  "taper_bush": {
+   "id": "taper_bush",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 18136.946166789803
+  },
+  "shaft": {
+   "id": "shaft",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 16715.350557039266
+  },
+  "collar": {
+   "id": "collar",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 3043.452093327944
+  },
+  "ring_shim": {
+   "id": "ring_shim",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 141.3716694115407
+  },
+  "sleeve": {
+   "id": "sleeve",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 1390.9401473768808
+  },
+  "washer_m5": {
+   "id": "washer_m5",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 56.4779819299105
+  },
+  "cage_lower": {
+   "id": "cage_lower",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 94996.73361881271,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 94908.5,
+    "volume_error_pct": -0.093,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     200.0,
+     200.0,
+     7.6
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 13658.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2437,
+     "min_mm": 0.32,
+     "p1_mm": 0.6,
+     "p5_mm": 0.6,
+     "share_below_1p2": 0.0854,
+     "thinnest_at": [
+      -67.6,
+      66.7,
+      0.2
+     ]
+    },
+    "thin_walls_intended": "0.6 mm lip over the magnets (design file)",
+    "triangles": 41104,
+    "overhang_mm2": {
+     "steeper_than_45deg": 149,
+     "horizontal": 147
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.59
+   }
+  },
+  "cage_upper": {
+   "id": "cage_upper",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 94998.37442643769,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 94910.1,
+    "volume_error_pct": -0.093,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     200.0,
+     200.0,
+     7.6
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 13658.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2446,
+     "min_mm": 0.55,
+     "p1_mm": 0.6,
+     "p5_mm": 0.6,
+     "share_below_1p2": 0.094,
+     "thinnest_at": [
+      67.6,
+      66.6,
+      0.0
+     ]
+    },
+    "thin_walls_intended": "0.6 mm lip over the magnets (design file)",
+    "triangles": 41226,
+    "overhang_mm2": {
+     "steeper_than_45deg": 149,
+     "horizontal": 147
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.59
+   }
+  },
+  "centering_ring": {
+   "id": "centering_ring",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 800.2264807223922
+  },
+  "dowel_4x8": {
+   "id": "dowel_4x8",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 98.65438690312908
+  },
+  "dowel_4x40": {
+   "id": "dowel_4x40",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 500.7782465626228
+  },
+  "bolt_keeper": {
+   "id": "bolt_keeper",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 8809.880878514652,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 8800.6,
+    "volume_error_pct": -0.106,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     90.0,
+     90.0,
+     3.4
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 2588.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2838,
+     "min_mm": 1.81,
+     "p1_mm": 1.83,
+     "p5_mm": 1.99,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      -43.1,
+      -2.3,
+      3.2
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 840,
+    "overhang_mm2": {
+     "steeper_than_45deg": 0,
+     "horizontal": 0
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "coil": {
+   "id": "coil",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 15274.489815086672
+  },
+  "stator_carrier": {
+   "id": "stator_carrier",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 187032.99777950786,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 186828.6,
+    "volume_error_pct": -0.109,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     240.0,
+     240.0,
+     11.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 35809.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2682,
+     "min_mm": 0.6,
+     "p1_mm": 0.6,
+     "p5_mm": 0.6,
+     "share_below_1p2": 0.3315,
+     "thinnest_at": [
+      58.6,
+      33.3,
+      0.6
+     ]
+    },
+    "thin_walls_intended": "0.6 mm pocket floor (design file); 1.25 mm wall between wire channel and tie rods",
+    "triangles": 23124,
+    "overhang_mm2": {
+     "steeper_than_45deg": 159,
+     "horizontal": 159
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.59
+   }
+  },
+  "end_plate_lower": {
+   "id": "end_plate_lower",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 326436.6839310113,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 326190.0,
+    "volume_error_pct": -0.076,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     240.0,
+     240.0,
+     18.5
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 44348.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2955,
+     "min_mm": 3.78,
+     "p1_mm": 5.0,
+     "p5_mm": 5.0,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      9.7,
+      -9.7,
+      3.4
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 5032,
+    "overhang_mm2": {
+     "steeper_than_45deg": 76,
+     "horizontal": 76
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "end_plate_upper": {
+   "id": "end_plate_upper",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 326855.914405362,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 326613.2,
+    "volume_error_pct": -0.074,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     240.0,
+     240.0,
+     18.5
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 41137.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2714,
+     "min_mm": 1.93,
+     "p1_mm": 5.0,
+     "p5_mm": 5.0,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      13.1,
+      -14.1,
+      12.9
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 11012,
+    "overhang_mm2": {
+     "steeper_than_45deg": 1171,
+     "horizontal": 321
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "bearing_sleeve": {
+   "id": "bearing_sleeve",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 1499.7177930074267
+  },
+  "bearing": {
+   "id": "bearing",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 6425.939277358709
+  },
+  "wave_washer": {
+   "id": "wave_washer",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 61.96930189695461
+  },
+  "bearing_cap_upper": {
+   "id": "bearing_cap_upper",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 6760.420976532307,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 6755.2,
+    "volume_error_pct": -0.077,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     48.0,
+     48.0,
+     5.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 1529.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2822,
+     "min_mm": 1.48,
+     "p1_mm": 1.74,
+     "p5_mm": 3.0,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      16.9,
+      -17.0,
+      4.8
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 3080,
+    "overhang_mm2": {
+     "steeper_than_45deg": 89,
+     "horizontal": 89
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "bearing_cap_lower": {
+   "id": "bearing_cap_lower",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 7140.853707916889,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 7138.7,
+    "volume_error_pct": -0.031,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     48.0,
+     48.0,
+     6.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 1174.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 1866,
+     "min_mm": 1.11,
+     "p1_mm": 1.17,
+     "p5_mm": 2.7,
+     "share_below_1p2": 0.0113,
+     "thinnest_at": [
+      12.7,
+      -12.6,
+      5.2
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 3752,
+    "overhang_mm2": {
+     "steeper_than_45deg": 592,
+     "horizontal": 0
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "window_ring": {
+   "id": "window_ring",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 106120.0096843385,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 106019.5,
+    "volume_error_pct": -0.095,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     240.0,
+     240.0,
+     20.5
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 9725.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2600,
+     "min_mm": 1.35,
+     "p1_mm": 1.5,
+     "p5_mm": 1.5,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      0.1,
+      106.0,
+      2.9
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 3750,
+    "overhang_mm2": {
+     "steeper_than_45deg": 508,
+     "horizontal": 508
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "window_panel": {
+   "id": "window_panel",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 3722.4
+  },
+  "tie_rod": {
+   "id": "tie_rod",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 1987.7453621866812
+  },
+  "locknut_m5": {
+   "id": "locknut_m5",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 159.99216789385355
+  },
+  "bolt_m5_hex": {
+   "id": "bolt_m5_hex",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 1077.5626242698436
+  },
+  "screw_m4_button": {
+   "id": "screw_m4_button",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 159.0423731497042
+  },
+  "screw_m3_csk": {
+   "id": "screw_m3_csk",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 109.63323391409479
+  },
+  "nut_m3": {
+   "id": "nut_m3",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 45.45343871430099
+  },
+  "screw_m3x16": {
+   "id": "screw_m3x16",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 175.44133188102396
+  },
+  "jack_screw": {
+   "id": "jack_screw",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 2608.3568720984263
+  },
+  "index_pin": {
+   "id": "index_pin",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 833.4121711198122
+  },
+  "hydro_casing": {
+   "id": "hydro_casing",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 392928.1954796475,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 392878.9,
+    "volume_error_pct": -0.013,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     251.88,
+     240.0,
+     75.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 12316.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2525,
+     "min_mm": 1.22,
+     "p1_mm": 2.4,
+     "p5_mm": 2.4,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      -120.0,
+      0.0,
+      5.2
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 18598,
+    "overhang_mm2": {
+     "steeper_than_45deg": 2387,
+     "horizontal": 1245
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "inspection_window": {
+   "id": "inspection_window",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 11435.049566773501
+  },
+  "foot": {
+   "id": "foot",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 19741.933644457815,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 19742.2,
+    "volume_error_pct": 0.001,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     42.0,
+     60.0,
+     22.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 906.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2652,
+     "min_mm": 4.5,
+     "p1_mm": 4.87,
+     "p5_mm": 6.21,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      -3.0,
+      30.0,
+      21.0
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 336,
+    "overhang_mm2": {
+     "steeper_than_45deg": 35,
+     "horizontal": 9
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "screw_m5x16": {
+   "id": "screw_m5x16",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 559.7792341197924
+  },
+  "insert_m5": {
+   "id": "insert_m5",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 121.84274407866317
+  },
+  "slinger": {
+   "id": "slinger",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 24571.60565689741,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 24548.7,
+    "volume_error_pct": -0.093,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     60.0,
+     60.0,
+     12.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 2431.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2708,
+     "min_mm": 2.0,
+     "p1_mm": 2.0,
+     "p5_mm": 2.0,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      -12.6,
+      -6.1,
+      11.4
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 2184,
+    "overhang_mm2": {
+     "steeper_than_45deg": 63,
+     "horizontal": 63
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "oring_12x2": {
+   "id": "oring_12x2",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 81.66347551966955
+  },
+  "slinger_spacer": {
+   "id": "slinger_spacer",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 1738.493757245356,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 1736.9,
+    "volume_error_pct": -0.093,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     20.0,
+     20.0,
+     8.9
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 195.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 3000,
+     "min_mm": 3.85,
+     "p1_mm": 3.85,
+     "p5_mm": 3.85,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      3.5,
+      -5.1,
+      6.5
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 672,
+    "overhang_mm2": {
+     "steeper_than_45deg": 0,
+     "horizontal": 0
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "runner_plate_upper": {
+   "id": "runner_plate_upper",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 85762.04725302725,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 85682.1,
+    "volume_error_pct": -0.093,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     128.0,
+     128.0,
+     11.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 12168.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2874,
+     "min_mm": 2.35,
+     "p1_mm": 2.35,
+     "p5_mm": 2.35,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      -39.0,
+      29.7,
+      2.3
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 10504,
+    "overhang_mm2": {
+     "steeper_than_45deg": 220,
+     "horizontal": 220
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "runner_plate_lower": {
+   "id": "runner_plate_lower",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 57815.302944672214,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 57761.4,
+    "volume_error_pct": -0.093,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     128.0,
+     128.0,
+     5.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 12388.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2904,
+     "min_mm": 2.35,
+     "p1_mm": 2.35,
+     "p5_mm": 2.35,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      -35.2,
+      33.1,
+      2.3
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 8824,
+    "overhang_mm2": {
+     "steeper_than_45deg": 0,
+     "horizontal": 0
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "pelton_bucket": {
+   "id": "pelton_bucket",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 4454.991057713886,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 4454.0,
+    "volume_error_pct": -0.023,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     52.88,
+     30.02,
+     12.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 349.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2374,
+     "min_mm": 0.84,
+     "p1_mm": 1.52,
+     "p5_mm": 1.56,
+     "share_below_1p2": 0.0046,
+     "thinnest_at": [
+      8.7,
+      -0.4,
+      0.0
+     ]
+    },
+    "thin_walls_intended": "splitter ridge 0.8 mm; cup wall 1.6 mm",
+    "triangles": 5874,
+    "overhang_mm2": {
+     "steeper_than_45deg": 280,
+     "horizontal": 43
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "pelton_bucket_wide": {
+   "id": "pelton_bucket_wide",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 4776.578145526575,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 4771.6,
+    "volume_error_pct": -0.103,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     52.92,
+     34.01,
+     12.5
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 356.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2515,
+     "min_mm": 0.82,
+     "p1_mm": 1.31,
+     "p5_mm": 1.53,
+     "share_below_1p2": 0.0083,
+     "thinnest_at": [
+      12.7,
+      -0.4,
+      0.0
+     ]
+    },
+    "thin_walls_intended": "splitter ridge 0.8 mm; cup wall 1.6 mm",
+    "triangles": 5744,
+    "overhang_mm2": {
+     "steeper_than_45deg": 279,
+     "horizontal": 48
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "screw_m4x25": {
+   "id": "screw_m4x25",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 450.95000238994726
+  },
+  "locknut_m4": {
+   "id": "locknut_m4",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 133.70998019089933
+  },
+  "screw_m4x20": {
+   "id": "screw_m4x20",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 388.1181493181514
+  },
+  "nozzle_body": {
+   "id": "nozzle_body",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 48747.51722070844,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 48729.9,
+    "volume_error_pct": -0.036,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     46.0,
+     46.0,
+     52.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 499.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 1477,
+     "min_mm": 0.06,
+     "p1_mm": 0.5,
+     "p5_mm": 1.64,
+     "share_below_1p2": 0.021,
+     "thinnest_at": [
+      -1.8,
+      12.7,
+      0.1
+     ]
+    },
+    "thin_walls_intended": "thread tips",
+    "triangles": 19238,
+    "overhang_mm2": {
+     "steeper_than_45deg": 1906,
+     "horizontal": 231
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0
+   }
+  },
+  "nozzle_insert_4p6": {
+   "id": "nozzle_insert_4p6",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 5455.374554471244,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 5452.8,
+    "volume_error_pct": -0.048,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     25.4,
+     22.0,
+     30.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 131.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 1680,
+     "min_mm": 0.0,
+     "p1_mm": 0.35,
+     "p5_mm": 1.86,
+     "share_below_1p2": 0.0321,
+     "thinnest_at": [
+      0.4,
+      -9.7,
+      0.0
+     ]
+    },
+    "thin_walls_intended": "thread tips",
+    "triangles": 7398,
+    "overhang_mm2": {
+     "steeper_than_45deg": 638,
+     "horizontal": 123
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0
+   }
+  },
+  "nozzle_insert_6p5": {
+   "id": "nozzle_insert_6p5",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 5422.123673701983,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 5419.5,
+    "volume_error_pct": -0.048,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     25.4,
+     22.0,
+     30.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 131.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 1730,
+     "min_mm": 0.01,
+     "p1_mm": 0.18,
+     "p5_mm": 1.86,
+     "share_below_1p2": 0.041,
+     "thinnest_at": [
+      -5.7,
+      -7.4,
+      0.0
+     ]
+    },
+    "thin_walls_intended": "thread tips",
+    "triangles": 7398,
+    "overhang_mm2": {
+     "steeper_than_45deg": 638,
+     "horizontal": 123
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0
+   }
+  },
+  "nozzle_insert_7p9": {
+   "id": "nozzle_insert_7p9",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 5367.080778085573,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 5364.4,
+    "volume_error_pct": -0.05,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     25.4,
+     22.0,
+     30.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 131.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 1714,
+     "min_mm": 0.01,
+     "p1_mm": 0.18,
+     "p5_mm": 1.86,
+     "share_below_1p2": 0.0368,
+     "thinnest_at": [
+      -0.8,
+      -9.6,
+      0.0
+     ]
+    },
+    "thin_walls_intended": "thread tips",
+    "triangles": 7314,
+    "overhang_mm2": {
+     "steeper_than_45deg": 638,
+     "horizontal": 123
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0
+   }
+  },
+  "nozzle_insert_9p2": {
+   "id": "nozzle_insert_9p2",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 5288.538330571311,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 5285.9,
+    "volume_error_pct": -0.05,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     25.4,
+     22.0,
+     30.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 131.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 1701,
+     "min_mm": 0.01,
+     "p1_mm": 0.16,
+     "p5_mm": 1.86,
+     "share_below_1p2": 0.0382,
+     "thinnest_at": [
+      -4.2,
+      -8.5,
+      0.0
+     ]
+    },
+    "thin_walls_intended": "thread tips",
+    "triangles": 7314,
+    "overhang_mm2": {
+     "steeper_than_45deg": 638,
+     "horizontal": 123
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0
+   }
+  },
+  "nozzle_insert_10p5": {
+   "id": "nozzle_insert_10p5",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 5180.041137937796,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 5177.7,
+    "volume_error_pct": -0.045,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     25.4,
+     22.0,
+     30.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 131.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 1700,
+     "min_mm": 0.01,
+     "p1_mm": 0.19,
+     "p5_mm": 1.86,
+     "share_below_1p2": 0.0329,
+     "thinnest_at": [
+      1.0,
+      -9.7,
+      0.0
+     ]
+    },
+    "thin_walls_intended": "thread tips",
+    "triangles": 7146,
+    "overhang_mm2": {
+     "steeper_than_45deg": 638,
+     "horizontal": 123
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0
+   }
+  },
+  "screw_m4x16": {
+   "id": "screw_m4x16",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 337.85266686071463
+  },
+  "screw_m3x8": {
+   "id": "screw_m3x8",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 118.89266411640764
+  },
+  "insert_m3": {
+   "id": "insert_m3",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 28.83039578199353
+  },
+  "washer_m4": {
+   "id": "washer_m4",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 39.276191355179606
+  },
+  "insert_m4": {
+   "id": "insert_m4",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 99.96814859098275
+  },
+  "electronics_cap": {
+   "id": "electronics_cap",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 196811.19292829497,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 196673.9,
+    "volume_error_pct": -0.07,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     240.0,
+     231.6,
+     59.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 10179.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2747,
+     "min_mm": 1.24,
+     "p1_mm": 2.28,
+     "p5_mm": 2.35,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      60.2,
+      -108.0,
+      7.0
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 16326,
+    "overhang_mm2": {
+     "steeper_than_45deg": 836,
+     "horizontal": 793
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "electronics_lid": {
+   "id": "electronics_lid",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 133891.77024159717,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 133780.8,
+    "volume_error_pct": -0.083,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     240.0,
+     231.6,
+     3.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 44390.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2983,
+     "min_mm": 2.6,
+     "p1_mm": 3.0,
+     "p5_mm": 3.0,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      -11.7,
+      -0.9,
+      0.4
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 3748,
+    "overhang_mm2": {
+     "steeper_than_45deg": 234,
+     "horizontal": 234
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "drill_jig": {
+   "id": "drill_jig",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 221580.2006637695,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 221379.1,
+    "volume_error_pct": -0.091,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     212.0,
+     212.0,
+     11.5
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 25889.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2898,
+     "min_mm": 0.52,
+     "p1_mm": 5.6,
+     "p5_mm": 5.6,
+     "share_below_1p2": 0.0007,
+     "thinnest_at": [
+      40.1,
+      -24.7,
+      0.5
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 13502,
+    "overhang_mm2": {
+     "steeper_than_45deg": 70,
+     "horizontal": 70
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "magnet_template": {
+   "id": "magnet_template",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 49096.46310553915,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 49050.7,
+    "volume_error_pct": -0.093,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     200.0,
+     200.0,
+     4.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 12289.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2609,
+     "min_mm": 0.26,
+     "p1_mm": 3.4,
+     "p5_mm": 4.0,
+     "share_below_1p2": 0.0038,
+     "thinnest_at": [
+      -95.3,
+      0.9,
+      3.8
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 24554,
+    "overhang_mm2": {
+     "steeper_than_45deg": 0,
+     "horizontal": 0
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "magnet_pusher": {
+   "id": "magnet_pusher",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 45629.30327884035,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 45564.1,
+    "volume_error_pct": -0.143,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     44.0,
+     44.0,
+     92.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 1255.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2025,
+     "min_mm": 7.19,
+     "p1_mm": 7.2,
+     "p5_mm": 8.39,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      8.8,
+      -1.6,
+      70.2
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 2684,
+    "overhang_mm2": {
+     "steeper_than_45deg": 0,
+     "horizontal": 0
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "coil_former_core": {
+   "id": "coil_former_core",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 11472.790661738645,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 11468.0,
+    "volume_error_pct": -0.042,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     55.1,
+     50.46,
+     14.8
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 1965.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2526,
+     "min_mm": 2.67,
+     "p1_mm": 2.73,
+     "p5_mm": 4.5,
+     "share_below_1p2": 0.0,
+     "thinnest_at": [
+      3.2,
+      3.1,
+      7.4
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 712,
+    "overhang_mm2": {
+     "steeper_than_45deg": 0,
+     "horizontal": 0
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "coil_former_cheek": {
+   "id": "coil_former_cheek",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 9650.943254660506,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 9645.8,
+    "volume_error_pct": -0.054,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     55.1,
+     50.46,
+     5.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 1965.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2630,
+     "min_mm": 0.35,
+     "p1_mm": 4.0,
+     "p5_mm": 4.0,
+     "share_below_1p2": 0.0042,
+     "thinnest_at": [
+      -10.5,
+      1.0,
+      4.7
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 1016,
+    "overhang_mm2": {
+     "steeper_than_45deg": 0,
+     "horizontal": 0
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  },
+  "gap_gauge": {
+   "id": "gap_gauge",
+   "brep_valid": true,
+   "solids": 1,
+   "manifold": "No error",
+   "volume": 5458.161631181363,
+   "print": {
+    "watertight": true,
+    "winding_ok": true,
+    "manifold": "No error",
+    "bodies": 1,
+    "volume_mm3": 5456.7,
+    "volume_error_pct": -0.026,
+    "self_overlap_mm3": 0.0,
+    "size_mm": [
+     132.0,
+     132.0,
+     3.0
+    ],
+    "fits_bed": true,
+    "on_bed": true,
+    "bed_contact_mm2": 3194.0,
+    "unit_3mf": "millimeter",
+    "scale_ok": true,
+    "wall": {
+     "samples": 2978,
+     "min_mm": 0.64,
+     "p1_mm": 1.0,
+     "p5_mm": 1.0,
+     "share_below_1p2": 0.1702,
+     "thinnest_at": [
+      -2.0,
+      -12.6,
+      3.0
+     ]
+    },
+    "thin_walls_intended": null,
+    "triangles": 3470,
+    "overhang_mm2": {
+     "steeper_than_45deg": 0,
+     "horizontal": 0
+    },
+    "pass": true,
+    "wall_limit_p1_mm": 0.8
+   }
+  }
+ }
+}

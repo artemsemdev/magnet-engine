@@ -1,0 +1,9 @@
+# built files and libraries: not counted as source code, no line-by-line comparison
+Magnetic-Generator/12-Interactive-HTML/Magnetic-Generator.html linguist-generated=true -diff
+Magnetic-Generator/12-Interactive-HTML/src/vendor/** linguist-vendored
+*.step binary
+*.stl binary
+*.3mf binary
+*.blend binary
+*.glb binary
+*.npz binary

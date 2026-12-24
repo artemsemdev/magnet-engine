@@ -1,0 +1,90 @@
+{
+ "open field, 10 m mast, rotor 1.5 m, at most 60 W": {
+  "schleswig": [
+   3.6,
+   138
+  ],
+  "hamburg": [
+   4.0,
+   189
+  ],
+  "potsdam": [
+   3.4,
+   111
+  ],
+  "braunschweig": [
+   3.4,
+   132
+  ],
+  "weihenstephan": [
+   2.8,
+   97
+  ]
+ },
+ "open field, 10 m mast, rotor 2.5 m, at most 200 W": {
+  "schleswig": [
+   3.6,
+   406
+  ],
+  "hamburg": [
+   4.0,
+   568
+  ],
+  "potsdam": [
+   3.4,
+   317
+  ],
+  "braunschweig": [
+   3.4,
+   387
+  ],
+  "weihenstephan": [
+   2.8,
+   290
+  ]
+ },
+ "village garden, 10 m mast, rotor 1.5 m, at most 60 W": {
+  "schleswig": [
+   3.0,
+   88
+  ],
+  "hamburg": [
+   3.4,
+   130
+  ],
+  "potsdam": [
+   2.8,
+   62
+  ],
+  "braunschweig": [
+   2.9,
+   83
+  ],
+  "weihenstephan": [
+   2.3,
+   65
+  ]
+ },
+ "village garden, 10 m mast, rotor 2.5 m, at most 200 W": {
+  "schleswig": [
+   3.0,
+   251
+  ],
+  "hamburg": [
+   3.4,
+   379
+  ],
+  "potsdam": [
+   2.8,
+   176
+  ],
+  "braunschweig": [
+   2.9,
+   237
+  ],
+  "weihenstephan": [
+   2.3,
+   191
+  ]
+ }
+}

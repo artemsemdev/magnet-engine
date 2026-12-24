@@ -1,0 +1,1 @@
+date,operator,test_id,speed_rpm,torque_Nm,v_phase_V,v_dc_V,i_dc_A,t_ambient_C,t_coil_C,t_magnet_side_C,t_bearing_C,vibration_mm_s,pass_fail,remarks

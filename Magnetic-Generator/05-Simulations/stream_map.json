@@ -1,0 +1,138 @@
+{
+ "winding": [
+  24,
+  10
+ ],
+ "net_head_m": 8.8,
+ "static_drop_m": 11.0,
+ "operating": [
+  {
+   "rpm": 822,
+   "volts": 19.7,
+   "amps": 2.0,
+   "dc_w": 40,
+   "shaft_w": 47.5,
+   "coil_c": 34,
+   "water_l_s": 0.85,
+   "coil_35c": 44,
+   "floor_w": 38.6,
+   "floor_a": 2.4,
+   "floor_coil_35c": 44,
+   "floor_rpm": 688
+  },
+  {
+   "rpm": 851,
+   "volts": 19.9,
+   "amps": 3.5,
+   "dc_w": 70,
+   "shaft_w": 81.9,
+   "coil_c": 39,
+   "water_l_s": 1.46,
+   "coil_35c": 50,
+   "floor_w": 67.3,
+   "floor_a": 4.2,
+   "floor_coil_35c": 51,
+   "floor_rpm": 708
+  },
+  {
+   "rpm": 865,
+   "volts": 19.8,
+   "amps": 5.1,
+   "dc_w": 100,
+   "shaft_w": 117.4,
+   "coil_c": 47,
+   "water_l_s": 2.1,
+   "coil_35c": 57,
+   "floor_w": 96.2,
+   "floor_a": 6.0,
+   "floor_coil_35c": 63,
+   "floor_rpm": 731
+  }
+ ],
+ "sites": [
+  {
+   "static_drop_m": 4,
+   "turns": 40,
+   "strands": 6,
+   "free_running_rpm": 1094,
+   "worst_open_v": 55.6,
+   "max_dc_w": 23,
+   "water_l_s": 1.33,
+   "volts": 19.7,
+   "rpm": 504,
+   "coil_35c": 41,
+   "limit": "nozzles"
+  },
+  {
+   "static_drop_m": 5,
+   "turns": 36,
+   "strands": 6,
+   "free_running_rpm": 1223,
+   "worst_open_v": 56.0,
+   "max_dc_w": 32,
+   "water_l_s": 1.49,
+   "volts": 20.0,
+   "rpm": 574,
+   "coil_35c": 43,
+   "limit": "nozzles"
+  },
+  {
+   "static_drop_m": 6,
+   "turns": 33,
+   "strands": 7,
+   "free_running_rpm": 1340,
+   "worst_open_v": 56.2,
+   "max_dc_w": 42,
+   "water_l_s": 1.63,
+   "volts": 20.0,
+   "rpm": 628,
+   "coil_35c": 45,
+   "limit": "nozzles"
+  },
+  {
+   "static_drop_m": 8,
+   "turns": 28,
+   "strands": 8,
+   "free_running_rpm": 1547,
+   "worst_open_v": 55.1,
+   "max_dc_w": 65,
+   "water_l_s": 1.88,
+   "volts": 19.6,
+   "rpm": 738,
+   "coil_35c": 50,
+   "limit": "nozzles"
+  },
+  {
+   "static_drop_m": 10,
+   "turns": 24,
+   "strands": 10,
+   "free_running_rpm": 1730,
+   "worst_open_v": 52.8,
+   "max_dc_w": 90,
+   "water_l_s": 2.1,
+   "volts": 18.5,
+   "rpm": 825,
+   "coil_35c": 56,
+   "limit": "nozzles"
+  },
+  {
+   "static_drop_m": 11,
+   "turns": 24,
+   "strands": 10,
+   "free_running_rpm": 1814,
+   "worst_open_v": 55.3,
+   "max_dc_w": 104,
+   "water_l_s": 2.21,
+   "volts": 19.7,
+   "rpm": 879,
+   "coil_35c": 59,
+   "limit": "nozzles"
+  }
+ ],
+ "worst_open_v_10m": 52.8,
+ "drop_for_57v_m": 11.7,
+ "drop_for_60v_m": 12.9,
+ "runner_efficiency": 0.65,
+ "pipe_share": 0.8,
+ "diode_v": 0.85
+}

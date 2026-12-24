@@ -1,0 +1,55 @@
+{
+  "note": "Assumed inputs, for orientation only. Replace with 03-Engineering/design_params.json.",
+  "abs_equation_check": {
+    "predicted_min_at_60C_20MPa": 4.3,
+    "measured_min_Dogan_2022": "about 3",
+    "predicted_h_at_60C_10MPa": 40.5,
+    "measured_60C_10MPa": "no rupture in 3 h",
+    "predicted_h_at_40C_20MPa": 3.0,
+    "measured_40C_20MPa": "no rupture in 3 h"
+  },
+  "tg_shift_rejected": {
+    "PLA_40C_3h_predicted_MPa": 1.95,
+    "PLA_measured": "held 20 MPa for 3 h",
+    "CPE_60C_3h_predicted_MPa": 1.95,
+    "CPE_measured": "held 10 MPa for 3 h"
+  },
+  "abs_1yr_rupture_MPa": {
+    "23": 16.44,
+    "40": 12.15,
+    "50": 9.04,
+    "60": 5.55,
+    "70": 2.13,
+    "80": 0.14
+  },
+  "retention_ring": {
+    "magnet_mass_kg": 0.48,
+    "magnet_radius_m": 0.085,
+    "ring_section_mm2": 64,
+    "hoop_MPa_1200rpm": 1.8,
+    "hoop_MPa_1800rpm": 4.05
+  },
+  "axial_attraction_N": {
+    "B=0.5 T, A=30 cm2": 298,
+    "B=0.5 T, A=60 cm2": 597,
+    "B=0.7 T, A=30 cm2": 585,
+    "B=0.7 T, A=60 cm2": 1170
+  },
+  "shaft_torque_Nm_300rpm_60W_eta70": 2.73,
+  "stator_reaction": {
+    "tangential_force_N_at_80mm": 34.1,
+    "bearing_stress_MPa_6xM4x8mm": 0.18
+  },
+  "thermal_loosening_mm_dT40": {
+    "ASA seat, D=22 mm": 0.051,
+    "ASA seat, D=28 mm": 0.065,
+    "ASA seat, D=32 mm": 0.074,
+    "ASA seat, D=35 mm": 0.081,
+    "ASA seat, D=200 mm": 0.463
+  },
+  "cycles": {
+    "days_to_1e8_at_300rpm": 231.5,
+    "days_to_1e8_at_1200rpm": 57.9,
+    "cycles_per_year_1200rpm": 630720000
+  }
+}

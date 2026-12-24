@@ -1,0 +1,16 @@
+{
+ "model": "gemini-3.8-flash-tts",
+ "voice": "en-us-milo",
+ "style": "American English narrator of a short, witty explainer film. Natural General American pronunciation. Confident, playful and curious, like a friend who has found something surprising, with dry humor and energy, never shouting, never an advertising voice. Brisk pace. A short dramatic pause before each punch line and between paragraphs. Keep one recognizable voice and clear endings. Read the transcript verbatim, including its ending.",
+ "scenes": [
+  ["hook", "The internet is full of magnet motors that claim to run forever. This isn't one of them. And that's exactly why it could work."],
+  ["myth", "We simulated three of those machines. The magnets push. Then they pull back, just as much. Energy gained per turn? Zero."],
+  ["push", "So we give them a push from outside. Falling water."],
+  ["generator", "A stream drops eleven meters, hits a wheel, and sweeps thirty-two magnets past twelve copper coils. Out comes electricity. One hundred watts, even at three in the morning."],
+  ["sun", "Add four solar panels for the day, and one battery for the whole house."],
+  ["outage", "Then, the grid goes down. And the fridge doesn't even notice."],
+  ["year", "Over a year, sun and water cover about half of what a typical German home uses. No stream? The panels alone still cover more than a third."],
+  ["status", "Now, the honest part. Nobody has built this yet. Every number here is a calculation or a simulation."],
+  ["open", "But every drawing, every print file, and every formula is open. So. Want to be the first to build it?"]
+ ]
+}

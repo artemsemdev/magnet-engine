@@ -1,0 +1,14 @@
+{
+ "stage1": 2795,
+ "bench": 342,
+ "stage2": 2004,
+ "stage2_two": 3870.0,
+ "generator_parts": 912.31,
+ "box": 996.23,
+ "pipe": 244.5,
+ "added_kwh": 506,
+ "added_kwh_two": 947,
+ "payback_stage1": "7 to 8 years",
+ "payback_stage2": "14 to 17 years",
+ "payback_two": "15 to 18 years"
+}

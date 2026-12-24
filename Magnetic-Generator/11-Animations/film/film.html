@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<meta charset="utf-8"><title>Film: pictures, titles and captions</title>
+<style>body{margin:0;background:#000}canvas{display:block}</style>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+/* Draws the film for any time t: await seek(t). build_film.py serves this page and turns it into a video.
+   All numbers come from the project: energy from anker_house.json, torque from the simulated magnet motor, the rest from the design. */
+const W = 1920, H = 1080, C = document.getElementById('c'), g = C.getContext('2d', { alpha: false }), D = window.DATA || {};
+const INK = '#f3f0e9', DIM = 'rgba(243,240,233,.66)', BG = '#0a0f15', ORANGE = '#f58a3c', BLUE = '#4a9dff', RED = '#ff4d43', GREEN = '#41cf8e', YEL = '#ffd23f';
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x)), ease = x => { x = clamp(x); return x * x * (3 - 2 * x); }, out = x => 1 - Math.pow(1 - clamp(x), 3), mix = (a, b, x) => a + (b - a) * x, u = (t, a, b) => clamp((t - a) / (b - a));
+const pop = (t, a, d = .32) => { const x = clamp((t - a) / d); return x <= 0 ? 0 : 1 + 2.2 * Math.pow(x - 1, 3) + 1.2 * Math.pow(x - 1, 2); };          // grows past 1 and settles
+const IMG = {}; const load = p => IMG[p] || (IMG[p] = new Promise(r => { const i = new Image(); i.onload = () => r(i); i.onerror = () => r(null); i.src = p; }));
+let need = [], got = {};                                                              // pictures asked for while drawing
+const pic = (s, f) => { const L = D.frames[s]; if (!L || !L.length) return null; let b = L[0]; for (const q of L) if (Math.abs(q - f) < Math.abs(b - f)) b = q; const p = D.base + s + '/f_' + String(b).padStart(4, '0') + '.jpg'; if (!got[p]) need.push(p); return got[p]; };
+const font = (s, w = 700, f = 'Semi') => { g.font = `${w} ${s}px ${f}`; };
+function text(s, x, y, size, o = {}) { g.save(); font(size, o.w || 700, o.f || 'Semi'); g.textAlign = o.a || 'left'; g.textBaseline = o.b || 'alphabetic'; g.globalAlpha *= o.o ?? 1; if (o.sh !== 0) { g.shadowColor = 'rgba(0,0,0,.55)'; g.shadowBlur = o.sh || 18; } if (o.line) { g.lineWidth = o.line; g.strokeStyle = o.lc || '#000'; g.lineJoin = 'round'; g.strokeText(s, x, y); } g.fillStyle = o.c || INK; g.fillText(s, x, y); g.restore(); }
+const wide = (s, size, w = 700, f = 'Semi') => { font(size, w, f); return g.measureText(s).width; };
+const rr = (x, y, w, h, r) => { g.beginPath(); g.roundRect(x, y, w, h, r); };
+function shot(s, f, z = 1, x = 0, y = 0, filter = '') { const i = pic(s, f); if (!i) return; const k = Math.max(W / i.width, H / i.height) * z, w = i.width * k, h = i.height * k; g.save(); if (filter) g.filter = filter; g.drawImage(i, (W - w) / 2 + x, (H - h) / 2 + y, w, h); g.restore(); }
+function shade(a = .5) { const v = g.createRadialGradient(W / 2, H / 2, H * .45, W / 2, H / 2, H * 1.12); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, `rgba(0,0,0,${a})`); g.fillStyle = v; g.fillRect(0, 0, W, H); }
+function plain() { g.fillStyle = BG; g.fillRect(0, 0, W, H); const v = g.createRadialGradient(W * .5, H * .42, 0, W * .5, H * .42, H); v.addColorStop(0, '#142231'); v.addColorStop(1, BG); g.fillStyle = v; g.fillRect(0, 0, W, H); }
+function tag(s, x, y, t, a, o = {}) {                                                     // a label that pops in at time a
+  const k = pop(t, a), z = o.z || u(t, 1e9, 1e9 + 1); if (k <= 0) return; const e = o.end ? 1 - u(t, o.end - .2, o.end) : 1; if (e <= 0) return; const sz = o.size || 54, w = wide(s, sz) + sz * 1.1, h = sz * 1.62, ax = o.a === 'center' ? w / 2 : o.a === 'right' ? w : 0;
+  g.save(); g.globalAlpha = clamp(k) * e; g.translate(x, y); g.scale(k, k); g.fillStyle = o.bg || 'rgba(8,13,19,.80)'; rr(-ax, -h / 2, w, h, sz * .32); g.fill(); if (o.bar) { g.fillStyle = o.bar; rr(-ax + sz * .26, -h * .27, sz * .13, h * .54, sz * .07); g.fill(); }
+  text(s, -ax + (o.bar ? sz * .66 : sz * .55), sz * .03, sz, { b: 'middle', c: o.c, sh: 0 }); g.restore();
+}
+function note(s, x, y, t, a, o = {}) { const k = out(u(t, a, a + .3)) * (o.end ? 1 - u(t, o.end - .2, o.end) : 1); if (k > 0) text(s, x, y, o.size || 30, { w: 560, c: o.c || DIM, o: k, a: o.a, sh: 12 }); }
+
+/* ---------------------------------------------------------------- 1: the wall of forever motors */
+const CLIPS = ['RUNS FOREVER!', 'FREE ENERGY?!', 'NO FUEL. EVER.', '∞ POWER', 'THEY HATE THIS', 'MAGNETS ONLY', '100 % REAL', 'IT NEVER STOPS', 'UNPLUG THE GRID'], TINT = [0, 40, 95, 150, 200, 250, 285, 320, 20], LC = [YEL, '#fff', '#fff', YEL, RED, '#fff', YEL, '#fff', YEL];
+function tile(n, x, y, w, t, dead) {
+  const h = w * 9 / 16, i = pic('loop', dead ? 1 + (n * 7) % 45 : 1 + Math.floor(t * 30 * 1.35 + n * 11) % 45); g.save(); rr(x, y, w, h, w * .025); g.clip(); g.fillStyle = '#16202b'; g.fillRect(x, y, w, h); const gr = g.createLinearGradient(x, y, x + w, y + h); gr.addColorStop(0, `hsl(${(TINT[n % 9] + 215) % 360} 70% ${dead ? 12 : 34}%)`); gr.addColorStop(1, `hsl(${(TINT[n % 9] + 260) % 360} 75% ${dead ? 7 : 16}%)`); g.fillStyle = gr; g.fillRect(x, y, w, h);
+  if (i) { g.save(); g.globalCompositeOperation = 'screen'; g.filter = `brightness(${dead ? .55 : 1.7}) saturate(${dead ? .1 : 1.35})`; g.drawImage(i, x - w * .06, y - h * .10, w * 1.12, h * 1.12); g.restore(); }
+  const s = CLIPS[n % 9], z = w * .118; text(s, x + w / 2, y + h * mix(.93, .84, u(w, 700, 1700)), Math.min(z, z * w * .92 / wide(s, z, 900)), { w: 900, a: 'center', c: dead ? '#8b9299' : LC[n % 9], line: w * .022, sh: 0 });
+  g.fillStyle = 'rgba(0,0,0,.55)'; g.beginPath(); g.arc(x + w / 2, y + h * .43, w * .062, 0, 7); g.fill(); g.fillStyle = dead ? '#777' : '#fff'; g.beginPath(); g.moveTo(x + w * .482, y + h * .43 - w * .03); g.lineTo(x + w * .482, y + h * .43 + w * .03); g.lineTo(x + w * .535, y + h * .43); g.fill(); g.restore();
+}
+function wall(t) {
+  g.fillStyle = '#07090c'; g.fillRect(0, 0, W, H); const z = mix(1, .195, ease(u(t, .55, 2.9))) * (1 + .02 * t), w = W * .985 * z, h = w * 9 / 16, gap = w * .045, stop = 4.02, dead = t > stop;
+  const order = []; for (let r = -3; r <= 3; r++) for (let c = -3; c <= 3; c++) order.push([r, c]); order.sort((a, b) => Math.hypot(...a) - Math.hypot(...b));
+  order.forEach(([r, c], k) => { const x = W / 2 + c * (w + gap) - w / 2, y = H / 2 + r * (h + gap) - h / 2; if (x > W || y > H || x + w < 0 || y + h < 0) return; const n = (c + 3) * 4 + (r + 3) * 7 + 0; const id = ((r * 2 + c * 5) % 9 + 9) % 9 + 9 * (n % 5); tile(id, x, y, w, t, dead);
+    if (dead && t > stop + k * .006) { g.save(); g.strokeStyle = RED; g.lineWidth = w * .035; g.lineCap = 'round'; g.beginPath(); g.moveTo(x + w * .2, y + h * .2); g.lineTo(x + w * .8, y + h * .8); g.moveTo(x + w * .8, y + h * .2); g.lineTo(x + w * .2, y + h * .8); g.stroke(); g.restore(); } });
+  shade(.6);
+}
+/* ---------------------------------------------------------------- 2: our machine */
+function hero(t) { g.fillStyle = '#0b121a'; g.fillRect(0, 0, W, H); shot('hero', 1 + (t - 4.45) * 30, 1, 330); shade(.4); tag('This one: no miracles', 120, 250, t, 5.0, { size: 62, bar: ORANGE, end: 9.15 }); note('MG-40, a magnet generator designed', 124, 352, t, 6.7, { size: 38, end: 9.15 }); note('for a 3D printer and a home workshop', 124, 400, t, 6.85, { size: 38, end: 9.15 }); }
+
+/* ---------------------------------------------------------------- 3: the simulated magnet motor */
+const rad = Math.PI / 180, E = D.energy || [[0, 0], [321, 417], [360, 0]], energy = a => { const i = clamp(a * (E.length - 1) / 360, 0, E.length - 1), k = Math.floor(i); return mix(E[k][1], E[Math.min(k + 1, E.length - 1)][1], i - k); };
+function bar(cx, cy, r, phi, w, h, dir, k = 1) { g.save(); g.translate(cx + r * Math.cos(phi), cy - r * Math.sin(phi)); g.rotate(-phi); g.scale(k, k); g.fillStyle = dir > 0 ? BLUE : RED; g.fillRect(-w / 2, -h / 2, w / 2, h); g.fillStyle = dir > 0 ? RED : BLUE; g.fillRect(0, -h / 2, w / 2, h); g.restore(); }
+function motor(kind, cx, cy, S, a, k = 1) {                                              // the three designs of magnet_motor_hypothesis.py seen from above, S: pixels per meter
+  g.save(); g.fillStyle = '#1b2836'; g.beginPath(); g.arc(cx, cy, S * .0575, 0, 7); g.fill(); g.strokeStyle = '#3b4d60'; g.lineWidth = 3; g.stroke(); g.fillStyle = '#93a4b5'; g.beginPath(); g.arc(cx, cy, S * .005, 0, 7); g.fill();
+  if (kind === 0) { for (let i = 0; i < 18; i++) { const s = i / 17; bar(cx, cy, S * (.079 - .010 * s), 330 * s * rad, S * .010, S * .012, 1, clamp(k * 18 - i)); } bar(cx, cy, S * .050, a, S * .010, S * .012, 1); }
+  if (kind === 1) { let q = 0; [31, 35, 39, 43, 47, 51, 55, 59].forEach((d, i) => { bar(cx, cy, S * .070, q * rad, S * .010, S * .014, -1, clamp(k * 8 - i)); q += d; }); for (let i = 0; i < 16; i++) bar(cx, cy, S * .045, i * 22.5 * rad + a, S * .012, S * .013, i % 4 < 2 ? 1 : -1); }
+  if (kind === 2) { for (let i = 0; i < 7; i++) bar(cx, cy, S * .070, i * 360 / 7 * rad, S * .010, S * .014, -1, clamp(k * 7 - i)); for (let i = 0; i < 5; i++) bar(cx, cy, S * .050, i * 72 * rad + a, S * .010, S * .012, 1); }
+  g.restore();
+}
+function myth(t) {
+  plain(); const one = ease(u(t, 11.05, 11.6)), spin = Math.max(0, t - 9.3) * 3.2, S0 = 2350, x0 = [W / 2, 400, W - 400];
+  for (const k of [1, 2]) { g.save(); g.globalAlpha = pop(t, 9.35 + k * .22) * (1 - one); motor(k, x0[k], 500 + 40 * one, S0, spin, 1); g.restore(); }
+  const push = u(t, 11.62, 12.85), pull = u(t, 13.0, 14.85), a = t < 11.6 ? spin / rad % 360 * (1 - one) : pull <= 0 ? 321 * Math.pow(push, 1.15) : 321 + 39 * ease(pull), Sx = mix(S0, 3950, one), cx = mix(x0[0], 520, one), cy = mix(500, 500, one); g.save(); g.globalAlpha = clamp(pop(t, 9.32)); motor(0, cx, cy, Sx, a * rad, 1); g.restore();
+  note('Three "forever" designs in our simulation', W / 2, 150, t, 9.5, { size: 46, a: 'center', c: INK, end: 11.3 });
+  if (one <= 0) return shade(.4); const X = 1010, Y = 700, PW = 760, PH = 440, ex = q => X + PW * q / 360, ey = e => Y - PH * e / 460, Z = t >= 17.45;
+  g.save(); g.globalAlpha = one * (Z ? .25 : 1); g.strokeStyle = 'rgba(243,240,233,.35)'; g.lineWidth = 3; g.beginPath(); g.moveTo(X, Y); g.lineTo(X + PW, Y); g.stroke(); text('one full turn', X + PW, Y + 48, 32, { a: 'right', w: 560, c: DIM }); text('energy gained', X, Y - PH - 24, 32, { w: 560, c: DIM });
+  const line = (from, to, col) => { if (to <= from) return; g.beginPath(); g.moveTo(ex(from), Y); for (let q = from; q <= to; q += .5) g.lineTo(ex(q), ey(energy(q))); g.lineTo(ex(to), Y); g.fillStyle = col + '38'; g.fill(); g.beginPath(); for (let q = from; q <= to; q += .5) q === from ? g.moveTo(ex(q), ey(energy(q))) : g.lineTo(ex(q), ey(energy(q))); g.strokeStyle = col; g.lineWidth = 9; g.lineJoin = 'round'; g.stroke(); };
+  if (push > 0) { line(0, Math.min(a, 321), ORANGE); line(321, a, BLUE); g.fillStyle = INK; g.beginPath(); g.arc(ex(a), ey(energy(a)), 13, 0, 7); g.fill(); } g.restore();
+  tag('push', ex(150), ey(250), t, 11.95, { size: 50, c: ORANGE, a: 'center', end: 17.4 }); tag('pull back', ex(330) + 10, ey(-52) + 40, t, 13.3, { size: 50, c: BLUE, a: 'center', end: 17.4 });
+  if (push > 0 && !Z) { const v = energy(a); text((v > .5 ? '+' : '') + Math.round(v) + ' mJ', X + PW, 190, 96, { a: 'right', w: 800, c: pull > 0 ? BLUE : ORANGE }); }
+  if (Z) { const k = t < 17.70 ? 0 : 1 + 1.6 * Math.pow(1 - clamp((t - 17.70) / .16), 2); if (k) { g.save(); g.translate(X + PW / 2, 470); g.scale(k, k); text('0', 0, 0, 620, { a: 'center', b: 'middle', w: 900, sh: 60 }); g.restore(); note('energy per turn, in all three motors', X + PW / 2, 830, t, 17.95, { size: 40, a: 'center', c: INK }); } }
+  note('V-gate motor: 18 pairs of magnets around one magnet on a disc', 520, 940, t, 12.0, { size: 28, a: 'center' }); shade(.4);
+}
+/* ---------------------------------------------------------------- 4: water, magnets, current, night */
+function falls(t) {
+  shot('falls', 1 + (t - 19.05) * 30); shade(.45); const k = u(t, 23.55, 24.5); if (k > 0) { const x = 250, y0 = 170, y1 = mix(y0, 850, ease(k)); g.save(); g.shadowColor = 'rgba(0,0,0,.6)'; g.shadowBlur = 14; g.strokeStyle = INK; g.lineWidth = 7; g.beginPath(); g.moveTo(x, y0); g.lineTo(x, y1); for (let i = 0; i <= 11; i++) { const y = mix(y0, 850, i / 11); if (y <= y1 + 1) { g.moveTo(x - (i % 11 ? 16 : 32), y); g.lineTo(x + (i % 11 ? 16 : 32), y); } } g.stroke(); g.restore(); text(Math.round(11 * ease(k)) + ' m', x + 60, 540, 130, { w: 850, b: 'middle' }); note('drawn shorter than it is', x + 64, 632, t, 24.2, { size: 30, c: INK }); }
+}
+function wheel(t) { shot('wheel', 1 + (t - 25.25) * 30, 1.04); shade(.4); tag('2.1 liters a second', 960, 890, t, 25.45, { size: 50, bar: BLUE, a: 'center' }); }
+function magnets(t) {
+  shot('magnets', 1 + (t - 26.75) * 30, 1.03); shade(.4);
+  for (const [n, s, x, a, c] of [[32, 'magnets', 200, 26.85, RED], [12, 'copper coils', 1690, 28.1, ORANGE]]) { const k = pop(t, a); if (k > 0) { g.save(); g.translate(x, 470); g.scale(k, k); text(String(Math.round(n * out(u(t, a, a + .5)))), 0, 0, 250, { a: 'center', w: 900, c }); text(s, 0, 74, 58, { a: 'center', w: 700 }); g.restore(); } }
+}
+function current(t) {
+  shot('current', 1 + (t - 29.65) * 30, 1.05, 0, -40); shade(.5); const k = out(u(t, 29.9, 31.2)); g.save(); g.lineWidth = 8; g.lineCap = 'round'; g.shadowBlur = 24; [ORANGE, BLUE, GREEN].forEach((c, j) => { g.strokeStyle = g.shadowColor = c; g.beginPath(); for (let x = 0; x <= W * k; x += 8) { const y = 880 + 88 * Math.sin(x / 105 - t * 9 + j * 2.094); x ? g.lineTo(x, y) : g.moveTo(x, y); } g.stroke(); }); g.restore();
+}
+function night(t) {
+  shot('night', 1 + (t - 31.65) * 30, 1, 0, 0, 'brightness(.92) contrast(1.08)'); const sky = g.createLinearGradient(0, 0, 0, 330); sky.addColorStop(0, 'rgba(4,8,20,.93)'); sky.addColorStop(.62, 'rgba(6,12,28,.78)'); sky.addColorStop(1, 'rgba(6,12,28,0)'); g.fillStyle = sky; g.fillRect(0, 0, W, 330); for (let i = 0; i < 46; i++) { const h = k => { const q = Math.sin(i * 12.9898 + k * 78.233) * 43758.5453; return q - Math.floor(q); }, x = 430 + 1060 * h(1), y = 10 + 215 * h(2); g.fillStyle = `rgba(225,235,255,${.2 + .6 * h(3)})`; g.beginPath(); g.arc(x, y, .9 + 1.5 * h(4) ** 2, 0, 7); g.fill(); } shade(.55); const k = pop(t, 31.72); if (k > 0) { g.save(); g.translate(700, 262); g.scale(k, k); text('100 W', 0, 0, 220, { w: 900, c: BLUE, sh: 40 }); g.restore(); }
+  const c = pop(t, 33.1); if (c > 0) { g.save(); g.translate(1640, 210); g.scale(c, c); g.fillStyle = 'rgba(5,8,12,.86)'; rr(-215, -82, 430, 164, 26); g.fill(); text('3:00 AM', 0, 6, 100, { a: 'center', b: 'middle', w: 800, c: '#ff6a5e', sh: 26 }); g.restore(); } note('except in hard frost and low water', 708, 330, t, 32.3, { size: 34, c: INK });
+}
+function morning(t) { shot('morning', 1 + (t - 34.85) * 30); shade(.35); tag('4 solar panels', 960, 170, t, 35.4, { size: 66, bar: YEL, a: 'center' }); }
+function battery(t) { shot('battery', 1 + (t - 37.3) * 30); shade(.35); tag('1 battery, 5 kWh, bought ready-made', 960, 170, t, 37.6, { size: 58, bar: GREEN, a: 'center' }); }
+/* ---------------------------------------------------------------- 5: the power cut */
+const CUT = 41.45;
+function outage(t) {
+  const f = t < CUT ? 1 + (t - 39.85) * 29 : Math.min(156, 62 + (t - CUT) * 26); shot('outage', f); if (t >= CUT && t < CUT + .09) { g.fillStyle = 'rgba(255,255,255,.10)'; g.fillRect(0, 0, W, H); } shade(.4);
+  const on = t < CUT; tag(on ? 'Power grid: on' : 'Power grid: OFF', 120, 130, t, on ? 40.0 : CUT - .12, { size: 58, bar: on ? GREEN : RED, c: on ? INK : '#ff8379' });
+  const k = pop(t, 43.0); if (k > 0) { const z = ease(u(t, 41.9, 44.8)), x = mix(1490, 1400, z), y = mix(330, 170, z), s = t < 44.05 ? '. . .' : 'Did something happen?'; g.save(); g.translate(x, y); g.scale(k, k); const w = wide(s, 50) + 70; g.fillStyle = INK; g.shadowColor = 'rgba(0,0,0,.5)'; g.shadowBlur = 26; rr(-w, -58, w, 104, 30); g.fill(); g.beginPath(); g.moveTo(-34, -20); g.lineTo(44, 8); g.lineTo(-34, 24); g.fill(); g.shadowBlur = 0; text(s, -w / 2, -3, 50, { a: 'center', b: 'middle', c: '#10161d', sh: 0 }); g.restore(); }
+  note('switches within 10 ms, according to the maker of the battery', 122, 214, t, 41.75, { size: 30, c: INK, end: 43.95 });
+}
+/* ---------------------------------------------------------------- 6: a year in a house of 100 windows */
+const ROWS = [...Array(8).fill(10), 8, 6, 4, 2];
+function year(t) {
+  plain(); const cw = 74, ch = 58, x0 = 470, y0 = 890, sun = 37 * out(u(t, 46.1, 47.3)), water = 15 * out(u(t, 47.0, 48.0)), gone = out(u(t, 50.75, 51.7)); let n = 0; g.fillStyle = '#101a25'; g.beginPath(); g.moveTo(x0 - 400, y0 + 14); g.lineTo(x0 - 400, y0 - 8 * ch - 6); g.lineTo(x0 - 455, y0 - 8 * ch - 6); g.lineTo(x0, y0 - 13.3 * ch); g.lineTo(x0 + 455, y0 - 8 * ch - 6); g.lineTo(x0 + 400, y0 - 8 * ch - 6); g.lineTo(x0 + 400, y0 + 14); g.fill();
+  ROWS.forEach((c, r) => { for (let i = 0; i < c; i++, n++) { const x = x0 + (i - c / 2) * cw, y = y0 - (r + 1) * ch, s = clamp(sun - n), w = n >= 37 ? clamp(water - (n - 37)) : 0, q = pop(t, 45.1 + n * .006, .25); g.save(); g.globalAlpha = clamp(q); g.fillStyle = '#26384a'; rr(x + 5, y + 5, cw - 10, ch - 10, 7); g.fill(); if (s > 0) { g.globalAlpha = s; g.fillStyle = YEL; g.shadowColor = YEL; g.shadowBlur = 16; g.fill(); } if (w > 0) { const d = clamp(gone * 15 - (51 - n) * .9); g.globalAlpha = w * (1 - d); g.fillStyle = BLUE; g.shadowColor = BLUE; g.shadowBlur = 16; g.fill(); } g.restore(); } });
+  const v = Math.round(sun + water * (1 - gone)); if (t > 46.1) text(v + ' %', 1010, 520, 330, { w: 900 }); note('of the electricity', 1030, 600, t, 46.4, { size: 48, c: INK }); note('of a home that uses 3,500 kWh a year', 1030, 658, t, 46.5, { size: 40 });
+  const key = (s, y, c, a, end) => { const k = pop(t, a) * (end ? 1 - .75 * u(t, end, end + .3) : 1); if (k <= 0) return; g.save(); g.globalAlpha = clamp(k); g.fillStyle = c; rr(1030, y - 32, 44, 38, 7); g.fill(); text(s, 1094, y, 42, { w: 650 }); g.restore(); }; key('4 solar panels, 37 %', 770, YEL, 46.3); key('magnet generator, 15 %', 834, BLUE, 47.1, 50.75); key('power grid, the rest', 898, '#3a5068', 47.6); note('Simulated hour by hour with 20 years of German weather', x0, 972, t, 47.8, { size: 28, a: 'center' }); shade(.35);
+}
+/* ---------------------------------------------------------------- 7: the honest part */
+function honest(t) {
+  shot('exploded', 1 + (t - 54.35) * 30, 1.05); shade(.45); const k = t < 56.4 ? 0 : 1 + 1.3 * Math.pow(1 - clamp((t - 56.4) / .14), 2);
+  if (k) { g.save(); g.translate(960, 235); g.rotate(-.055); g.scale(k, k); const s = 'NOT BUILT YET', w = wide(s, 128, 900) + 90; g.strokeStyle = ORANGE; g.lineWidth = 12; g.fillStyle = 'rgba(10,15,21,.72)'; rr(-w / 2, -96, w, 192, 22); g.fill(); g.stroke(); text(s, 0, 8, 128, { a: 'center', b: 'middle', w: 900, c: ORANGE, sh: 0 }); g.restore(); }
+  tag('calculated', 610, 880, t, 59.45, { size: 50, bar: GREEN, a: 'center' }); tag('simulated', 960, 880, t, 60.4, { size: 50, bar: GREEN, a: 'center' }); tag('tested: not yet', 1330, 880, t, 60.95, { size: 50, bar: RED, a: 'center' });
+}
+/* ---------------------------------------------------------------- 8: open for everyone */
+function open(t) {
+  g.fillStyle = '#0b121a'; g.fillRect(0, 0, W, H); shot('assemble', 1 + (t - 61.75) * 30, 1, 210 * ease(u(t, 66.6, 67.6))); shade(.45); const e = 1 - u(t, 66.5, 66.8); [['Drawings', 62.75, ORANGE], ['Print files', 63.85, BLUE], ['Formulas', 65.05, GREEN]].forEach(([s, a, c], i) => tag(s, 150, 330 + i * 130, t, a, { size: 72, bar: c, end: 66.8 })); tag('all free and open', 1330, 460, t, 65.6, { size: 72, bg: INK, c: '#10161d', end: 66.8 });
+  const k = out(u(t, 67.35, 67.9)); if (k > 0) { g.save(); g.globalAlpha = k; g.translate(0, 30 * (1 - k)); text('Magnet Engine', 130, 430, 150, { w: 900 }); text('Free and open design, MIT License', 138, 512, 50, { w: 600, c: INK }); g.restore(); } tag('Start with the tests', 138, 640, t, 69.1, { size: 60, bg: ORANGE, c: '#10161d' }); note('Drawings, print files, wiring and all', 140, 742, t, 69.5, { size: 34 }); note('calculations are in this project', 140, 786, t, 69.6, { size: 34 });
+}
+/* ---------------------------------------------------------------- captions and order of the scenes */
+function captions(t) {
+  const c = (D.captions || []).find(q => t >= q[0] && t < q[1]); if (!c) return; const s = 44, w = wide(c[2], s, 600, 'Sans') + 56; g.save(); g.fillStyle = 'rgba(6,9,13,.74)'; rr(W / 2 - w / 2, 984, w, 70, 16); g.fill(); text(c[2], W / 2, 1021, s, { a: 'center', b: 'middle', w: 600, f: 'Sans', sh: 0 }); g.restore();
+}
+function poster(play) {                                                                  // the picture that stands for the film
+  plain(); g.fillStyle = '#0b121a'; g.fillRect(0, 0, W, H); shot('hero', 138, 1, 415); shade(.4); [['The magnet motor', INK], ['that does NOT', ORANGE], ['run forever', INK]].forEach(([s, c], i) => text(s, 120, 330 + i * 138, 132, { w: 900, c })); text('And why that is good news for your house', 126, 712, 44, { w: 600, c: INK });
+  if (play) { g.fillStyle = ORANGE; rr(126, 790, 470, 124, 62); g.fill(); g.fillStyle = '#10161d'; g.beginPath(); g.moveTo(186, 820); g.lineTo(186, 884); g.lineTo(240, 852); g.fill(); text('Watch, 72 s', 268, 856, 58, { b: 'middle', w: 800, c: '#10161d', sh: 0 }); }
+}
+const SCENES = [[0, wall], [4.45, hero], [9.2, myth], [19.05, falls], [25.25, wheel], [26.75, magnets], [29.65, current], [31.65, night], [34.85, morning], [37.3, battery], [39.85, outage], [45.05, year], [54.35, honest], [61.75, open]], END = 72;
+function draw(t) { need = []; g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.filter = 'none'; g.fillStyle = '#000'; g.fillRect(0, 0, W, H); let i = SCENES.length - 1; while (t < SCENES[i][0]) i--; const zoom = { 2: 12, 11: 45.05, 13: 67.5 }[i]; if (zoom && t > zoom) { const z = 1 + .0042 * (t - zoom); g.setTransform(z, 0, 0, z, W / 2 * (1 - z), H / 2 * (1 - z)); } SCENES[i][1](t); g.setTransform(1, 0, 0, 1, 0, 0); if (i === 1 && t < 4.95) { g.fillStyle = `rgba(0,0,0,${1 - u(t, 4.55, 4.95)})`; g.fillRect(0, 0, W, H); } captions(t); const f = u(t, END - .6, END - .05); if (f > 0) { g.fillStyle = `rgba(0,0,0,${f})`; g.fillRect(0, 0, W, H); } }
+async function seek(t) { const go = () => { if (typeof t === 'string') { need = []; g.setTransform(1, 0, 0, 1, 0, 0); poster(t === 'play'); } else draw(t); }; go(); while (need.length) { const L = [...new Set(need)]; const R = await Promise.all(L.map(load)); L.forEach((p, i) => got[p] = R[i] || document.createElement('canvas')); go(); } const K = Object.keys(got); if (K.length > 140) K.slice(0, K.length - 60).forEach(p => { if (!p.includes('/loop/')) { delete got[p]; delete IMG[p]; } }); }
+async function start(d) { Object.assign(D, d); if (d.energy) { E.length = 0; E.push(...d.energy); } await Promise.all([['Semi', d.semi], ['Sans', d.sans]].map(async ([n, p]) => { const f = new FontFace(n, `url(${p})`, { weight: '1 1000' }); document.fonts.add(await f.load()); })); return true; }
+</script>

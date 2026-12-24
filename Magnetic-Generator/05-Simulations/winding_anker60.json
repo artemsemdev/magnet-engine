@@ -1,0 +1,181 @@
+{
+ "evidence": "[CALC] and [SIM]; no physical test",
+ "winding": {
+  "name": "anker60",
+  "turns": 24,
+  "strands": 10,
+  "wires_in_window": 240,
+  "insulated_fill": 0.429,
+  "phase_resistance_20C_ohm": 0.0903,
+  "phase_resistance_70C_ohm": 0.108,
+  "ke_phase_peak_Vs_per_rad": 0.15459,
+  "phase_emf_rms_V_per_krpm": 11.45,
+  "line_emf_rms_V_per_krpm": 19.83,
+  "bundle_per_coil_without_leads_m": 2.57,
+  "bundle_per_coil_with_leads_m": 3.02,
+  "wire_total_with_leads_m": 363.0,
+  "mass_copper_kg": 0.543,
+  "eddy_loss_W_at_1000rpm": 2.12
+ },
+ "open_voltage_V": {
+  "rectified_no_load": {
+   "796 rpm, 40 C": 20.8,
+   "1730 rpm, 5 C": 48.3,
+   "1750 rpm, 20 C": 48.1,
+   "1750 rpm, -10 C": 49.7,
+   "1815 rpm, -10 C": 51.6
+  },
+  "line_peak_20C": {
+   "1730 rpm": 48.5,
+   "1750 rpm": 49.1,
+   "1815 rpm": 50.9
+  },
+  "worst_case_no_diode_drop": {
+   "796 rpm": 24.2,
+   "1000 rpm": 30.4,
+   "1730 rpm": 52.7,
+   "1750 rpm": 53.3,
+   "1815 rpm": 55.3
+  },
+  "worst_case_factors": {
+   "Br": 1.0312,
+   "cold": 1.033,
+   "spacing": 1.0191
+  },
+  "machine_that_just_passes_the_test_at_minus10C": 56.8
+ },
+ "limit": {
+  "input_absolute_max_V": 60.0,
+  "static_drop_for_57V_worst_case_m": 11.7,
+  "static_drop_for_60V_worst_case_m": 13.0,
+  "static_drop_limit_m": 11.0,
+  "runaway_rpm_at_that_drop": 1815,
+  "rule": "the static drop counts: water surface at the intake to the nozzle, no flow. Runaway speed at most 1,730 rpm x sqrt(static drop / 10 m), jet speed at the pitch circle. The magnet cage sets the limit of 11 m, the voltage would allow a little more: free_running.json",
+  "open_voltage_target_V": [
+   47.0,
+   53.0
+  ],
+  "open_voltage_never_above_V": 55.0,
+  "at_rpm": "free-running speed of the site",
+  "same_limit_at_1000rpm_V": 29.3,
+  "scaling": "(measured DC voltage + 1) x free-running speed / measured speed"
+ },
+ "stage_C": {
+  "100": {
+   "phase_V": 1.15,
+   "line_V": 1.98,
+   "dc_open_V": 1.8,
+   "dc_open_limit_V": 2.0
+  },
+  "300": {
+   "phase_V": 3.44,
+   "line_V": 5.95,
+   "dc_open_V": 7.4,
+   "dc_open_limit_V": 8.1
+  },
+  "500": {
+   "phase_V": 5.72,
+   "line_V": 9.91,
+   "dc_open_V": 13.0,
+   "dc_open_limit_V": 14.2
+  },
+  "800": {
+   "phase_V": 9.16,
+   "line_V": 15.86,
+   "dc_open_V": 21.4,
+   "dc_open_limit_V": 23.2
+  },
+  "1000": {
+   "phase_V": 11.45,
+   "line_V": 19.83,
+   "dc_open_V": 27.0,
+   "dc_open_limit_V": 29.3
+  }
+ },
+ "phase_resistance_20C": {
+  "anker60": {
+   "coils_only_ohm": 0.0903,
+   "links_and_leads_m": 0.9,
+   "expected_ohm": 0.098
+  }
+ },
+ "load_796rpm": [
+  {
+   "dc_W": 40,
+   "reachable": true,
+   "dc_V": 18.9,
+   "dc_A": 2.11,
+   "phase_A_rms": 2.07,
+   "coil_C_at_25": 34,
+   "torque_Nm": 0.57,
+   "shaft_W": 48,
+   "shaft_to_dc": 0.84,
+   "water_L_s": 0.75
+  },
+  {
+   "dc_W": 60,
+   "reachable": true,
+   "dc_V": 18.6,
+   "dc_A": 3.23,
+   "phase_A_rms": 2.94,
+   "coil_C_at_25": 37,
+   "torque_Nm": 0.85,
+   "shaft_W": 71,
+   "shaft_to_dc": 0.85,
+   "water_L_s": 1.11
+  },
+  {
+   "dc_W": 80,
+   "reachable": true,
+   "dc_V": 18.2,
+   "dc_A": 4.39,
+   "phase_A_rms": 3.83,
+   "coil_C_at_25": 42,
+   "torque_Nm": 1.13,
+   "shaft_W": 95,
+   "shaft_to_dc": 0.85,
+   "water_L_s": 1.48
+  },
+  {
+   "dc_W": 100,
+   "reachable": true,
+   "dc_V": 17.8,
+   "dc_A": 5.62,
+   "phase_A_rms": 4.78,
+   "coil_C_at_25": 49,
+   "torque_Nm": 1.43,
+   "shaft_W": 119,
+   "shaft_to_dc": 0.84,
+   "water_L_s": 1.87
+  },
+  {
+   "dc_W": 120,
+   "reachable": true,
+   "dc_V": 17.3,
+   "dc_A": 6.94,
+   "phase_A_rms": 5.8,
+   "coil_C_at_25": 59,
+   "torque_Nm": 1.74,
+   "shaft_W": 145,
+   "shaft_to_dc": 0.83,
+   "water_L_s": 2.28
+  }
+ ],
+ "load_note": "resistance of the coils only; links and leads lower the voltage by about 0.1 V; runner efficiency 65 % and net head 10 m; bearing drag, film coefficients and runner efficiency are ESTIMATES",
+ "fit": {
+  "wires": 240,
+  "fill": 0.429,
+  "fill_limit": 0.55,
+  "window_ok": true,
+  "lead_slot_mm": 6.3,
+  "strands_side_by_side_mm": 5.7,
+  "lead_slot_ok": true,
+  "bundle_diameter_mm": 2.19,
+  "channel_bundles_max": 3,
+  "channel_capacity": 6,
+  "channel_ok": true,
+  "cable_shaft_mm": 9.0,
+  "three_sleeved_leads_need_mm": 6.0,
+  "cable_shaft_ok": true
+ }
+}

@@ -1,0 +1,25 @@
+"""Numbers behind the assembly guide: stator clamp, start height of the upper rotor, gap measurement, tightening, cradle.   [CALC], no physical test
+Reproduces or answers the findings C-03, C-04, C-06, C-15, C-24 of audit pass 3 and the open point "stator clamp at 30 N m".
+Run from the project root: .venv/bin/python -B 04-Calculations/assembly_checks.py      Output: 04-Calculations/assembly_checks.json"""
+import json, math, os
+HERE = os.path.dirname(os.path.abspath(__file__)); J = lambda p: json.load(open(os.path.join(HERE, "..", p)))
+P, L, ASA, ME = J("03-Engineering/design_params.json"), J("07-CAD/cad_local_params.json"), J("04-Calculations/materials/allowables.json")["ASA"], J("05-Simulations/mechanics.json")
+H, S, M, R, SH, HB, BR = (P[k] for k in ("housing", "stator", "magnets", "rotor", "shaft", "hub", "bearings")); v = lambda g, k: L[g][k]["value"]
+Z_ST = S["thickness"] / 2; Z_DI = Z_ST + M["magnet_to_stator_gap"] + M["thickness"]; Z_DO = Z_DI + R["disc_thickness"]; Z_LIP = Z_DI - R["cage_thickness"]; PO = H["plate_inner_z"] + H["plate_thickness"]
+SHORT_XY, SHORT_Z, CREEP_Z40 = ASA["allow_short_xy_MPa"], ASA["allow_short_z_MPa"], ASA["allow_creep_z_40C_MPa"]          # MPa; layer direction values from 04-Calculations/materials
+o = dict(evidence="[CALC]; no physical test")
+T = 30.0; f6, f2 = (T / n / H["tie_rod_radius"] * 1e3 for n in (6, 2)); a = 5 * S["thickness"]
+o["stator_clamp_30Nm"] = dict(load_case="dead short of the winding, 30 N m on the stator (29.0 N m in 05-Simulations/system_sim.json)", rods_as_pins=dict(force_per_rod_N=round(f6, 1), bearing_stress_MPa=round(f6 / a, 2)), only_two_rods_touch=dict(force_per_rod_N=round(f2, 1), bearing_stress_MPa=round(f2 / a, 2)), allow_short_MPa=SHORT_XY, ok=f2 / a < SHORT_XY, note="the six M5 rods pass through the stator rim and hold it as pins; friction of the clamp is not needed")
+top = lambda stick: -Z_DI + stick                                           # inner face of the upper disc while its screws stand on the lower disc
+o["upper_rotor_start"] = dict(stick_out_mm=50, disc_inner_face_z=top(50), disc_outer_face_z=top(50) + R["disc_thickness"], shaft_end_z=SH["z_top"], disc_on_shaft=top(50) + R["disc_thickness"] <= SH["z_top"], old_60mm_inner_face_z=top(60), old_60mm_on_shaft=top(60) < SH["z_top"],
+                              pin_length_min_mm=round(50 + 2 * R["disc_thickness"]), pin_length_mm=v("tools", "index_pin")[1], turns_of_M6_to_final=round((top(50) - Z_DI) / 1.0, 1), end_z=Z_DI)
+rs, g = R["spacer_pcd"] / 2 + R["spacer_sleeve_od"] / 2, v("disc", "index_r") - 2
+o["gap_measurement"] = dict(running_gap_mm=round(Z_LIP - Z_ST, 2), cage_r_mm=[R["cage_id"] / 2, R["cage_od"] / 2], lower=dict(straightedge="chord over the lower window ring (inner radius 106, face z = -5.5 is the stator seat)", chord_distance_from_axis_mm=[60, 90], must_clear_mm=dict(sleeves_top_z=R["spacer_sleeve_len"] - Z_DI, sleeves_outer_r=rs, hub_top_z=round(HB["length"] - Z_DI, 1), hub_r=HB["boss_od"] / 2)),
+                            upper=dict(gauge_center_r_mm=116, tongue_tip_r_mm=50, note="gauge disc lies on the stator rim outside the cage, one tongue points to the shaft"))
+A = math.pi / 4 * (10 ** 2 - v("fits", "clear_m5") ** 2); E = ASA["E_MPa"] * .7; As, l = 14.2, 2 * PO + 2; kr = 193e3 * As / l; kp = E * 350. / (2 * PO); k = 1 / (1 / kr + 1 / kp); F = lambda deg: k * .8 * deg / 360
+o["core_nuts"] = dict(washer="DIN 125 M5, 10 mm: a 15 mm washer does not fit, r 113 + 7.5 is outside the housing (r 120) and wider than the 11.5 mm pockets", washer_area_mm2=round(A, 1), long_term_force_N=round(CREEP_Z40 * A), torque_for_that_Nm=round(.2 * CREEP_Z40 * A * .005, 2), angle_deg=25, force_at_angle_N=round(F(25)), stress_at_angle_MPa=round(F(25) / A, 1), allow_short_layer_MPa=SHORT_Z, note="plastic column 350 mm2 per rod is an ESTIMATE; the force relaxes by creep, so check again after the first hour")
+pre = lambda T_, d: T_ / (.2 * d)
+o["steel_joints"] = dict(rotor_nuts_M5=dict(torque_Nm=4.5, preload_N=round(pre(4.5, .005)), sleeve_stress_MPa=round(pre(4.5, .005) / (math.pi / 4 * (10 ** 2 - 5.4 ** 2))), magnet_pull_per_bolt_N=round(P["derived"]["axial_attraction_N"] / 6)), hub_screws_M4=dict(torque_Nm=2.5, preload_N=round(pre(2.5, .004)), slip_torque_four_screws_Nm=round(4 * pre(2.5, .004) * .15 * HB["bolt_pcd"] / 2e3, 1)), note="friction factor 0.2, ESTIMATE; class 8.8 screws")
+be, st = P["hydro"]["z_runner"] - 8 - HB["length"], SH["z_bottom"]; o["runner_bush"] = dict(bush_end_z=be, shaft_end_z=st, engaged_mm=round(HB["length"] - (st - be), 1), of_mm=HB["length"], share=round(1 - (st - be) / HB["length"], 2), slip_torque_estimate_Nm=round(HB["slip_torque_Nm"] * (1 - (st - be) / HB["length"]), 0), rated_torque_Nm=1.3)
+W = ME["rotor"]["m_total_kg"] * 9.81; o["core_on_the_bench"] = dict(rotor_weight_N=round(W, 1), wave_washer_N=30, hanging_upside_down_ok=W < 30, note="lay the core on its side in a cradle for stages A and C", shaft_below_lower_plate_mm=-SH["z_bottom"] - PO, rods_below_lower_plate_mm=18.5, stand_height_min_mm=80)
+json.dump(o, open(os.path.join(HERE, "assembly_checks.json"), "w"), indent=1); print(json.dumps(o, indent=1))

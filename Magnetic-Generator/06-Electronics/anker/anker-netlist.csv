@@ -1,0 +1,51 @@
+ref,part,value,pins
+G1,"MG-40 generator, star",24 turns x 10 strands,A=PH_A; B=PH_B; C=PH_C; FRAME=PE_SITE
+D1,"Three-phase bridge module, silicon","25 A 200 V or more, on metal plate",~1=PH_A; ~2=PH_B; ~3=PH_C; +=BUS+; -=BUS-
+C1,Electrolytic capacitor,1000 uF 100 V,+=BUS+; -=BUS-
+C2,Electrolytic capacitor,1000 uF 100 V,+=BUS+; -=BUS-
+C3,Electrolytic capacitor,1000 uF 100 V,+=BUS+; -=BUS-
+C4,Electrolytic capacitor,1000 uF 100 V,+=BUS+; -=BUS-
+R1,Discharge resistor,10 kohm 1 W,1=BUS+; 2=BUS-
+R2,Trip resistor,"1 ohm 100 W, on metal plate",1=BUS+; 2=TRIP_A
+Q2,Thyristor,"800 V, 13 A average, gate 32 mA at 25 C, 47 mA at -10 C (BT152-800R)",A=TRIP_A; G=GATE; K=BUS-
+R3,Resistor,47 kohm 0.1 %,1=BUS+; 2=REF
+R4,Resistor,2.0 kohm 0.1 %,1=REF; 2=TRIM
+RV1,"Trimmer, 25 turns",500 ohm,1=TRIM; 2=BUS-
+C5,Film capacitor,100 nF,1=REF; 2=BUS-
+U1,Shunt reference,TL431B,REF=REF; K=Z_LOW; A=BUS-
+D2,Zener diode,24 V 0.5 W,A=Z_LOW; K=Z_HIGH
+R5,Resistor,2.2 kohm 1 W,1=Z_HIGH; 2=BASE
+R6,Resistor,470 ohm,1=BUS+; 2=BASE
+Q3,PNP transistor,"MPSA92, 300 V",E=BUS+; B=BASE; C=COL
+R7,Resistor,1.0 kohm 3 W,1=COL; 2=GATE
+R8,Resistor,1 kohm,1=GATE; 2=BUS-
+F1,Solar fuse 10 x 38 mm with holder,10 A gPV,1=BUS+; 2=GEN_F
+Q1,"DC isolator, 2 poles, no polarity","16 A, 100 V DC or more",1=GEN_F; 2=IN4+; 3=BUS-; 4=IN4-
+C6,"Damper capacitor, at the Anker",470 uF 100 V,+=IN4+; -=DAMP
+R9,Damper resistor,0.33 ohm 5 W,1=DAMP; 2=IN4-
+SA1,"Surge arrester DC, at the Anker",60 V class,+=IN4+; -=IN4-; PE=PE
+R10,Resistor,6.8 kohm 1 W 0.1 %,1=BUS+; 2=SENSE
+R11,Resistor,1.0 kohm 0.1 %,1=SENSE; 2=BUS-
+D3,"Zener diode, if R11 opens",15 V 0.5 W,A=BUS-; K=SENSE
+U2,"Regulator for the coil sensors, with 2 x 100 nF","78L10, 10 V",IN=24V; GND=BUS-; OUT=V10
+S1,Push button at the box,"24 V, closes when pressed",1=24V; 2=BUTTON
+K1,Small controller with relays,Siemens LOGO! 8.4 12/24RCE,I7 AI1=SENSE; I8 AI2=TEMP1; I1 AI3=TEMP2; I3=BUTTON; L+=24V; M=BUS-; Q1.1=24V; Q1.2=VALVE; Q2.1=24V; Q2.2=LAMP
+RT1,NTC sensor in coil B2,"100 kohm at 25 C, B 3950 K",1=V10; 2=TEMP1
+R12,Resistor,22 kohm 1 %,1=TEMP1; 2=BUS-
+RT2,NTC sensor in coil C2,"100 kohm at 25 C, B 3950 K",1=V10; 2=TEMP2
+R13,Resistor,22 kohm 1 %,1=TEMP2; 2=BUS-
+Y1,"Motorized ball valve, nozzle 1, closes without power","24 V DC, 1 in, 5 s",+=VALVE; -=BUS-
+Y2,"Motorized ball valve, nozzle 2, closes without power","24 V DC, 1 in, 5 s",+=VALVE; -=BUS-
+H1,"Lamp in the house, on = all is well",24 V,+=LAMP; -=BUS-
+PS1,"Power supply with charger, in the house","27.6 V 1.4 A, floating (Mean Well DRC-60B)",L N PE=AC_BACKUP; +=24V; -=BUS-; BAT+=BUF+; BAT-=BUF-
+BT1,"Buffer battery with fuse, in the house",2 x 12 V 7 Ah AGM in series,+=BUF+; -=BUF-
+E1,Earth rod at the generator,"local, electrician decides",1=PE_SITE
+E2,Metal plate of the connection box,,1=PE_SITE
+PV1,Solar module,440 W,+=IN1+; -=IN1-
+PV2,Solar module,440 W,+=IN2+; -=IN2-
+PV3,Solar module,440 W,+=IN3+; -=IN3-
+PV4,"Solar module, parallel to PV3",440 W,+=IN3+; -=IN3-
+A1,Anker SOLIX Solarbank 4 E5000 Pro,"4 inputs 16-50 V, 60 V maximum, 36 A",PV1+=IN1+; PV1-=IN1-; PV2+=IN2+; PV2-=IN2-; PV3+=IN3+; PV3-=IN3-; PV4+=IN4+; PV4-=IN4-; GROUND=PE; GRID=AC_GRID; BACKUP=AC_BACKUP
+X1,"Energy socket (Wieland), own circuit",230 V 50 Hz,L N PE=AC_GRID; PE=PE
+M1,Anker smart meter,in the meter cabinet,L N=AC_GRID
+X2,Loads that must stay on,"up to 2,500 W",L N PE=AC_BACKUP

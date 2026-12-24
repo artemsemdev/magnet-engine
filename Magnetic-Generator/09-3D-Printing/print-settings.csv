@@ -1,0 +1,35 @@
+part,qty,material,dimensions_mm,orientation,layer_mm,walls,infill_pct,infill_type,supports,tolerance_notes,mass_g,print_time_h,filament_cost_eur
+"Magnet cage, lower rotor",1,ASA,200 x 200 x 7.6,Air-gap face (lip) on the bed; pockets open upward; hoop stress in-plane,0.20,6,100,solid,no,"Polycarbonate recommended instead of ASA, both cages from the same spool (05-Simulations/free_running.json). Magnet pockets +0.20 mm; radially slotted screw holes; no press fit on the steel disc; weigh both cages",107.3,3.1,2.68
+"Magnet cage, upper rotor",1,ASA,200 x 200 x 7.6,Air-gap face (lip) on the bed; pockets open upward; hoop stress in-plane,0.20,6,100,solid,no,"Polycarbonate recommended instead of ASA, both cages from the same spool (05-Simulations/free_running.json). Magnet pockets +0.20 mm; radially slotted screw holes; no press fit on the steel disc; weigh both cages",107.3,3.1,2.68
+Bolt-head keeper ring,1,PETG,90 x 90 x 3.4,Flat on bed,0.20,4,100,solid,no,Hex pockets +0.2 mm,11.0,0.4,0.28
+Stator carrier,1,ASA,240 x 240 x 11,Closed floor on the bed,0.20,5,100,solid,no,"Coil pockets +0.30 mm; check flatness; ASA only if the part stays <= 70 C, otherwise annealed PET-GF",211.3,5.9,5.28
+"End plate, lower (drive side)",1,ASA,240 x 240 x 18.5,"Inner face on the bed, ribs and bearing seat upward",0.20,6,100,solid,no,"Solid because of creep; bearing sleeve pocket +0.20 mm, bond the sleeve; M3 nut traps from below",368.9,10.2,9.22
+"End plate, upper (electronics side)",1,ASA,240 x 240 x 18.5,"Inner face on the bed, ribs and bearing seat upward",0.20,6,100,solid,no,"Solid because of creep; bearing sleeve pocket +0.20 mm, bond the sleeve; M3 nut traps from below",369.3,10.2,9.23
+"Bearing cap, upper",1,ASA,48 x 48 x 5,Outer face on the bed,0.20,5,100,solid,no,,7.6,0.4,0.19
+"Bearing cap with labyrinth, lower",1,ASA,48 x 48 x 6,Bearing side on the bed,0.20,5,100,solid,no,,8.1,0.4,0.2
+Window ring,2,ASA,240 x 240 x 20.5,Stator side on the bed; window slots open upward,0.20,5,60,gyroid,no,Solid modifiers around the tie rods; window slot = sheet + 0.30 mm,110.2,3.2,2.75
+Hydro casing [water drive],1,ASA,251.9 x 240 x 75,Core side on the bed,0.20,5,25,gyroid,no,Solid modifiers at inserts and tie rods; seal the flange with silicone,360.6,10.0,9.01
+Foot [water drive],3,ASA,42 x 60 x 22,"On its side, load in the layer plane",0.20,6,60,gyroid,no,,19.3,0.7,0.48
+Slinger with labyrinth ring [water drive],1,ASA,60 x 60 x 12,Lower face on the bed,0.20,5,100,solid,no,,27.8,0.9,0.69
+Slinger spacer ring 12.3 x 20 x 8.9 [water drive],1,ASA,20 x 20 x 8.9,Flat on bed,0.20,5,100,solid,no,,2.0,0.2,0.05
+"Runner hub, upper half [water drive]",1,ASA,128 x 128 x 11,"Outer face on the bed, groove up",0.20,6,100,solid,no,,96.9,2.8,2.42
+"Runner hub, lower half [water drive]",1,ASA,128 x 128 x 5,"Outer face on the bed, groove up",0.20,6,100,solid,no,,65.3,1.9,1.63
+"Pelton bucket, standard, 30 mm [other nozzle set] [water drive]",18,ASA,52.9 x 30 x 12,Rim plane (front face) on the bed; root tension in-plane,0.16,6,100,solid,no,"Sand the cups, seal with epoxy; weigh and match; first splitter line needs a clean bed",5.0,0.3,0.13
+"Pelton bucket, wide, 34 mm [water drive]",18,ASA,52.9 x 34 x 12.5,Rim plane (front face) on the bed; root tension in-plane,0.16,6,100,solid,no,"Sand the cups, seal with epoxy; weigh and match; first splitter line needs a clean bed",5.4,0.3,0.13
+"Nozzle body, G3/4 inlet [water drive]",2,PETG,46 x 46 x 52,"Inlet on the bed, flow axis vertical",0.16,6,100,solid,no,PTFE tape on both threads; pressure test with water at 1.5 x working pressure; brass G3/4-G1/2 reducer as metal alternative,60.9,1.7,1.52
+"Nozzle insert 4.6 mm, G1/2 [other nozzle set] [water drive]",2,PETG,25.4 x 22 x 30,"Thread end on the bed, tip up",0.12,6,100,solid,no,Ream the outlet to 4.6 mm,6.8,0.3,0.17
+"Nozzle insert 6.5 mm, G1/2 [other nozzle set] [water drive]",2,PETG,25.4 x 22 x 30,"Thread end on the bed, tip up",0.12,6,100,solid,no,Ream the outlet to 6.5 mm,6.8,0.3,0.17
+"Nozzle insert 7.9 mm, G1/2 [other nozzle set] [water drive]",2,PETG,25.4 x 22 x 30,"Thread end on the bed, tip up",0.12,6,100,solid,no,Ream the outlet to 7.9 mm,6.7,0.3,0.17
+"Nozzle insert 9.2 mm, G1/2 [other nozzle set] [water drive]",2,PETG,25.4 x 22 x 30,"Thread end on the bed, tip up",0.12,6,100,solid,no,Ream the outlet to 9.2 mm,6.6,0.3,0.17
+"Nozzle insert 10.5 mm, G1/2 [water drive]",2,PETG,25.4 x 22 x 30,"Thread end on the bed, tip up",0.12,6,100,solid,no,Ream the outlet to 10.5 mm,6.5,0.3,0.16
+Electronics cap,1,ASA,240 x 231.6 x 59,Core side on the bed,0.20,5,25,gyroid,no,Solid modifiers at inserts and tie rods,222.4,6.2,5.56
+Electronics lid,1,ASA,240 x 231.6 x 3,Outer face on the bed,0.20,4,40,gyroid,no,,130.2,3.7,3.25
+Drill jig for ready-made steel discs [tool],1,PETG,212 x 212 x 11.5,"Top face on the bed, plug and rim up",0.20,5,60,gyroid,no,Clear the 3.2 mm guide holes with the pilot drill,216.2,5.5,5.4
+Magnet placement template [tool],1,PETG,200 x 200 x 4,"Flat on bed, letters up",0.20,4,60,gyroid,no,Holes +0.40 mm; remove before the glue has fully cured,58.5,1.6,1.46
+Magnet insertion pusher [tool],1,PETG,44 x 44 x 92,Knob on the bed,0.20,4,60,gyroid,no,"Fit an M4x12 steel screw, head 1.5 mm below the face",41.3,1.2,1.03
+"Coil winding former, core side [tool]",1,PETG,55.1 x 50.5 x 14.8,Cheek on the bed,0.20,5,100,solid,no,Wax or tape the faces; break the core edges,14.3,0.5,0.36
+"Coil winding former, loose cheek [tool]",1,PETG,55.1 x 50.5 x 5,Outer face on the bed,0.20,5,100,solid,no,,12.1,0.4,0.3
+Air-gap gauge [tool],1,PETG,132 x 132 x 3,Flat on bed,0.20,3,100,solid,no,Measure every tongue with a caliper before use,6.8,0.3,0.17
+
+"# mass_g, print_time_h, filament_cost_eur are ESTIMATES per piece. Size from CAD. mass = deposited volume x density; deposited volume = walls x 0.45 mm + 1.2 mm top/bottom + infill share of the rest"
+"# time = deposited volume / 9 mm3/s + 0.15 h (average flow is an ESTIMATE); cost = mass / 1000 x 24.99 EUR/kg (3DJAKE ASA and easyPETG, 2026-12-23). Replace all three with slicer values"

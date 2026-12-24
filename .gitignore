@@ -1,0 +1,5 @@
+.DS_Store
+.venv/
+.python/
+__pycache__/
+*.blend1

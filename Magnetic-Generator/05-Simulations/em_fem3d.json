@@ -1,0 +1,18 @@
+{
+ "evidence": "[SIM]",
+ "note": "3-D nonlinear field against the image model of afpm_core.py; fundamental of the EMF, reference winding",
+ "B_midgap_T": {
+  "image_model": 0.4838,
+  "fem": 0.4808,
+  "deviation_pct": -0.6
+ },
+ "ke_phase_peak_Vs_per_rad": {
+  "image_model": 0.2448,
+  "fem": 0.2441,
+  "deviation_pct": -0.3
+ },
+ "steel_flux_density_T": {
+  "p95": 1.37,
+  "highest": 1.53
+ }
+}

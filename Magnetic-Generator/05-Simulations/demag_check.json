@@ -1,0 +1,49 @@
+{
+ "evidence": "[SIM] field / class data for Hci",
+ "H_kA_m": {
+  "assembled_max": 517.0,
+  "assembled_p95": 513.4,
+  "assembled_mean": 397.0,
+  "single_rotor_on_bench_max": 603.4,
+  "single_rotor_mean": 454.8
+ },
+ "short_circuit_peak_A_at_1730rpm": 120.9,
+ "armature_H_upper_bound_kA_m": 158.4,
+ "margin": {
+  "20C": {
+   "Hci_min_kA_m": 955.0,
+   "ratio_assembled": 1.847,
+   "ratio_assembled_p95": 1.86,
+   "ratio_with_short_circuit": 1.414,
+   "ratio_single_rotor_bench": 1.583
+  },
+  "40C": {
+   "Hci_min_kA_m": 840.4,
+   "ratio_assembled": 1.626,
+   "ratio_assembled_p95": 1.637,
+   "ratio_with_short_circuit": 1.244,
+   "ratio_single_rotor_bench": 1.393
+  },
+  "60C": {
+   "Hci_min_kA_m": 725.8,
+   "ratio_assembled": 1.404,
+   "ratio_assembled_p95": 1.414,
+   "ratio_with_short_circuit": 1.075,
+   "ratio_single_rotor_bench": 1.203
+  },
+  "70C": {
+   "Hci_min_kA_m": 668.5,
+   "ratio_assembled": 1.293,
+   "ratio_assembled_p95": 1.302,
+   "ratio_with_short_circuit": 0.9898,
+   "ratio_single_rotor_bench": 1.108
+  },
+  "80C": {
+   "Hci_min_kA_m": 611.2,
+   "ratio_assembled": 1.182,
+   "ratio_assembled_p95": 1.19,
+   "ratio_with_short_circuit": 0.905,
+   "ratio_single_rotor_bench": 1.013
+  }
+ }
+}

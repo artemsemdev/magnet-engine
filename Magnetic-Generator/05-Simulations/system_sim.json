@@ -1,0 +1,96 @@
+{
+ "evidence": "[SIM]",
+ "winding": "anker60",
+ "notes": "Bearing drag, film coefficients, diode voltage and runner inertia are ESTIMATES. Working points from stream_map.json: 11 m static drop, 8.8 m net head.",
+ "load_table": [
+  {
+   "reachable": true,
+   "rpm": 822,
+   "p_dc": 40.0,
+   "torque_Nm": 0.55214,
+   "p_shaft": 47.528,
+   "v_dc": 19.644,
+   "i_dc": 2.0363,
+   "p_copper": 1.1603,
+   "p_diode": 3.4616,
+   "p_eddy": 1.5879,
+   "p_bearing": 1.228,
+   "p_windage": 0.090281,
+   "efficiency": 0.84161,
+   "T_coil": 34.06,
+   "T_magnet": 31.007
+  },
+  {
+   "reachable": true,
+   "rpm": 851,
+   "p_dc": 70.0,
+   "torque_Nm": 0.91976,
+   "p_shaft": 81.966,
+   "v_dc": 19.909,
+   "i_dc": 3.5161,
+   "p_copper": 2.9146,
+   "p_diode": 5.9773,
+   "p_eddy": 1.7019,
+   "p_bearing": 1.2713,
+   "p_windage": 0.10076,
+   "efficiency": 0.85401,
+   "T_coil": 39.088,
+   "T_magnet": 34.035
+  },
+  {
+   "reachable": true,
+   "rpm": 865,
+   "p_dc": 100.0,
+   "torque_Nm": 1.2964,
+   "p_shaft": 117.43,
+   "v_dc": 19.761,
+   "i_dc": 5.0605,
+   "p_copper": 5.6739,
+   "p_diode": 8.6029,
+   "p_eddy": 1.7583,
+   "p_bearing": 1.2923,
+   "p_windage": 0.10582,
+   "efficiency": 0.85155,
+   "T_coil": 46.6,
+   "T_magnet": 38.528
+  }
+ ],
+ "coil_C_at_35C_air_100W": {
+  "cooling x 0.6": 74.285,
+  "cooling x 1.0": 57.598,
+  "cooling x 1.5": 49.993
+ },
+ "dynamics": {
+  "model": "constant water, the Anker holds the DC voltage of the working point; thyristor 1.5 V, trip resistor 1 ohm; J = 0.0177 kg m2",
+  "start": {
+   "seconds_to_95pct_of_working_speed": 0.79,
+   "working_rpm": 866.66
+  },
+  "load_lost_water_on": {
+   "rpm_after_1s": 1309.0,
+   "rpm_after_5s": 1585.4,
+   "rpm_after_20s": 1592.0,
+   "rpm_final": 1592.0,
+   "dc_V_final_magnets_25C": 42.691
+  },
+  "water_shut_with_load": {
+   "seconds_until_the_voltage_is_too_low": 0.7,
+   "seconds_to_standstill": 61.14
+  },
+  "water_shut_from_free_running": {
+   "seconds_to_standstill": 100.97
+  },
+  "trip_with_water_on": {
+   "peak_torque_Nm": 7.3238,
+   "rpm_final": 478.06,
+   "dc_V_final": 9.1126,
+   "resistor_W": 57.622
+  },
+  "dead_short_of_the_winding": {
+   "peak_torque_Nm": 29.021,
+   "at_rpm": 1616.1,
+   "phase_A_rms_at_runaway": 132.22,
+   "note": "load case for the stator clamp, 04-Calculations/assembly_checks.py"
+  }
+ }
+}

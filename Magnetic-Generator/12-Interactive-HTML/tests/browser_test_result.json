@@ -1,0 +1,470 @@
+{
+ "page": "Magnetic-Generator.html",
+ "date": "2026-12-24 13:53",
+ "browser": "Chrome",
+ "passed": 72,
+ "failed": 0,
+ "checks": [
+  {
+   "name": "answer: price, energy, payback of both stages",
+   "passed": true,
+   "info": "Sun and a magnet generator charge an Anker battery. The battery supplies the hou"
+  },
+  {
+   "name": "answer: not built, magnets give no energy",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "calculator equals the simulation: sun_sb4",
+   "passed": true,
+   "info": "1297.0 and 1297 kWh"
+  },
+  {
+   "name": "calculator equals the simulation: sun_gen_100",
+   "passed": true,
+   "info": "1803.0 and 1803 kWh"
+  },
+  {
+   "name": "calculator equals the simulation: sun_gens_2",
+   "passed": true,
+   "info": "2244.0 and 2244 kWh"
+  },
+  {
+   "name": "calculator equals the simulation: sun_gens_3",
+   "passed": true,
+   "info": "2564.0 and 2564 kWh"
+  },
+  {
+   "name": "calculator between the simulated points",
+   "passed": true,
+   "info": "['1426/1431', '2219/2230', '665/670', '1695/1697', '1343/1345', '2159/2167']"
+  },
+  {
+   "name": "calculator: no water, no gain",
+   "passed": true,
+   "info": "inf"
+  },
+  {
+   "name": "calculator: more drop gives more power, never above the operating point",
+   "passed": true,
+   "info": "[23, 32, 42, 59, 65, 84, 90, 100]"
+  },
+  {
+   "name": "calculator: power at a drop from the table",
+   "passed": true,
+   "info": "23"
+  },
+  {
+   "name": "full battery, no demand: valves close, no power",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "battery not full: valves open and the battery charges",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "no water: generator gives nothing",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "power cut: only the backup loads run, mains 0",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "power cut from 100 %: 34.8 h at 100 W",
+   "passed": true,
+   "info": "34.75"
+  },
+  {
+   "name": "power cut from 30 %: 9.7 h at 100 W",
+   "passed": true,
+   "info": "9.65"
+  },
+  {
+   "name": "power cut from 50 %: 17.4 h at 100 W",
+   "passed": true,
+   "info": "17.38"
+  },
+  {
+   "name": "power cut, empty, no sun, no water: Anker off",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "power cut, empty, water: valves open on the buffer battery, battery charges first",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "with mains the battery stops at its reserve",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "energy balance in 5,208 states",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "system: sun and water flow, wheel turns",
+   "passed": true,
+   "info": "['backup', 'backup_2', 'backup_3', 'generator', 'generator_line', 'house_circuits', 'solar_1', 'solar_2', 'sunlight_1', 'sunlight_2', 'sunlight_3', 'sunlight_4', 'to_meter', 'water']"
+  },
+  {
+   "name": "system: full battery, wheel stands still, nothing flows from it",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "system: power cut, only backup lines",
+   "passed": true,
+   "info": "['backup', 'backup_2', 'backup_3']"
+  },
+  {
+   "name": "system: label says power cut",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "system: click on a name explains the part",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "generator: turns with water, values of the simulation",
+   "passed": true,
+   "info": "30762 pixels changed"
+  },
+  {
+   "name": "generator: stands still without water, 0 W, 0 V",
+   "passed": true,
+   "info": "0 pixels changed"
+  },
+  {
+   "name": "generator: three phases, 120 degrees apart, sum zero",
+   "passed": true,
+   "info": "[55, 25, 85]"
+  },
+  {
+   "name": "generator: 32 magnets, 12 coils",
+   "passed": true,
+   "info": "[32, 12]"
+  },
+  {
+   "name": "generator: no gear, pedal, dump load, USB part",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "power cut: full battery and reserve side by side",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "power cut: price of the reserve",
+   "passed": true,
+   "info": "37"
+  },
+  {
+   "name": "power cut: no promise without mains",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "parts: sorting by price",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "parts: blocks add up",
+   "passed": true,
+   "info": "[2795.36, 341.74, 2003.54]"
+  },
+  {
+   "name": "tests: complete and unchecked",
+   "passed": true,
+   "info": "13"
+  },
+  {
+   "name": "tests: a mark survives a reload",
+   "passed": true,
+   "info": "Before you buy parts for the generator 1 of 5 passed"
+  },
+  {
+   "name": "schematic: zoom and back",
+   "passed": true,
+   "info": "[1224, 856.8]"
+  },
+  {
+   "name": "no words or numbers of the old versions",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "no console message, no request",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1440x900: page is ready",
+   "passed": true,
+   "info": "0.53 s"
+  },
+  {
+   "name": "1440x900: both 3D views run",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "1440x900: 3D views and chart follow the window",
+   "passed": true,
+   "info": "[True, True, True]"
+  },
+  {
+   "name": "1440x900: all buttons and sliders were used",
+   "passed": true,
+   "info": "71 buttons, 24 slider positions"
+  },
+  {
+   "name": "1440x900: nothing is wider than the window",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1440x900: no console message",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1440x900: no network request",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1280x720: page is ready",
+   "passed": true,
+   "info": "0.55 s"
+  },
+  {
+   "name": "1280x720: both 3D views run",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "1280x720: 3D views and chart follow the window",
+   "passed": true,
+   "info": "[True, True, True]"
+  },
+  {
+   "name": "1280x720: all buttons and sliders were used",
+   "passed": true,
+   "info": "71 buttons, 24 slider positions"
+  },
+  {
+   "name": "1280x720: nothing is wider than the window",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1280x720: no console message",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "1280x720: no network request",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "820x1180: page is ready",
+   "passed": true,
+   "info": "0.49 s"
+  },
+  {
+   "name": "820x1180: both 3D views run",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "820x1180: 3D views and chart follow the window",
+   "passed": true,
+   "info": "[True, True, True]"
+  },
+  {
+   "name": "820x1180: all buttons and sliders were used",
+   "passed": true,
+   "info": "72 buttons, 24 slider positions"
+  },
+  {
+   "name": "820x1180: nothing is wider than the window",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "820x1180: no console message",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "820x1180: no network request",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "390x844: page is ready",
+   "passed": true,
+   "info": "0.49 s"
+  },
+  {
+   "name": "390x844: both 3D views run",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "390x844: 3D views and chart follow the window",
+   "passed": true,
+   "info": "[True, True, True]"
+  },
+  {
+   "name": "390x844: all buttons and sliders were used",
+   "passed": true,
+   "info": "60 buttons, 24 slider positions"
+  },
+  {
+   "name": "390x844: nothing is wider than the window",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "390x844: no console message",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "390x844: no network request",
+   "passed": true,
+   "info": "[]"
+  },
+  {
+   "name": "build: runs",
+   "passed": true,
+   "info": ""
+  },
+  {
+   "name": "build: reads nothing of the dropped versions",
+   "passed": true,
+   "info": "99 project files"
+  },
+  {
+   "name": "build: the page is up to date with the project files",
+   "passed": true,
+   "info": "[]"
+  }
+ ],
+ "files_read_by_the_build": [
+  "02-Concepts/energy-hypotheses.md",
+  "03-Engineering/anker-system.md",
+  "03-Engineering/design_params.json",
+  "03-Engineering/make_params.py",
+  "04-Calculations/afpm_core.py",
+  "05-Simulations/anker_house.json",
+  "05-Simulations/anker_house.py",
+  "05-Simulations/anker_mppt.json",
+  "05-Simulations/solar_yield.py",
+  "05-Simulations/stream_map.json",
+  "05-Simulations/weather/stations.json",
+  "05-Simulations/weather/stations.npz",
+  "06-Electronics/anker/anker-schematic.svg",
+  "07-CAD/meshes/bearing.stl",
+  "07-CAD/meshes/bearing_cap_lower.stl",
+  "07-CAD/meshes/bearing_cap_upper.stl",
+  "07-CAD/meshes/bearing_sleeve.stl",
+  "07-CAD/meshes/bolt_keeper.stl",
+  "07-CAD/meshes/bolt_m5_hex.stl",
+  "07-CAD/meshes/cage_lower.stl",
+  "07-CAD/meshes/cage_upper.stl",
+  "07-CAD/meshes/centering_ring.stl",
+  "07-CAD/meshes/coil.stl",
+  "07-CAD/meshes/collar.stl",
+  "07-CAD/meshes/disc_steel.stl",
+  "07-CAD/meshes/dowel_4x40.stl",
+  "07-CAD/meshes/dowel_4x8.stl",
+  "07-CAD/meshes/end_plate_lower.stl",
+  "07-CAD/meshes/end_plate_upper.stl",
+  "07-CAD/meshes/foot.stl",
+  "07-CAD/meshes/hub_sprocket.stl",
+  "07-CAD/meshes/hydro_casing.stl",
+  "07-CAD/meshes/insert_m3.stl",
+  "07-CAD/meshes/insert_m4.stl",
+  "07-CAD/meshes/insert_m5.stl",
+  "07-CAD/meshes/inspection_window.stl",
+  "07-CAD/meshes/locknut_m4.stl",
+  "07-CAD/meshes/locknut_m5.stl",
+  "07-CAD/meshes/magnet.stl",
+  "07-CAD/meshes/nozzle_body.stl",
+  "07-CAD/meshes/nozzle_insert_10p5.stl",
+  "07-CAD/meshes/nut_m3.stl",
+  "07-CAD/meshes/oring_12x2.stl",
+  "07-CAD/meshes/pelton_bucket_wide.stl",
+  "07-CAD/meshes/ring_shim.stl",
+  "07-CAD/meshes/runner_plate_lower.stl",
+  "07-CAD/meshes/runner_plate_upper.stl",
+  "07-CAD/meshes/screw_m3_csk.stl",
+  "07-CAD/meshes/screw_m3x16.stl",
+  "07-CAD/meshes/screw_m3x8.stl",
+  "07-CAD/meshes/screw_m4_button.stl",
+  "07-CAD/meshes/screw_m4x16.stl",
+  "07-CAD/meshes/screw_m4x20.stl",
+  "07-CAD/meshes/screw_m4x25.stl",
+  "07-CAD/meshes/screw_m5x16.stl",
+  "07-CAD/meshes/shaft.stl",
+  "07-CAD/meshes/sleeve.stl",
+  "07-CAD/meshes/slinger.stl",
+  "07-CAD/meshes/slinger_spacer.stl",
+  "07-CAD/meshes/stator_carrier.stl",
+  "07-CAD/meshes/taper_bush.stl",
+  "07-CAD/meshes/tie_rod.stl",
+  "07-CAD/meshes/washer_m4.stl",
+  "07-CAD/meshes/washer_m5.stl",
+  "07-CAD/meshes/wave_washer.stl",
+  "07-CAD/meshes/window_panel.stl",
+  "07-CAD/meshes/window_ring.stl",
+  "07-CAD/parts_manifest.json",
+  "08-Blender/anker_check.json",
+  "08-Blender/anker_system.blend",
+  "08-Blender/anker_system.glb",
+  "11-Animations/film-poster.jpg",
+  "12-Interactive-HTML/build.py",
+  "12-Interactive-HTML/src/app.js",
+  "12-Interactive-HTML/src/cache/flow_paths.json",
+  "12-Interactive-HTML/src/cache/house_grid.json",
+  "12-Interactive-HTML/src/calc.js",
+  "12-Interactive-HTML/src/charts.js",
+  "12-Interactive-HTML/src/collect.py",
+  "12-Interactive-HTML/src/fields.py",
+  "12-Interactive-HTML/src/geometry.py",
+  "12-Interactive-HTML/src/mdhtml.py",
+  "12-Interactive-HTML/src/styles.css",
+  "12-Interactive-HTML/src/system_view.js",
+  "12-Interactive-HTML/src/template.html",
+  "12-Interactive-HTML/src/vendor/LICENSES.txt",
+  "12-Interactive-HTML/src/vendor/sofia-sans-latin-wght-normal.woff2",
+  "12-Interactive-HTML/src/vendor/sofia-sans-semi-condensed-latin-wght-normal.woff2",
+  "12-Interactive-HTML/src/vendor/three.bundle.js",
+  "12-Interactive-HTML/src/viewer.js",
+  "13-Bill-of-Materials/bom-anker.csv",
+  "13-Bill-of-Materials/bom-anker.json",
+  "13-Bill-of-Materials/bom-anker.md",
+  "13-Bill-of-Materials/bom-generator.csv",
+  "14-Assembly-Guide/generator-assembly.md",
+  "15-Testing/anker-tests.md",
+  "17-Final-Report/final-report.md",
+  "LICENSE",
+  ""
+ ]
+}

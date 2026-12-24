@@ -1,0 +1,202 @@
+[
+ {
+  "file": "plate_core_ASA_1.3mf",
+  "material": "ASA",
+  "parts": [
+   "stator_carrier"
+  ]
+ },
+ {
+  "file": "plate_core_ASA_2.3mf",
+  "material": "ASA",
+  "parts": [
+   "end_plate_lower"
+  ]
+ },
+ {
+  "file": "plate_core_ASA_3.3mf",
+  "material": "ASA",
+  "parts": [
+   "end_plate_upper"
+  ]
+ },
+ {
+  "file": "plate_core_ASA_4.3mf",
+  "material": "ASA",
+  "parts": [
+   "window_ring"
+  ]
+ },
+ {
+  "file": "plate_core_ASA_5.3mf",
+  "material": "ASA",
+  "parts": [
+   "window_ring"
+  ]
+ },
+ {
+  "file": "plate_core_ASA_6.3mf",
+  "material": "ASA",
+  "parts": [
+   "electronics_cap"
+  ]
+ },
+ {
+  "file": "plate_core_ASA_7.3mf",
+  "material": "ASA",
+  "parts": [
+   "electronics_lid"
+  ]
+ },
+ {
+  "file": "plate_core_ASA_8.3mf",
+  "material": "ASA",
+  "parts": [
+   "cage_lower"
+  ]
+ },
+ {
+  "file": "plate_core_ASA_9.3mf",
+  "material": "ASA",
+  "parts": [
+   "cage_upper"
+  ]
+ },
+ {
+  "file": "plate_core_ASA_10.3mf",
+  "material": "ASA",
+  "parts": [
+   "bearing_cap_upper",
+   "bearing_cap_lower"
+  ]
+ },
+ {
+  "file": "plate_core_PETG_1.3mf",
+  "material": "PETG",
+  "parts": [
+   "bolt_keeper"
+  ]
+ },
+ {
+  "file": "plate_hydro_ASA_1.3mf",
+  "material": "ASA",
+  "parts": [
+   "hydro_casing"
+  ]
+ },
+ {
+  "file": "plate_hydro_ASA_2.3mf",
+  "material": "ASA",
+  "parts": [
+   "runner_plate_upper",
+   "foot",
+   "foot",
+   "slinger_spacer"
+  ]
+ },
+ {
+  "file": "plate_hydro_ASA_3.3mf",
+  "material": "ASA",
+  "parts": [
+   "runner_plate_lower",
+   "foot",
+   "slinger"
+  ]
+ },
+ {
+  "file": "plate_hydro_PETG_1.3mf",
+  "material": "PETG",
+  "parts": [
+   "nozzle_body",
+   "nozzle_body"
+  ]
+ },
+ {
+  "file": "plate_jet_10p5_ASA_1.3mf",
+  "material": "ASA",
+  "parts": [
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide",
+   "pelton_bucket_wide"
+  ]
+ },
+ {
+  "file": "plate_jet_10p5_PETG_1.3mf",
+  "material": "PETG",
+  "parts": [
+   "nozzle_insert_10p5",
+   "nozzle_insert_10p5"
+  ]
+ },
+ {
+  "file": "plate_jet_9p2_ASA_1.3mf",
+  "material": "ASA",
+  "parts": [
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket",
+   "pelton_bucket"
+  ]
+ },
+ {
+  "file": "plate_jet_9p2_PETG_1.3mf",
+  "material": "PETG",
+  "parts": [
+   "nozzle_insert_9p2",
+   "nozzle_insert_9p2"
+  ]
+ },
+ {
+  "file": "plate_tools_PETG_1.3mf",
+  "material": "PETG",
+  "parts": [
+   "drill_jig"
+  ]
+ },
+ {
+  "file": "plate_tools_PETG_2.3mf",
+  "material": "PETG",
+  "parts": [
+   "magnet_template",
+   "magnet_pusher"
+  ]
+ },
+ {
+  "file": "plate_tools_PETG_3.3mf",
+  "material": "PETG",
+  "parts": [
+   "gap_gauge",
+   "coil_former_core",
+   "coil_former_cheek"
+  ]
+ }
+]

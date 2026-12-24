@@ -1,0 +1,137 @@
+{
+ "evidence": "[CALC]/[SIM]; no physical test",
+ "rotor": {
+  "m_disc_kg": 0.9766,
+  "m_magnets_per_rotor_kg": 0.4125,
+  "m_cage_kg": 0.1128,
+  "m_total_kg": 3.645,
+  "J_kgm2": 0.01679,
+  "energy_J": {
+   "800": 58.9,
+   "1200": 132.5,
+   "1750": 281.9,
+   "2500": 575.2
+  },
+  "rim_speed_mps": {
+   "800": 8.378,
+   "1200": 12.57,
+   "1750": 18.33,
+   "2500": 26.18
+  }
+ },
+ "steel_disc": {
+  "static_deflection_um": 34.96,
+  "static_vm_MPa": 16.88,
+  "vm_2500rpm_MPa": 18.37,
+  "yield_MPa": 235,
+  "safety_factor": 12.79,
+  "spin_only_hoop_closed_form_MPa": 4.448,
+  "fem_spin_only_hoop_MPa": 4.381
+ },
+ "magnet_retention": {
+  "centrifugal_N": {
+   "800": 14.12,
+   "1200": 31.78,
+   "1750": 67.58,
+   "2500": 137.9
+  },
+  "across_gap_pull_N": 27.88,
+  "supplier_holding_force_N": 107.9,
+  "friction_only_N": 12.0,
+  "pocket_wall_bearing_MPa_2500": 0.7882,
+  "allow_creep_xy_MPa": 2.39,
+  "note": "the pocket wall carries the full centrifugal load without counting glue or friction"
+ },
+ "printed_cage": {
+  "hoop_1200_MPa": 0.5265,
+  "hoop_2500_MPa": 2.285,
+  "ligament_factor_EST": 2.4,
+  "peak_1200_MPa": 1.264,
+  "peak_2500_MPa": 5.485,
+  "allow_creep_60C_MPa": 2.39,
+  "allow_short_MPa": 15.33,
+  "radial_growth_2500_um": 94.59,
+  "fe2d_peak_MPa": {
+   "800": 0.8027,
+   "1200": 1.806,
+   "1730": 3.754,
+   "1750": 3.841,
+   "2500": 7.839
+  },
+  "fe2d_peak_magnets_bonded_MPa": {
+   "1750": 0.7775
+  },
+  "allow_creep_40C_MPa": 6.02,
+  "fe2d_note": "2-D FE of the free cage, magnets carried by the pocket wall only. USE THESE VALUES; hoop and peak above are the older ring model with an estimated factor, which is too low (audit pass 3, C-13). Runaway at 1,750 rpm gives 3.8 MPa: below the one-year limit at 40 C (6.0) and the short-term limit (15.3), but above the one-year limit at 60 C (2.4). Temperatures, allowed duration and highest head: free_running.json."
+ },
+ "critical_speed_rpm": {
+  "with_0p25kg_runner": [
+   18770.0,
+   21690.0,
+   31940.0
+  ],
+  "without_runner": [
+   19770.0,
+   21910.0,
+   34900.0
+  ],
+  "soft_printed_seat_1e6N_m": [
+   4659.0,
+   7356.0,
+   23180.0
+  ],
+  "note": "first bending modes, no gyroscopic effect"
+ },
+ "bearing": {
+  "400": {
+   "equiv_load_N": 119.2,
+   "L10h_h": 9490000.0,
+   "friction_Nm": 0.007133,
+   "note": "0.0065 N.m grease and shield drag per bearing, ESTIMATE (range 0.002-0.013)"
+  },
+  "800": {
+   "equiv_load_N": 119.2,
+   "L10h_h": 4745000.0,
+   "friction_Nm": 0.007133,
+   "note": "0.0065 N.m grease and shield drag per bearing, ESTIMATE (range 0.002-0.013)"
+  },
+  "1200": {
+   "equiv_load_N": 119.2,
+   "L10h_h": 3163000.0,
+   "friction_Nm": 0.007133,
+   "note": "0.0065 N.m grease and shield drag per bearing, ESTIMATE (range 0.002-0.013)"
+  }
+ },
+ "unbalance": {
+  "0.5_g_at_90mm": {
+   "800": 0.3158,
+   "1200": 0.7106,
+   "1750": 1.511
+  },
+  "2_g_at_90mm": {
+   "800": 1.263,
+   "1200": 2.842,
+   "1750": 6.045
+  },
+  "5_g_at_90mm": {
+   "800": 3.158,
+   "1200": 7.106,
+   "1750": 15.11
+  }
+ },
+ "balance_G6p3_residual_gmm_at_1200": 182.7,
+ "containment": {
+  "magnet_energy_J": {
+   "1200": 1.239,
+   "1750": 2.636,
+   "2500": 5.379
+  },
+  "note": "impact strength of the window must be confirmed by a drop test"
+ },
+ "windage_W": {
+  "400": 0.01455,
+  "800": 0.08233,
+  "1200": 0.2269,
+  "1750": 0.5827
+ }
+}

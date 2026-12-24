@@ -1,0 +1,22 @@
+"""Rebuilds the expected values in test-protocol.md, so that they never go stale: A1 and stage C from winding_anker60.json, design_params.json and free_running.json, stage D from system_sim.json.
+Run from the project root after make_params.py, winding_anker60.py, free_running.py or system_sim.py: .venv/bin/python -B 15-Testing/update_tables.py"""
+import json, os, re
+H = os.path.dirname(os.path.abspath(__file__)); J = lambda f: json.load(open(os.path.join(H, "..", f))); p = os.path.join(H, "test-protocol.md"); t = open(p, encoding="utf-8").read()
+S, P, W, F = J("05-Simulations/system_sim.json"), J("03-Engineering/design_params.json"), J("05-Simulations/winding_anker60.json"), J("05-Simulations/free_running.json")
+def sub(pat, new, flags=0):
+    global t
+    t, n = re.subn(pat, lambda _: new, t, count=1, flags=flags); assert n == 1, pat
+A, R, L, TR = P["derived"]["windings"][P["stator"]["main_winding"]], W["phase_resistance_20C"][P["stator"]["main_winding"]], W["limit"], F["trim_by_washers"]; (lo, hi), top, n0, H0 = L["open_voltage_target_V"], L["open_voltage_never_above_V"], L["runaway_rpm_at_that_drop"], L["static_drop_limit_m"]
+sub(r"\| A1 \|[^\n]*", f"| A1 | Resistance of each phase at 20 °C, terminal to star point (bring the star point out), with links and leads | {R['expected_ohm']:.3f} ohm (coils alone {R['coils_only_ohm']:.3f}) | within +/-8 %, phases within 3 % of each other |")
+o = [f"Winding {A['turns']} x {A['strands']}. Voltages RMS, magnets at 20 °C. The limit in the last but one column belongs to {H0:g} m of static drop.", "", "| # | Speed | Frequency | Phase voltage | Line-to-line | DC behind the bridge, no load | DC limit for the Anker | Accept if |", "|---|---|---|---|---|---|---|---|"]
+for i, (r, c) in enumerate(W["stage_C"].items(), 1): o.append(f"| C{i} | {r} rpm | {int(r) / 60 * 8:.1f} Hz | {c['phase_V']:.2f} V | {c['line_V']:.2f} V | {c['dc_open_V']:.1f} V | {c['dc_open_limit_V']:.1f} V | +/-7 %, phases within 3 % |")
+o += ["", "**Acceptance for the Anker input, the same rule as test J5:** (DC reading + 1 V) x free-running speed / measured speed, with 900 rpm or more and the rotor at 15 to 25 °C. The 1 V is the drop of two diodes at almost no current. Free-running speed = 547 rpm x square root of the static drop in meters: "
+      f"{n0:,} rpm at {H0:g} m, the highest drop that is allowed.", "", "| Result | What to do |", "|---|---|", f"| {lo:g} to {hi:g} V | good, go on (calculated for {H0:g} m: {TR['peak_V_at_1815rpm_20C']['+0.0 mm']:.0f} V) |", f"| above {hi:g} V, up to {top:g} V | allowed; better trim it while the machine is still open |",
+      f"| **above {top:g} V** | **trim. If {TR['most_added_mm']:g} mm of washers are not enough, the generator must not be connected to the Anker** |", f"| below {lo:g} V | harmless, but less power; check the air gap and the number of turns |",
+      "", f"**Trim:** the same extra washers on all six spacer sleeves. A wider gap lowers the voltage by **{abs(TR['volts_per_0p1mm_washers']):.1f} V per 0.1 mm** ({abs(TR['percent_per_0p1mm']):.1f} %) `[CALC]`. At most {TR['most_added_mm']:g} mm, because the lock nuts need the thread. Take the same thickness out of the 12 x 18 mm shim ring under the upper collar. Then repeat this stage.",
+      "", f"A machine that just passes with {top:g} V gives {W['open_voltage_V']['machine_that_just_passes_the_test_at_minus10C']:.1f} V at -10 °C; the input allows {L['input_absolute_max_V']:g} V. Other drops need other turns, see the table in `../14-Assembly-Guide/generator-assembly.md`.", "", ""]
+sub(r"(### Stage C:[^\n]*\n\n).*?(?=- C6: )", "### Stage C: generator alone, test motor or drill, no load\n\n" + "\n".join(o), re.S)
+d = ["| # | DC power | Speed | Load current | DC voltage | Torque | Shaft power | Shaft to DC | Coil at 25 °C air |", "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+for i, r in enumerate(S["load_table"], 1): d.append(f"| D{i} | {r['p_dc']:.0f} W | {r['rpm']} rpm | {r['i_dc']:.1f} A | {r['v_dc']:.1f} V | {r['torque_Nm']:.2f} N·m | {r['p_shaft']:.0f} W | {100 * r['efficiency']:.0f} % | {r['T_coil']:.0f} °C |")
+sub(r"(\| # \| DC power[^\n]*\n\|[-:|]+\n)?(\| D\d+ \|[^\n]*\n)+", "\n".join(d) + "\n"); q = S["load_table"][-1]
+sub(r"At \d+ W DC expect [\d.]+ N·m, a reading of about \d+ g\.", f"At {q['p_dc']:.0f} W DC expect {q['torque_Nm']:.2f} N·m, a reading of about {q['torque_Nm'] / 9.81 / .2 * 1e3:.0f} g."); open(p, "w", encoding="utf-8").write(t); print("\n".join(o + d))

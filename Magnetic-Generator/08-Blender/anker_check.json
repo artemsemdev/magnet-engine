@@ -1,0 +1,56 @@
+{
+ "objects": 785,
+ "battery_mm": [
+  460.0,
+  303.9,
+  355.0
+ ],
+ "battery_target_mm": [
+  460.0,
+  305.0,
+  355.0
+ ],
+ "module_mm": [
+  1762.0,
+  1134.0,
+  30.0
+ ],
+ "tilt_deg": 35.0,
+ "connection_box_mm": [
+  400.0,
+  130.0,
+  200.0
+ ],
+ "count": {
+  "modules": 4,
+  "bridge": 1,
+  "capacitors": 4,
+  "resistor": 1,
+  "thyristor": 1,
+  "fuse": 1,
+  "isolator": 1,
+  "controller": 1,
+  "motor_valves": 2,
+  "slabs": 28,
+  "nozzle_valves": 2,
+  "solar_plugs": 8
+ },
+ "hose_m": [
+  0.62,
+  0.54
+ ],
+ "generator_mm": [
+  278.0,
+  253.5,
+  263.2
+ ],
+ "drop_drawn_m": 1.95,
+ "scale_not_1": [],
+ "missing_material": [],
+ "open_or_inverted_meshes": [],
+ "gap_battery_wall_mm": 30.0,
+ "result": "pass",
+ "arrows_off_their_path": [],
+ "glb_MB": 5.46,
+ "blend_MB": 17.1
+}

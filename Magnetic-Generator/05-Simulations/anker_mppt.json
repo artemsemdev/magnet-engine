@@ -1,0 +1,1079 @@
+{
+ "K": 0.2619,
+ "R": 0.483,
+ "J": 0.0181,
+ "cases": {
+  "39 W": {
+   "best_w": 39.4,
+   "best_v": 20.4,
+   "v90": [
+    13.9,
+    26.8
+   ],
+   "input holds 16 V": {
+    "lowest": 58,
+    "median": 95,
+    "highest": 100,
+    "settings_below_80": 1,
+    "grid": [
+     {
+      "period_s": 0.02,
+      "step_v": 0.1,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.2,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.5,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 1.0,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.1,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.2,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.5,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 1.0,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.1,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.2,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.5,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 1.0,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.1,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.2,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.5,
+      "percent": 96,
+      "stops": 0
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 1.0,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.1,
+      "percent": 99,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.2,
+      "percent": 99,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.5,
+      "percent": 98,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 1.0,
+      "percent": 98,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.1,
+      "percent": 91,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.2,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 1.0,
+      "percent": 99,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.1,
+      "percent": 58,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.2,
+      "percent": 91,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 1.0,
+      "percent": 100,
+      "stops": 0
+     }
+    ]
+   },
+   "input stops below 16 V, 5 s pause": {
+    "lowest": 55,
+    "median": 80,
+    "highest": 100,
+    "settings_below_80": 13,
+    "grid": [
+     {
+      "period_s": 0.02,
+      "step_v": 0.1,
+      "percent": 73,
+      "stops": 21
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.2,
+      "percent": 68,
+      "stops": 27
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.5,
+      "percent": 63,
+      "stops": 33
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 1.0,
+      "percent": 55,
+      "stops": 36
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.1,
+      "percent": 77,
+      "stops": 12
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.2,
+      "percent": 76,
+      "stops": 18
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.5,
+      "percent": 71,
+      "stops": 26
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 1.0,
+      "percent": 66,
+      "stops": 31
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.1,
+      "percent": 84,
+      "stops": 7
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.2,
+      "percent": 78,
+      "stops": 11
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.5,
+      "percent": 75,
+      "stops": 20
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 1.0,
+      "percent": 69,
+      "stops": 25
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.1,
+      "percent": 80,
+      "stops": 3
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.2,
+      "percent": 83,
+      "stops": 6
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.5,
+      "percent": 81,
+      "stops": 13
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 1.0,
+      "percent": 75,
+      "stops": 19
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.1,
+      "percent": 83,
+      "stops": 1
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.2,
+      "percent": 85,
+      "stops": 2
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.5,
+      "percent": 82,
+      "stops": 5
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 1.0,
+      "percent": 81,
+      "stops": 10
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.1,
+      "percent": 91,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.2,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 1.0,
+      "percent": 99,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.1,
+      "percent": 58,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.2,
+      "percent": 91,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 1.0,
+      "percent": 100,
+      "stops": 0
+     }
+    ]
+   },
+   "input stops below 16 V, 60 s pause": {
+    "lowest": 7,
+    "median": 26,
+    "highest": 100,
+    "settings_below_80": 21,
+    "grid": [
+     {
+      "period_s": 0.02,
+      "step_v": 0.1,
+      "percent": 14,
+      "stops": 3
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.2,
+      "percent": 12,
+      "stops": 4
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.5,
+      "percent": 9,
+      "stops": 4
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 1.0,
+      "percent": 7,
+      "stops": 4
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.1,
+      "percent": 14,
+      "stops": 3
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.2,
+      "percent": 9,
+      "stops": 3
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.5,
+      "percent": 13,
+      "stops": 4
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 1.0,
+      "percent": 10,
+      "stops": 4
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.1,
+      "percent": 38,
+      "stops": 2
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.2,
+      "percent": 15,
+      "stops": 3
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.5,
+      "percent": 12,
+      "stops": 3
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 1.0,
+      "percent": 13,
+      "stops": 4
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.1,
+      "percent": 48,
+      "stops": 2
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.2,
+      "percent": 38,
+      "stops": 2
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.5,
+      "percent": 13,
+      "stops": 3
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 1.0,
+      "percent": 10,
+      "stops": 3
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.1,
+      "percent": 71,
+      "stops": 1
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.2,
+      "percent": 40,
+      "stops": 1
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.5,
+      "percent": 36,
+      "stops": 2
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 1.0,
+      "percent": 17,
+      "stops": 3
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.1,
+      "percent": 91,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.2,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 1.0,
+      "percent": 99,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.1,
+      "percent": 58,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.2,
+      "percent": 91,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 1.0,
+      "percent": 100,
+      "stops": 0
+     }
+    ]
+   }
+  },
+  "95 W": {
+   "best_w": 94.8,
+   "best_v": 21.0,
+   "v90": [
+    14.3,
+    27.6
+   ],
+   "input holds 16 V": {
+    "lowest": 58,
+    "median": 95,
+    "highest": 100,
+    "settings_below_80": 1,
+    "grid": [
+     {
+      "period_s": 0.02,
+      "step_v": 0.1,
+      "percent": 94,
+      "stops": 0
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.2,
+      "percent": 94,
+      "stops": 0
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.5,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 1.0,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.1,
+      "percent": 94,
+      "stops": 0
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.2,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.5,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 1.0,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.1,
+      "percent": 94,
+      "stops": 0
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.2,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.5,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 1.0,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.1,
+      "percent": 94,
+      "stops": 0
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.2,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.5,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 1.0,
+      "percent": 95,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.1,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.2,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 1.0,
+      "percent": 99,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.1,
+      "percent": 90,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.2,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 1.0,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.1,
+      "percent": 58,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.2,
+      "percent": 90,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 1.0,
+      "percent": 100,
+      "stops": 0
+     }
+    ]
+   },
+   "input stops below 16 V, 5 s pause": {
+    "lowest": 32,
+    "median": 67,
+    "highest": 100,
+    "settings_below_80": 16,
+    "grid": [
+     {
+      "period_s": 0.02,
+      "step_v": 0.1,
+      "percent": 52,
+      "stops": 19
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.2,
+      "percent": 48,
+      "stops": 26
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.5,
+      "percent": 39,
+      "stops": 32
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 1.0,
+      "percent": 32,
+      "stops": 36
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.1,
+      "percent": 66,
+      "stops": 10
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.2,
+      "percent": 59,
+      "stops": 16
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.5,
+      "percent": 46,
+      "stops": 25
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 1.0,
+      "percent": 42,
+      "stops": 31
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.1,
+      "percent": 70,
+      "stops": 6
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.2,
+      "percent": 65,
+      "stops": 10
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.5,
+      "percent": 56,
+      "stops": 18
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 1.0,
+      "percent": 50,
+      "stops": 24
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.1,
+      "percent": 82,
+      "stops": 2
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.2,
+      "percent": 68,
+      "stops": 5
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.5,
+      "percent": 64,
+      "stops": 11
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 1.0,
+      "percent": 58,
+      "stops": 17
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.1,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.2,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 1.0,
+      "percent": 99,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.1,
+      "percent": 90,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.2,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 1.0,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.1,
+      "percent": 58,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.2,
+      "percent": 90,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 1.0,
+      "percent": 100,
+      "stops": 0
+     }
+    ]
+   },
+   "input stops below 16 V, 60 s pause": {
+    "lowest": 4,
+    "median": 34,
+    "highest": 100,
+    "settings_below_80": 17,
+    "grid": [
+     {
+      "period_s": 0.02,
+      "step_v": 0.1,
+      "percent": 9,
+      "stops": 3
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.2,
+      "percent": 7,
+      "stops": 4
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 0.5,
+      "percent": 5,
+      "stops": 4
+     },
+     {
+      "period_s": 0.02,
+      "step_v": 1.0,
+      "percent": 4,
+      "stops": 4
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.1,
+      "percent": 12,
+      "stops": 3
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.2,
+      "percent": 7,
+      "stops": 3
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 0.5,
+      "percent": 8,
+      "stops": 4
+     },
+     {
+      "period_s": 0.05,
+      "step_v": 1.0,
+      "percent": 5,
+      "stops": 4
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.1,
+      "percent": 34,
+      "stops": 2
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.2,
+      "percent": 13,
+      "stops": 3
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 0.5,
+      "percent": 8,
+      "stops": 3
+     },
+     {
+      "period_s": 0.1,
+      "step_v": 1.0,
+      "percent": 8,
+      "stops": 4
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.1,
+      "percent": 52,
+      "stops": 2
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.2,
+      "percent": 33,
+      "stops": 2
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 0.5,
+      "percent": 11,
+      "stops": 3
+     },
+     {
+      "period_s": 0.2,
+      "step_v": 1.0,
+      "percent": 6,
+      "stops": 3
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.1,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.2,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 0.5,
+      "step_v": 1.0,
+      "percent": 99,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.1,
+      "percent": 90,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.2,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 1.0,
+      "step_v": 1.0,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.1,
+      "percent": 58,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.2,
+      "percent": 90,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 0.5,
+      "percent": 100,
+      "stops": 0
+     },
+     {
+      "period_s": 2.0,
+      "step_v": 1.0,
+      "percent": 100,
+      "stops": 0
+     }
+    ]
+   }
+  }
+ }
+}

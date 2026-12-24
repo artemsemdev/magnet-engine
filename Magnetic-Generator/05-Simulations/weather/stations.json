@@ -1,0 +1,359 @@
+{
+ "schleswig": {
+  "id": "04466",
+  "lat": 54.5275,
+  "lon": 9.5487,
+  "nearest_grid_point": "coast",
+  "years": [
+   2005,
+   2024
+  ],
+  "daylight_hours": 85679,
+  "missing_global": 590,
+  "missing_diffuse": 1278,
+  "zenith_check_deg": [
+   -0.00032457870685113574,
+   0.15355013290778174
+  ],
+  "snow_days_missing": 276,
+  "wind_heights": [
+   [
+    "16.6",
+    "19910417",
+    "20120913"
+   ],
+   [
+    "15",
+    "20120914",
+    "20200518"
+   ],
+   [
+    "15",
+    "20200519",
+    "20260401"
+   ],
+   [
+    "15",
+    "20260408",
+    "20260419"
+   ]
+  ]
+ },
+ "hamburg": {
+  "id": "01975",
+  "lat": 53.6332,
+  "lon": 9.9881,
+  "nearest_grid_point": "coast",
+  "years": [
+   2005,
+   2024
+  ],
+  "daylight_hours": 86152,
+  "missing_global": 2455,
+  "missing_diffuse": 3125,
+  "zenith_check_deg": [
+   -0.0004679433991392478,
+   0.1588125404654761
+  ],
+  "snow_days_missing": 26,
+  "wind_heights": [
+   [
+    "10",
+    "19950905",
+    "20080531"
+   ],
+   [
+    "10",
+    "20080601",
+    "20230117"
+   ],
+   [
+    "10",
+    "20230127",
+    "20250404"
+   ],
+   [
+    "10",
+    "20250409",
+    "20260419"
+   ]
+  ]
+ },
+ "potsdam": {
+  "id": "03987",
+  "lat": 52.3812,
+  "lon": 13.0622,
+  "nearest_grid_point": "north",
+  "years": [
+   2005,
+   2024
+  ],
+  "daylight_hours": 86951,
+  "missing_global": 281,
+  "missing_diffuse": 452,
+  "zenith_check_deg": [
+   -0.00016195155039443204,
+   0.15806964709481974
+  ],
+  "snow_days_missing": 176,
+  "wind_heights": [
+   [
+    "37.7",
+    "19860401",
+    "20090621"
+   ],
+   [
+    "37.7",
+    "20090622",
+    "20230705"
+   ],
+   [
+    "37.7",
+    "20230706",
+    "20260419"
+   ]
+  ]
+ },
+ "lindenberg": {
+  "id": "03015",
+  "lat": 52.2085,
+  "lon": 14.118,
+  "nearest_grid_point": "north",
+  "years": [
+   2005,
+   2024
+  ],
+  "daylight_hours": 86945,
+  "missing_global": 27,
+  "missing_diffuse": 76,
+  "zenith_check_deg": [
+   -0.00024769173580999613,
+   0.1604672907466096
+  ],
+  "snow_days_missing": 300
+ },
+ "braunschweig": {
+  "id": "00662",
+  "lat": 52.2915,
+  "lon": 10.4464,
+  "nearest_grid_point": "center",
+  "years": [
+   2005,
+   2024
+  ],
+  "daylight_hours": 86948,
+  "missing_global": 1072,
+  "missing_diffuse": 1905,
+  "zenith_check_deg": [
+   -6.690557557086644e-05,
+   0.16004270989674296
+  ],
+  "snow_days_missing": 2150,
+  "wind_heights": [
+   [
+    "10",
+    "19970617",
+    "20060531"
+   ],
+   [
+    "10",
+    "20060601",
+    "20190605"
+   ],
+   [
+    "10",
+    "20190606",
+    "20210701"
+   ],
+   [
+    "10",
+    "20210708",
+    "20230519"
+   ],
+   [
+    "10",
+    "20230613",
+    "20230829"
+   ],
+   [
+    "10",
+    "20230906",
+    "20260419"
+   ]
+  ]
+ },
+ "trier": {
+  "id": "05100",
+  "lat": 49.7479,
+  "lon": 6.6583,
+  "nearest_grid_point": "center",
+  "years": [
+   2005,
+   2024
+  ],
+  "daylight_hours": 85191,
+  "missing_global": 3139,
+  "missing_diffuse": 4217,
+  "zenith_check_deg": [
+   -0.0002311209903181226,
+   0.17012574189296004
+  ],
+  "snow_days_missing": 1213
+ },
+ "weihenstephan": {
+  "id": "05404",
+  "lat": 48.4024,
+  "lon": 11.6946,
+  "nearest_grid_point": "south",
+  "years": [
+   2005,
+   2024
+  ],
+  "daylight_hours": 86714,
+  "missing_global": 1094,
+  "missing_diffuse": 6881,
+  "zenith_check_deg": [
+   -0.0002523815020087463,
+   0.1788007321283942
+  ],
+  "snow_days_missing": 3601,
+  "wind_heights": [
+   [
+    "10",
+    "20081117",
+    "20200518"
+   ],
+   [
+    "10",
+    "20200519",
+    "20260419"
+   ]
+  ]
+ },
+ "kassel": {
+  "id": "02532",
+  "lat": 51.2963,
+  "lon": 9.4424,
+  "nearest_grid_point": "center",
+  "years": [
+   1983,
+   2002
+  ],
+  "daylight_hours": 86905,
+  "missing_global": 1166,
+  "missing_diffuse": 1177,
+  "zenith_check_deg": [
+   -0.0006522088363251047,
+   0.16293788372756524
+  ],
+  "snow_days_missing": 102
+ },
+ "schleswig_old": {
+  "id": "04466",
+  "lat": 54.5275,
+  "lon": 9.5487,
+  "nearest_grid_point": "coast",
+  "years": [
+   1985,
+   2004
+  ],
+  "daylight_hours": 85202,
+  "missing_global": 804,
+  "missing_diffuse": 80510,
+  "zenith_check_deg": [
+   -0.0005997160950848699,
+   0.15179467115720513
+  ],
+  "snow_days_missing": 0
+ },
+ "potsdam_old": {
+  "id": "03987",
+  "lat": 52.3812,
+  "lon": 13.0622,
+  "nearest_grid_point": "north",
+  "years": [
+   1985,
+   2004
+  ],
+  "daylight_hours": 86955,
+  "missing_global": 521,
+  "missing_diffuse": 707,
+  "zenith_check_deg": [
+   -0.0005229032482872394,
+   0.16010961892855846
+  ],
+  "snow_days_missing": 0
+ },
+ "lindenberg_old": {
+  "id": "03015",
+  "lat": 52.2085,
+  "lon": 14.118,
+  "nearest_grid_point": "north",
+  "years": [
+   1985,
+   2004
+  ],
+  "daylight_hours": 73657,
+  "missing_global": 5618,
+  "missing_diffuse": 11306,
+  "zenith_check_deg": [
+   -0.0005551863697716402,
+   0.16279840509494647
+  ],
+  "snow_days_missing": 0
+ },
+ "braunschweig_old": {
+  "id": "00662",
+  "lat": 52.2915,
+  "lon": 10.4464,
+  "nearest_grid_point": "center",
+  "years": [
+   1985,
+   2004
+  ],
+  "daylight_hours": 86943,
+  "missing_global": 388,
+  "missing_diffuse": 1346,
+  "zenith_check_deg": [
+   -1.4680866290646702e-05,
+   0.1598104899585735
+  ],
+  "snow_days_missing": 0
+ },
+ "trier_old": {
+  "id": "05100",
+  "lat": 49.7479,
+  "lon": 6.6583,
+  "nearest_grid_point": "center",
+  "years": [
+   1985,
+   2004
+  ],
+  "daylight_hours": 86450,
+  "missing_global": 581,
+  "missing_diffuse": 587,
+  "zenith_check_deg": [
+   -0.0005320614735837639,
+   0.1691426018272182
+  ],
+  "snow_days_missing": 0
+ },
+ "weihenstephan_old": {
+  "id": "05404",
+  "lat": 48.4024,
+  "lon": 11.6946,
+  "nearest_grid_point": "south",
+  "years": [
+   1985,
+   2004
+  ],
+  "daylight_hours": 86717,
+  "missing_global": 1376,
+  "missing_diffuse": 1954,
+  "zenith_check_deg": [
+   -0.00014711193955073372,
+   0.18552391611522978
+  ],
+  "snow_days_missing": 3228
+ }
+}
