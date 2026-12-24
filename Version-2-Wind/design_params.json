@@ -1,0 +1,89 @@
+{
+ "meta": {
+  "name": "WG-24 wind generator, version 2 of Magnet Engine",
+  "units": "mm unless stated",
+  "evidence": "[CALC], nothing built or tested"
+ },
+ "rotor": {
+  "diameter": 2400.0,
+  "blades": 3,
+  "tip_speed_ratio": 4.5,
+  "direction": "clockwise seen from the wind side",
+  "blade_root_radius": 130.0,
+  "airfoil": "SG6040 at the root, blending to SG6043 at 0.9 of the radius",
+  "stations": "calculations/rotor.json",
+  "segments_per_blade": 5,
+  "tilt_deg": 4.0,
+  "overhang_note": "blade tips keep at least 150 mm distance from the mast at full thrust"
+ },
+ "generator": {
+  "type": "axial flux, two steel discs with 16 magnets each, 12 coils without iron cast in resin",
+  "magnet": "block 40 x 20 x 10 mm, N42, magnetized through the 10 mm, nickel plated",
+  "magnets_total": 32,
+  "magnet_long_side": "radial",
+  "magnet_center_radius": 105.0,
+  "disc_od": 290.0,
+  "disc_thickness": 6.0,
+  "disc_material": "S235, laser cut, galvanized or painted",
+  "stator_thickness": 13.0,
+  "stator_skin": 0.6,
+  "running_gap_each_side": 1.5,
+  "magnet_face_to_face": 16.0,
+  "stator_active_inner_radius": 66.5,
+  "stator_active_outer_radius": 143.5,
+  "stator_od": 340.0,
+  "coil_hole_tangential": 12.0,
+  "coil_hole_radial": 36.0,
+  "coil_leg_width": 20.5,
+  "coil_gap": 1.0,
+  "turns": 74,
+  "wire_d_bare": 0.95,
+  "strands": 2,
+  "connection": "star, 4 coils per phase in series",
+  "coil_order": "A B C repeated",
+  "coil_max_C": 90.0,
+  "magnet_max_C": 65.0
+ },
+ "derived": {
+  "ke_phase_peak_Vs_per_rad": 1.0674,
+  "phase_resistance_20C_ohm": 0.5865,
+  "axial_attraction_N": 1100,
+  "B_midgap_peak_T": 0.555,
+  "copper_kg": 1.84,
+  "magnets_kg": 1.92,
+  "wire_per_coil_m": 24.1,
+  "fill_actual": 0.5,
+  "charging_starts_at_rpm": 151,
+  "eddy_loss_W_at_250rpm": 3.05
+ },
+ "storm": {
+  "furling": "rotor axis beside the yaw axis, tail on an inclined hinge, gravity brings it back",
+  "furl_starts_m_s": 8.5,
+  "brake": "three-phase short circuit by a relay that closes without power",
+  "survive_gust_m_s": 42.0,
+  "free_running_rpm_at_furl": 663
+ },
+ "tower": {
+  "hub_height": 8500.0,
+  "total_height_max": 9900.0,
+  "tube": "steel 48.3 x 3.2, scaffold tube",
+  "guys": 4,
+  "tilts_down": "yes, by one or two people with a gin pole and a hand winch"
+ },
+ "electrical": {
+  "buffer": "2 x 12 V AGM in series, 24 V, about 22 Ah, in the house next to the Anker",
+  "charging_voltage_V": 26.5,
+  "converter": "isolated 24 V to 24 V, 12 A, about 280 W, between buffer and one solar input of the Anker",
+  "cable": "3 x 6 mm2 from the generator to the house, 35 m",
+  "dump_load": "resistors, take the energy when buffer and Anker are full",
+  "controller": "Siemens LOGO! 12/24RCE as in version 1"
+ },
+ "printer": {
+  "bed": [
+   256.0,
+   256.0,
+   256.0
+  ],
+  "materials": "ASA for everything outside"
+ }
+}

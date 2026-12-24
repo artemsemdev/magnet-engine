@@ -1,6 +1,6 @@
-# Project files
+# Version 1: water. Project files
 
-What the project is, what it gives and what it costs: [front page](../README.md). This page is for people who want to check, change or rebuild something.
+What the project is, what it gives and what it costs: [front page](../README.md). The wind version: [Version 2](../Version-2-Wind/README.md). This page is for people who want to check, change or rebuild something.
 
 **Nothing has been built or tested.** Labels in all documents: `[CALC]` formula, `[SIM]` script that was run, `ESTIMATE` assumption, `UNVERIFIED` not confirmed.
 

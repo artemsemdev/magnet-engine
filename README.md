@@ -1,6 +1,6 @@
 # Magnet Engine
 
-**Solar modules and a home-built magnet generator charge a battery. The battery supplies a house, day and night.**
+**A home-built magnet generator and solar modules charge a battery. The battery supplies a house, day and night. Water or wind turns the magnets.**
 
 [![The magnet motor that does NOT run forever. Watch the film, 72 seconds](Magnetic-Generator/11-Animations/film-cover.jpg)](https://artemsemdev.github.io/magnet-engine/#film)
 
@@ -11,6 +11,19 @@ This is a complete design, free for everyone who wants to pay less for electrici
 > [!IMPORTANT]
 > **Nothing has been built or tested yet.** Every number here comes from a calculation or a simulation. No outside engineer has checked the design.
 
+## Two versions
+
+| | [**Version 1: water**](Magnetic-Generator/README.md) | [**Version 2: wind**](Version-2-Wind/README.md) |
+|---|---|---|
+| State | **Design complete** | **In development**, do not build it yet |
+| What turns the magnets | a stream, 11 m of drop | a rotor of 2.4 m with 3D printed blades on a mast of 8.5 m |
+| Good for | a place with a stream | open land with wind |
+| Generator | 32 round magnets, 100 W day and night | 32 block magnets, up to about 290 W in strong wind |
+| Brings in a year | 506 kWh to the house | first calculation: 340 to 660 kWh on open land, before losses |
+| Charges | the same Anker battery | the same Anker battery |
+
+The film, the 3D page and all numbers below belong to version 1.
+
 ## Turn it yourself
 
 Click a picture. It opens in the browser, nothing to install.
@@ -20,7 +33,7 @@ Click a picture. It opens in the browser, nothing to install.
 | [![The whole system in 3D](Magnetic-Generator/11-Animations/3d-system.gif)](https://artemsemdev.github.io/magnet-engine/#system) | [![The magnet generator in 3D](Magnetic-Generator/11-Animations/3d-generator.gif)](https://artemsemdev.github.io/magnet-engine/#generator) |
 | Turn it, switch the sun off, cut the power, see where the energy goes | Cut it open, pull it apart, look at the magnets and the coils |
 
-## How it works
+## How version 1 works
 
 1. **Sun.** Four solar modules make electricity during the day.
 2. **Water.** A stream turns a small wheel. The wheel turns 32 magnets past 12 copper coils. That makes 100 watts, day and night, except in hard frost and low water.
@@ -29,7 +42,7 @@ Click a picture. It opens in the browser, nothing to install.
 
 **Can the magnets run it alone?** No. In every full turn they take back exactly the energy they gave. Something has to turn the shaft, and here it is water. [Read why](Magnetic-Generator/01-Research/01-physics-and-hypothesis.md)
 
-## What it gives and what it costs
+## What version 1 gives and what it costs
 
 For a house that uses 3,500 kWh a year. Prices are from Germany, December 2026; the [parts list](Magnetic-Generator/13-Bill-of-Materials/bom-anker.md) marks estimates.
 

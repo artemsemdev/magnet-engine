@@ -1,6 +1,6 @@
 {
  "page": "Magnetic-Generator.html",
- "date": "2026-12-24 14:52",
+ "date": "2026-12-24 15:25",
  "browser": "Chrome",
  "passed": 72,
  "failed": 0,
@@ -138,7 +138,7 @@
   {
    "name": "generator: turns with water, values of the simulation",
    "passed": true,
-   "info": "30763 pixels changed"
+   "info": "30624 pixels changed"
   },
   {
    "name": "generator: stands still without water, 0 W, 0 V",
@@ -213,7 +213,7 @@
   {
    "name": "1440x900: page is ready",
    "passed": true,
-   "info": "0.5 s"
+   "info": "0.67 s"
   },
   {
    "name": "1440x900: both 3D views run",
@@ -248,7 +248,7 @@
   {
    "name": "1280x720: page is ready",
    "passed": true,
-   "info": "0.5 s"
+   "info": "0.55 s"
   },
   {
    "name": "1280x720: both 3D views run",
@@ -283,7 +283,7 @@
   {
    "name": "820x1180: page is ready",
    "passed": true,
-   "info": "0.53 s"
+   "info": "0.55 s"
   },
   {
    "name": "820x1180: both 3D views run",
