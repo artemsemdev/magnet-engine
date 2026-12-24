@@ -1,21 +1,94 @@
-MIT License
+Magnet Engine License
+Version 1.0, December 24, 2026
 
-Copyright (c) 2026 Artem Semenov
+Copyright (c) 2026 Artem Semenov. All rights reserved, except the rights that this license gives you.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+In short: everyone may use, build and change Magnet Engine free of charge. Everyone must name Artem Semenov as its author and designer, everywhere and every time. Nobody may present it as their own or under their own brand. This summary only helps you to read. The sections below are the license.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. What this license covers
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+"The Design" means everything in this project and every part of it:
+a) the engineering: the idea and the design of the whole system, the magnet generator MG-40, its rotor, stator, winding, water drive and housing, the connection box, the protection and control rules, and the way the parts work together;
+b) the documents: drawings, CAD models, print files, wiring diagrams, parts lists, calculations, simulations and their results, assembly guides, test protocols and reports;
+c) the software: scripts, programs, the interactive page and data files;
+d) the media: 3D models, pictures, animations, the film, its text and voice;
+e) the names "Magnet Engine" and "MG-40" as names of this project.
+
+"A Built Machine" means every generator, system, component, prototype or kit that is made from the Design or from a part of it, by any method.
+
+"An Adaptation" means everything that changes, translates, extends or includes the Design or a part of it.
+
+"The Author" means Artem Semenov. "You" means every person or organization that uses the Design, a Built Machine or an Adaptation.
+
+2. Who owns the Design
+
+The Design belongs to the Author. All rights in it stay with the Author, including copyright, design rights, rights to the names, and all rights to the invention, as far as the law recognizes such rights. This license gives you a permission. It does not transfer ownership.
+
+3. What you may do, free of charge
+
+As long as you follow this license, you may, worldwide, privately or commercially, without paying the Author:
+a) read, copy, print and share the Design;
+b) build, use, repair and show Built Machines;
+c) change the Design and make Adaptations;
+d) give away or sell Built Machines and Adaptations, with the credit of section 4 and within the limits of section 5.
+
+If the Author holds a patent, a utility model or another right to the invention, now or later, this permission includes it.
+
+4. What you must do: name the Author
+
+This is a condition of the permission. It applies to the whole Design and to every part of it, however small, and also to copies of copies.
+
+4.1 The credit. Use these words, clearly readable:
+Magnet Engine, designed by Artem Semenov, https://github.com/artemsemdev/magnet-engine
+
+If you use only a part, or if you changed something, use these words:
+Contains parts of Magnet Engine, designed by Artem Semenov, https://github.com/artemsemdev/magnet-engine. Changed by [your name]: [what you changed].
+
+You may translate the words around the names. You may not change the names.
+
+4.2 Where the credit must stand:
+a) on every Built Machine, on a permanent label that can be read from the outside. If a part is too small for a label, on its packaging and in its papers;
+b) in every document and material about it: manuals, data sheets, drawings, reports, offers, invoices for a Built Machine, advertising, packaging, websites, shop pages, social media, articles, presentations, teaching material, and applications for permits or funding;
+c) at the start or in the description of every video or audio recording, and next to every picture that shows the Design or a Built Machine;
+d) in every file or folder that contains the Design or an Adaptation, and in the "about" or "license" page of every program.
+
+The credit must be at least as easy to find as the name of the builder or seller.
+
+4.3 Say who built it. The Author designs. The Author does not build, check or sell your machine. Every Built Machine that you give to somebody else must also carry these words:
+Built by [your name and address], not by Artem Semenov.
+
+5. What you may not do
+
+You may not:
+a) present the Design, a Built Machine or an Adaptation as your own invention or your own design, or name somebody else as its designer;
+b) offer, sell or advertise it under your own brand, product name or company name in place of the name Magnet Engine. You may name yourself as builder or seller next to the credit;
+c) remove, hide, shorten or change the credit, this license or the notices of the Author;
+d) apply for a patent, utility model, design right or trademark for the Design or a part of it, or for the names Magnet Engine and MG-40;
+e) say or suggest that the Author built, tested, approved, certified or sells your machine, or that the Author works with you, unless the Author has agreed in writing;
+f) forbid others what this license allows them.
+
+6. When you pass it on
+
+Everyone who receives the Design, an Adaptation or a Built Machine from you must also receive this license, as a copy or as a link. Adaptations of the Design may be passed on only under this same license. You may not add conditions that take rights away.
+
+7. When the permission ends
+
+If you break this license, your permission ends at once. It comes back if you correct everything within 30 days after you notice the violation or the Author tells you about it. A second violation ends it for good, unless the Author agrees otherwise in writing. People who received the Design from you keep their permission as long as they follow this license.
+
+8. Other agreements
+
+If you want to do something that this license does not allow, for example to use your own brand, ask the Author for a written agreement.
+
+9. Parts that belong to others
+
+This license does not cover material that belongs to others and is used in this project under its own license: weather data, electricity prices, the library three.js, the font Sofia Sans, sounds, and the names and products of other companies. The list is in Magnetic-Generator/README.md, section "License". General knowledge of physics and engineering belongs to nobody.
+
+10. Safety, no warranty, liability
+
+The Design has not been built or tested. All values are calculated, simulated or estimated. Strong magnets, rotating parts, water and electricity can injure or kill people and damage property. You decide whether you build it. You are responsible for checking it, for safety, for permits, and for all laws and standards that apply to you.
+
+The Design is provided "as is", without warranty of any kind, neither for correctness nor for fitness for a purpose nor for freedom from the rights of others. As far as the law allows, the Author is not liable for any claim, damage or loss that comes from the Design, a Built Machine or an Adaptation. Liability that the law does not allow to exclude stays as the law defines it.
+
+11. Final terms
+
+If one section is not valid, the others stay valid. The English text of this license decides. If you do not accept this license, you have no permission to copy, change, build or pass on the Design where such a permission is needed.

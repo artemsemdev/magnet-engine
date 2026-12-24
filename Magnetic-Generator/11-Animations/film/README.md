@@ -36,6 +36,8 @@ Shots and their number of frames are in the table `LENGTH` of both shot scripts.
 
 ## Voice, music, sounds
 
+The film itself falls under the [Magnet Engine License](../../LICENSE): name Magnet Engine, designed by Artem Semenov, wherever you show it.
+
 The voice is synthetic: Google `gemini-3.8-flash-tts`, voice `en-us-milo`. The music was generated for this film with ACE-Step 1.5. The sounds are from freesound.org, all CC0 1.0 (public domain):
 
 | File | Original |

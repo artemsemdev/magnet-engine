@@ -96,7 +96,7 @@ def main():
     est1 = sum(r["total"] for r in PARTS if r["block"] == "stage 1" and r["estimate"]); POSTER = "data:image/jpeg;base64," + b64(open(os.path.join(C.ROOT, "11-Animations/film-poster.jpg"), "rb").read()); env = dict(globals(), **locals())
 
     # ---------------------------------------------------------------- put together
-    sheet, env["svg"] = env["svg"], "<!--SHEET-->"; page = re.sub(r"\{\{ (.+?) \}\}", lambda m: str(eval(m.group(1), env)), rd("template.html")); page = re.sub(r"(\d) (%|EUR|kWh|L/s|W|V|m|h|mm)(?![\w/])", "\\1\u00a0\\2", page).replace("<!--SHEET-->", sheet)      # a number and its unit stay on one line
+    sheet, env["svg"] = env["svg"], "<!--SHEET-->"; page = re.sub(r"\{\{ (.+?) \}\}", lambda m: str(eval(m.group(1), env)), rd("template.html")); page = page.replace("<!--SHEET-->", sheet)
     fonts = "".join(f"@font-face{{font-family:'{n}';font-weight:300 800;font-display:block;src:url(data:font/woff2;base64,{b64(open(os.path.join(SRC, 'vendor', fn), 'rb').read())}) format('woff2')}}" for n, fn in (("Sofia Sans", "sofia-sans-latin-wght-normal.woff2"), ("Sofia Sans Semi Condensed", "sofia-sans-semi-condensed-latin-wght-normal.woff2")))
     js = "\n;\n".join(rd(x) for x in ("vendor/three.bundle.js", "charts.js", "calc.js", "viewer.js", "system_view.js", "app.js")).replace("</script", "<\\/script"); pack = lambda b: b64(gzip.compress(bytes(b), 9, mtime=0))
     for a, b in (("/*{{CSS}}*/", fonts + rd("styles.css")), ("{{DATA}}", json.dumps(data, separators=(",", ":"), ensure_ascii=False).replace("</", "<\\/")), ("{{GEO}}", pack(blob)), ("{{GLB}}", pack(open(need("08-Blender/anker_system.glb"), "rb").read())), ("/*{{JS}}*/", js)): page = page.replace(a, b)

@@ -197,7 +197,8 @@ By the usual rule a standard bucket of 30 mm takes a jet of 9.4 mm at most, a wi
 2. Bring the generator cable, 4 x 2.5 mm², in through the M20 gland and the sensor cable through the M12 gland. Solder the three phase leads to three cores, insulate every joint with its own heat-shrink sleeve, and tie the cable down so that nothing pulls on the coil leads. The fourth core stays free. Insulate the star wire and leave it inside.
 3. Close the lid with five M4 x 8 screws.
 4. The housing is not weatherproof: put a small roof over the machine.
-5. **Connection box:** bridge, capacitors, trip board, fuse, isolator Q1 and the controller of the water valves. Build and connect it as in `14-Assembly-Guide/anker-installation.md`, sections 6 to 8. At most 3 m of cable between generator and box.
+5. **Label.** Fix a permanent, waterproof label where it can be read from outside. The [license](../LICENSE) requires it: "Magnet Engine, designed by Artem Semenov, https://github.com/artemsemdev/magnet-engine". If somebody else gets the machine, add: "Built by [your name and address], not by Artem Semenov".
+6. **Connection box:** bridge, capacitors, trip board, fuse, isolator Q1 and the controller of the water valves. Build and connect it as in `14-Assembly-Guide/anker-installation.md`, sections 6 to 8. At most 3 m of cable between generator and box.
 
 ## 9. Before the first drop of water
 

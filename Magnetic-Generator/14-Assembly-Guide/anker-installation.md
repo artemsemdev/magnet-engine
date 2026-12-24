@@ -127,6 +127,7 @@ The 24 V supply with its buffer battery and the lamp are in the house. The suppl
 5. Plug the cable into input 4, close Q1.
 6. Press the button, open the water slowly. The app must show power within a few minutes.
 7. Do tests J7 and J8 before you leave it alone.
+8. **Label.** Fix a permanent, waterproof label to the generator and to the connection box where it can be read from outside. The [license](../LICENSE) requires it: "Magnet Engine, designed by Artem Semenov, https://github.com/artemsemdev/magnet-engine". If somebody else gets the machine, add: "Built by [your name and address], not by Artem Semenov".
 
 **After every stop by hand, after frost and when the lamp is dark:** remove the cause, open the hand valves, press the button S1.
 

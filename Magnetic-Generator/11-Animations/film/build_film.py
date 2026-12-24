@@ -43,5 +43,6 @@ if __name__ == "__main__":
     N, n = round(END * FPS), 6; J = [(k, [i / FPS for i in range(N * k // n, N * (k + 1) // n)], False) for k in range(n)]
     with ProcessPoolExecutor(n) as X: P = list(X.map(part, J))
     open(WORK + "/parts.txt", "w").write("".join(f"file '{p}'\n" for p in P)); O = os.path.abspath(HERE + "/../magnet-engine-film.mp4")
-    subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", WORK + "/parts.txt", "-i", WORK + "/mix.wav", "-c:v", "libx264", "-preset", "slow", "-crf", "24", "-maxrate", "2200k", "-bufsize", "4400k", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", "-map_metadata", "-1", "-t", str(END), O], check=True)
+    src = ["ffmpeg", "-y", "-v", "error", "-f", "concat", "-safe", "0", "-i", WORK + "/parts.txt"]; enc = ["-c:v", "libx264", "-preset", "slow", "-b:v", "885k", "-maxrate", "3000k", "-bufsize", "6000k", "-pix_fmt", "yuv420p", "-passlogfile", WORK + "/pass"]      # below 10 MB, the limit of GitHub for a video in a README
+    subprocess.run([*src, *enc, "-pass", "1", "-an", "-f", "null", os.devnull], check=True); subprocess.run([*src, "-i", WORK + "/mix.wav", *enc, "-pass", "2", "-c:a", "aac", "-b:a", "112k", "-movflags", "+faststart", "-map_metadata", "-1", "-t", str(END), O], check=True)
     print(O, "%.1f MB" % (os.path.getsize(O) / 1e6), "%.0f s" % (time.time() - t0))

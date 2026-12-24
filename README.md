@@ -4,9 +4,9 @@
 
 [![The magnet motor that does NOT run forever. Watch the film, 72 seconds](Magnetic-Generator/11-Animations/film-cover.jpg)](https://artemsemdev.github.io/magnet-engine/#film)
 
-*Click the picture for the film, 72 seconds with sound. Or open [the video file](Magnetic-Generator/11-Animations/magnet-engine-film.mp4).*
+*Click the picture for the film, 72 seconds with sound. Or open [the video alone](https://artemsemdev.github.io/magnet-engine/Magnetic-Generator/11-Animations/magnet-engine-film.mp4).*
 
-This is a complete open design: how it works, what it costs, what it gives, files for a 3D printer, wiring, building instructions and tests.
+This is a complete design that everyone may use free of charge: how it works, what it costs, what it gives, files for a 3D printer, wiring, building instructions and tests.
 
 > [!IMPORTANT]
 > **Nothing has been built or tested yet.** Every number here comes from a calculation or a simulation. No outside engineer has checked the design.
@@ -68,4 +68,14 @@ Did you measure something on a real machine? Please open an issue.
 
 ## License
 
-[MIT License](LICENSE), © 2026 Artem Semenov. Data, sounds, three.js and the font [keep their own licenses](Magnetic-Generator/README.md#license). Anker and SOLIX are names of their owner; this project has no connection with them.
+**Free to use, build and change. The author must always be named.** [Magnet Engine License](LICENSE), © 2026 Artem Semenov. It covers the whole system: the engineering, the drawings, the software and the media.
+
+- Every machine, document, video or web page that uses this design, or a part of it, must carry this credit:
+
+  > Magnet Engine, designed by Artem Semenov<br>
+  > https://github.com/artemsemdev/magnet-engine
+
+- Nobody may present it as their own design or sell it under their own brand.
+- If you give a machine to somebody else, also write on it who built it.
+
+Data, sounds, three.js and the font [keep their own licenses](Magnetic-Generator/README.md#license). Anker and SOLIX are names of their owner; this project has no connection with them.
