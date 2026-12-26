@@ -45,6 +45,8 @@ Complete plans, free for your home: files for the 3D printer, parts lists with p
 
 Both generators need the battery of the last row. Calculated for a house in Germany that uses 3,500 kWh a year, prices of December 2026, partly estimated.
 
+**Start here, it costs nothing:** [find the hidden power use of your house](Cheap-Energy/1-Hidden-Power-Use/README.md), also [in German](Cheap-Energy/1-Hidden-Power-Use/README.de.md). 58 W less, day and night, bring the house as much in a year as the water generator.
+
 **Honest advice:** more solar modules are the better investment. Wind is for people with open land who like to build, and who want energy in winter and at night.
 
 **Not sure about your wind?** We checked 58 million measured hours from 271 weather stations: [the map of Germany, with the best regions](Version-2-Wind/where/report.md). A garden between houses is not a good place, and we say so.

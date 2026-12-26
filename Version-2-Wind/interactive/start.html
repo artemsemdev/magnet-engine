@@ -33,10 +33,10 @@ follow(); addEventListener('hashchange', follow);
 body{margin:0;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;gap:clamp(14px,2.4vh,26px);padding:clamp(18px,3vh,36px) clamp(16px,3.4vw,56px);background:var(--page);color:var(--ink);font:400 16.5px/1.5 var(--body)}
 h1,h2,p{margin:0}h1,h2{font-family:var(--cond);line-height:1.15;text-wrap:balance}a{color:#8fc0f7;text-underline-offset:3px}:focus-visible{outline:2px solid #9dc8f7;outline-offset:2px}
 header,main,footer{width:100%;max-width:1380px;margin:0 auto}
-h1{font-size:clamp(29px,2.9vw,41px);font-weight:700;letter-spacing:-.015em;margin-bottom:8px}header p{font-size:18px;max-width:82ch;color:var(--ink2)}header strong{color:var(--ink);font-weight:650}
+h1{font-size:clamp(29px,2.9vw,41px);font-weight:700;letter-spacing:-.015em;margin-bottom:8px}header p{font-size:18px;max-width:82ch;color:var(--ink2)}header strong{color:var(--ink);font-weight:650}.free{margin-top:8px;display:flex;flex-wrap:wrap;gap:2px 18px;max-width:none!important}
 main{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,1.8vw,26px)}
 article{display:flex;flex-direction:column;background:var(--surface);border:1px solid var(--line);border-radius:8px;overflow:hidden}
-.pic{display:block;background:#1a1e20}.pic img{display:block;width:100%;height:clamp(210px,43vh,470px);object-fit:cover}#card-wind img{object-position:50% 20%}
+.pic{display:block;background:#1a1e20}.pic img{display:block;width:100%;height:clamp(210px,38vh,470px);object-fit:cover}#card-wind img{object-position:50% 20%}
 .text{padding:20px 24px 24px;display:flex;flex-direction:column;gap:12px;flex:1}h2{font-size:clamp(25px,2.2vw,31px);font-weight:700}
 .state{border-left:3px solid var(--sun);padding-left:12px;color:var(--ink2);font-size:15.5px}
 .go{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:4px}.go a{flex:none;font:600 16px/1.2 var(--body);padding:12px 18px;border-radius:5px;border:1px solid var(--line2);color:var(--ink);background:var(--raised);text-decoration:none}.go a:hover{background:#323a3e}.go a:first-child{background:var(--ink);border-color:var(--ink);color:#15181a}.go a:first-child:hover{background:#fff}
@@ -49,6 +49,7 @@ footer{color:var(--ink2);font-size:14.5px;display:flex;flex-wrap:wrap;gap:4px 28
 <header>
   <h1>Magnet Engine: a generator for your home, in two versions</h1>
   <p>Both turn 32 magnets past copper coils and charge an Anker battery that supplies the house. <strong>Nothing has been built or tested yet.</strong> All numbers are calculated and simulated.</p>
+  <p class="free"><strong>Start with what costs nothing:</strong> <a href="Cheap-Energy/1-Hidden-Power-Use/?lang=en">Find the hidden power use of your house</a> <a href="Cheap-Energy/1-Hidden-Power-Use/?lang=de" lang="de" hreflang="de">Auf Deutsch</a></p>
 </header>
 <main>
   <article id="card-water">
