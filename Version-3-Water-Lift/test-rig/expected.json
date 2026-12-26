@@ -1,0 +1,193 @@
+{
+ "evidence": "[CALC] and [SIM]; nothing has been built or tested",
+ "head_m": 2.0,
+ "A, 40 %: the old test counted the full head": {
+  "water_l_s": 3.42,
+  "efficiency": 0.396,
+  "rpm": 462,
+  "shaft_w": 26.6,
+  "torque_nm": 0.55,
+  "scale_g": 509,
+  "seconds_for_60_kg": 17.5,
+  "tube_mm": 1957
+ },
+ "A, 31 %: it left out the speed of the water": {
+  "water_l_s": 3.02,
+  "efficiency": 0.308,
+  "rpm": 407,
+  "shaft_w": 18.2,
+  "torque_nm": 0.43,
+  "scale_g": 396,
+  "seconds_for_60_kg": 19.9,
+  "tube_mm": 1967
+ },
+ "A, inlet pipe of the old test": {
+  "speed_m_s": 3.58,
+  "speed_head_m": 0.65,
+  "bore_mm_from_water_and_speed": 36.1
+ },
+ "B, model (upper limit)": {
+  "water_l_s": 3.3,
+  "efficiency": 0.716,
+  "rpm": 586,
+  "shaft_w": 46.4,
+  "torque_nm": 0.76,
+  "scale_g": 701,
+  "seconds_for_60_kg": 18.2,
+  "tube_mm": 1960
+ },
+ "B, start of the nozzle at 90 instead of 50 degrees changes, points": 0.2,
+ "B, hoped, 59 %": {
+  "water_l_s": 3.3,
+  "efficiency": 0.59,
+  "rpm": 586,
+  "shaft_w": 38.2,
+  "torque_nm": 0.62,
+  "scale_g": 577,
+  "seconds_for_60_kg": 18.2,
+  "tube_mm": 1960
+ },
+ "B, cautious, 46 %": {
+  "water_l_s": 3.3,
+  "efficiency": 0.46,
+  "rpm": 586,
+  "shaft_w": 29.8,
+  "torque_nm": 0.49,
+  "scale_g": 450,
+  "seconds_for_60_kg": 18.2,
+  "tube_mm": 1960
+ },
+ "B, efficiency in the model if the gap at the wheel is": {
+  "0.3 mm": 0.723,
+  "0.5 mm": 0.716,
+  "0.8 mm": 0.706,
+  "1.0 mm": 0.699
+ },
+ "B, efficiency in the model if the nozzle turns this share of the head into speed": {
+  "71 %": 0.532,
+  "80 %": 0.601,
+  "90 %": 0.678,
+  "95 %": 0.716
+ },
+ "C, hoped": {
+  "water_l_s": 4.3,
+  "efficiency": 0.76,
+  "rpm": 336,
+  "shaft_w": 64.1,
+  "torque_nm": 1.82,
+  "scale_g": 1690,
+  "seconds_for_60_kg": 13.9,
+  "tube_mm": 1842
+ },
+ "C, cautious": {
+  "water_l_s": 4.3,
+  "efficiency": 0.646,
+  "rpm": 336,
+  "shaft_w": 54.5,
+  "torque_nm": 1.55,
+  "scale_g": 1436,
+  "seconds_for_60_kg": 13.9,
+  "tube_mm": 1842
+ },
+ "C, points that a wheel with a standing shaft gains, because the water also falls through it": 1.9,
+ "C, only one point is lost between these speeds, rpm": [
+  297,
+  349
+ ],
+ "brake, torque in Nm with all magnets over the disc": {
+  "EN AW-6082": {
+   "200 rpm": 3.3,
+   "340 rpm": 5.6,
+   "500 rpm": 8.3
+  },
+  "EN AW-5754": {
+   "200 rpm": 2.4,
+   "340 rpm": 4.1,
+   "500 rpm": 6.1
+  }
+ },
+ "brake, highest torque needed and how many times stronger the brake is": {
+  "A": {
+   "nm": 0.61,
+   "at_rpm": 370,
+   "times_6082": 10.1,
+   "times_5754": 7.4
+  },
+  "B": {
+   "nm": 0.95,
+   "at_rpm": 352,
+   "times_6082": 6.2,
+   "times_5754": 4.5
+  },
+  "C": {
+   "nm": 2.67,
+   "at_rpm": 202,
+   "times_6082": 1.3,
+   "times_5754": 0.9
+  }
+ },
+ "magnet holders: pull between them, N, and how far each one bends at its edge, mm (printed plate, a third of the full stiffness)": [
+  130,
+  0.19
+ ],
+ "brake disc, warmer than the air by, C, without a fan": {
+  "A": {
+   "after_2_min": 8,
+   "after_10_min": 20
+  },
+  "B": {
+   "after_2_min": 14,
+   "after_10_min": 33
+  },
+  "C": {
+   "after_2_min": 21,
+   "after_10_min": 54
+  }
+ },
+ "overflow edge above the shaft, m, so that 2.00 m arrive": {
+  "A": 2.04,
+  "B": 2.04,
+  "C": 1.97
+ },
+ "each of the two pumps must bring, L/s and m": {
+  "A": [
+   1.9,
+   3.2
+  ],
+  "B": [
+   1.9,
+   3.2
+  ],
+  "C": [
+   2.4,
+   3.5
+  ]
+ },
+ "a pump labelled 16 m3/h and 8 m still lifts at the flow for C, m (straight line between the two values, careful)": 3.8,
+ "shaft: push of the water on a blocked wheel, N, and how far the wheel moves, mm": {
+  "A": [
+   41,
+   0.12
+  ],
+  "B": [
+   39,
+   0.12
+  ],
+  "C": [
+   50,
+   0.25
+  ]
+ },
+ "torque of a blocked wheel C, Nm": 4.5,
+ "push that wants to pull the pipe off the nozzle, N": 87,
+ "bending stress in blade C without its ring, running, MPa": 3.1,
+ "friction by hand: grams on a thread at the rim of the brake disc for 0.01 and 0.03 Nm": [
+  10,
+  31
+ ],
+ "reading errors together, % of the value (three weighings)": {
+  "A": 1.2,
+  "B": 1.2,
+  "C": 1.1
+ }
+}

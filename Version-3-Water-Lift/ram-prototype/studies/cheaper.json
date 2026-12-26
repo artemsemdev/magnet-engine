@@ -1,0 +1,2295 @@
+{
+ "evidence": "[CALC] and [SIM], nothing was built, many prices ESTIMATE",
+ "inputs_read": {
+  "ram_drops": [
+   {
+    "smallest_gap_mm": 7,
+    "pipe_m": 3.7,
+    "drop_m": 1.5,
+    "pressure_m": 9.8,
+    "starter_magnet": true,
+    "runs_pct": 100,
+    "stream_l_s": [
+     4.598,
+     5.361,
+     5.832
+    ],
+    "delivers_l_s": [
+     0.285,
+     0.353,
+     0.409
+    ],
+    "eff": [
+     0.418,
+     0.457,
+     0.515
+    ],
+    "beats_min": 73,
+    "peak_m": [
+     16.132,
+     20.361
+    ],
+    "hit_j": 4.069,
+    "hit_valve_1_j": 4.069,
+    "hit_valves_2_to_4_j": 1.423,
+    "hit_open_j": 0.731,
+    "stream_all_l_s": 5.36
+   },
+   {
+    "smallest_gap_mm": 7,
+    "pipe_m": 5.0,
+    "drop_m": 2.0,
+    "pressure_m": 9.8,
+    "starter_magnet": true,
+    "runs_pct": 100,
+    "stream_l_s": [
+     5.111,
+     5.706,
+     6.279
+    ],
+    "delivers_l_s": [
+     0.538,
+     0.622,
+     0.697
+    ],
+    "eff": [
+     0.513,
+     0.575,
+     0.611
+    ],
+    "beats_min": 73,
+    "peak_m": [
+     16.276,
+     19.312
+    ],
+    "hit_j": 4.12,
+    "hit_valve_1_j": 4.12,
+    "hit_valves_2_to_4_j": 1.406,
+    "hit_open_j": 0.757,
+    "stream_all_l_s": 5.71
+   },
+   {
+    "smallest_gap_mm": 7,
+    "pipe_m": 6.4,
+    "drop_m": 2.5,
+    "pressure_m": 9.8,
+    "starter_magnet": true,
+    "runs_pct": 100,
+    "stream_l_s": [
+     5.286,
+     5.929,
+     6.473
+    ],
+    "delivers_l_s": [
+     0.763,
+     0.904,
+     1.022
+    ],
+    "eff": [
+     0.579,
+     0.645,
+     0.719
+    ],
+    "beats_min": 73,
+    "peak_m": [
+     16.115,
+     19.22
+    ],
+    "hit_j": 4.065,
+    "hit_valve_1_j": 4.065,
+    "hit_valves_2_to_4_j": 1.362,
+    "hit_open_j": 0.887,
+    "stream_all_l_s": 5.93
+   },
+   {
+    "smallest_gap_mm": 7,
+    "pipe_m": 7.7,
+    "drop_m": 3.0,
+    "pressure_m": 9.8,
+    "starter_magnet": true,
+    "runs_pct": 100,
+    "stream_l_s": [
+     5.454,
+     6.21,
+     6.617
+    ],
+    "delivers_l_s": [
+     1.047,
+     1.144,
+     1.282
+    ],
+    "eff": [
+     0.583,
+     0.656,
+     0.744
+    ],
+    "beats_min": 68,
+    "peak_m": [
+     15.491,
+     18.409
+    ],
+    "hit_j": 4.023,
+    "hit_valve_1_j": 4.023,
+    "hit_valves_2_to_4_j": 1.177,
+    "hit_open_j": 1.033,
+    "stream_all_l_s": 6.21
+   },
+   {
+    "smallest_gap_mm": 7,
+    "pipe_m": 10.4,
+    "drop_m": 4.0,
+    "pressure_m": 9.8,
+    "starter_magnet": true,
+    "runs_pct": 100,
+    "stream_l_s": [
+     5.617,
+     6.134,
+     6.93
+    ],
+    "delivers_l_s": [
+     1.485,
+     1.736,
+     1.929
+    ],
+    "eff": [
+     0.655,
+     0.721,
+     0.789
+    ],
+    "beats_min": 62,
+    "peak_m": [
+     14.63,
+     15.92
+    ],
+    "hit_j": 3.862,
+    "hit_valve_1_j": 3.862,
+    "hit_valves_2_to_4_j": 1.292,
+    "hit_open_j": 1.267,
+    "stream_all_l_s": 6.13
+   }
+  ],
+  "knob": [
+   {
+    "smallest_gap_mm": 15,
+    "stream_l_s": 4.795,
+    "delivers_l_s": 0.531
+   },
+   {
+    "smallest_gap_mm": 12,
+    "stream_l_s": 5.074,
+    "delivers_l_s": 0.532
+   },
+   {
+    "smallest_gap_mm": 10,
+    "stream_l_s": 5.145,
+    "delivers_l_s": 0.57
+   },
+   {
+    "smallest_gap_mm": 9,
+    "stream_l_s": 5.281,
+    "delivers_l_s": 0.572
+   },
+   {
+    "smallest_gap_mm": 8,
+    "stream_l_s": 5.368,
+    "delivers_l_s": 0.604
+   },
+   {
+    "smallest_gap_mm": 7,
+    "stream_l_s": 5.706,
+    "delivers_l_s": 0.622
+   }
+  ],
+  "worst_peak_bar": 2.0,
+  "outlet_shut_bar": 5.65,
+  "block_kg": 208,
+  "module_eur": {
+   "first_design": [
+    609.92,
+    520.0
+   ],
+   "parts_list": [
+    1058.5,
+    969.0
+   ]
+  }
+ },
+ "generator_at_small_flow": {
+  "check": {
+   "watts_here_and_more_watts": [
+    [
+     36.9,
+     36.8
+    ],
+    [
+     38.8,
+     38.6
+    ],
+    [
+     78.4,
+     78.1
+    ],
+    [
+     31.9,
+     31.8
+    ]
+   ],
+   "worst_v_here": 55.33,
+   "worst_v_version_1": 55.33
+  },
+  "ledger": {
+   "water_at_nozzle_w": 56.5,
+   "lost_in_nozzle_wheel_w": 19.8,
+   "shaft_w": 36.7,
+   "wheel_not_at_best_speed_w": 0.0,
+   "copper_w": 0.7,
+   "diodes_w": 1.7,
+   "eddy_w": 1.4,
+   "bearings_w": 1.2,
+   "air_w": 0.1,
+   "battery_input_w": 31.5,
+   "generator_and_diodes_pct": 86,
+   "e6_reads_w": 24.8
+  },
+  "levers": [
+   {
+    "change": "as designed, silicon diodes",
+    "dc_w": 30.6,
+    "rpm": 832,
+    "volts": 20.1,
+    "worst_open_v": 59.0,
+    "note": ""
+   },
+   {
+    "change": "as designed, Schottky diodes",
+    "dc_w": 31.5,
+    "rpm": 823,
+    "volts": 20.4,
+    "worst_open_v": 59.0,
+    "note": ""
+   },
+   {
+    "change": "22 turns, needed for the relief valve",
+    "dc_w": 31.4,
+    "rpm": 823,
+    "volts": 18.6,
+    "worst_open_v": 54.1,
+    "note": "this is the base for the lines below"
+   },
+   {
+    "change": "one nozzle in place of two",
+    "dc_w": 30.9,
+    "rpm": 817,
+    "volts": 18.4,
+    "worst_open_v": 54.1,
+    "note": "more loss in the single hose"
+   },
+   {
+    "change": "one nozzle, hose of 32 mm",
+    "dc_w": 31.3,
+    "rpm": 822,
+    "volts": 18.6,
+    "worst_open_v": 54.1,
+    "note": "planned"
+   },
+   {
+    "change": "half the copper: 22 turns of 5 wires",
+    "dc_w": 31.3,
+    "rpm": 851,
+    "volts": 18.9,
+    "worst_open_v": 54.1,
+    "note": ""
+   },
+   {
+    "change": "smaller nozzle wheel, 100 mm",
+    "dc_w": 30.3,
+    "rpm": 1193,
+    "volts": 18.6,
+    "worst_open_v": 55.3,
+    "note": ""
+   },
+   {
+    "change": "larger nozzle wheel, 200 mm",
+    "dc_w": 31.6,
+    "rpm": 638,
+    "volts": 18.7,
+    "worst_open_v": 53.5,
+    "note": ""
+   },
+   {
+    "change": "less air between coil and magnets, 1 mm",
+    "dc_w": 31.2,
+    "rpm": 814,
+    "volts": 19.1,
+    "worst_open_v": 55.8,
+    "note": ""
+   },
+   {
+    "change": "transistors in place of diodes",
+    "dc_w": 33.1,
+    "rpm": 804,
+    "volts": 19.1,
+    "worst_open_v": 54.1,
+    "note": "extra board, not planned"
+   },
+   {
+    "change": "nozzle wheel 70 %",
+    "dc_w": 33.9,
+    "rpm": 832,
+    "volts": 18.8,
+    "worst_open_v": 54.1,
+    "note": ""
+   },
+   {
+    "change": "bought nozzle wheel 80 %",
+    "dc_w": 39.0,
+    "rpm": 841,
+    "volts": 18.9,
+    "worst_open_v": 54.1,
+    "note": "about 400 USD"
+   }
+  ],
+  "pressure": [
+   {
+    "pressure_m": 4.0,
+    "stream_l_s": 6.624,
+    "turns": 36,
+    "dc_w": 33.4,
+    "dc_w_per_l_s_of_stream": 5.04
+   },
+   {
+    "pressure_m": 7.0,
+    "stream_l_s": 6.318,
+    "turns": 26,
+    "dc_w": 34.9,
+    "dc_w_per_l_s_of_stream": 5.52
+   },
+   {
+    "pressure_m": 9.8,
+    "stream_l_s": 5.735,
+    "turns": 22,
+    "dc_w": 32.0,
+    "dc_w_per_l_s_of_stream": 5.59
+   },
+   {
+    "pressure_m": 11.5,
+    "stream_l_s": 5.425,
+    "turns": 20,
+    "dc_w": 29.1,
+    "dc_w_per_l_s_of_stream": 5.36
+   },
+   {
+    "pressure_m": 15.0,
+    "stream_l_s": 4.893,
+    "turns": 17,
+    "dc_w": 23.3,
+    "dc_w_per_l_s_of_stream": 4.76
+   }
+  ]
+ },
+ "cheaper_generator": [
+  {
+   "generator": "32 magnets 25 x 7, 12 coils (as designed)",
+   "turns": 22,
+   "saves_eur": 0,
+   "one module, 2 m, dc_w": 31.4,
+   "1.6 L/s, dc_w": 80.0
+  },
+  {
+   "generator": "16 magnets on one disc, plain steel disc opposite",
+   "turns": 39,
+   "saves_eur": 26,
+   "one module, 2 m, dc_w": 31.1,
+   "1.6 L/s, dc_w": 75.0
+  },
+  {
+   "generator": "the same with a stator of 8 mm",
+   "turns": 31,
+   "saves_eur": 26,
+   "one module, 2 m, dc_w": 31.1,
+   "1.6 L/s, dc_w": 75.1
+  },
+  {
+   "generator": "32 smaller magnets 20 x 5",
+   "turns": 36,
+   "saves_eur": null,
+   "one module, 2 m, dc_w": 31.1,
+   "1.6 L/s, dc_w": 75.5
+  },
+  {
+   "generator": "24 magnets, 9 coils",
+   "turns": 40,
+   "saves_eur": 13,
+   "one module, 2 m, dc_w": 31.4,
+   "1.6 L/s, dc_w": 77.0
+  }
+ ],
+ "box": {
+  "parts": [
+   {
+    "part": "Rectifier: six Schottky diodes",
+    "eur_lean": 11.8,
+    "eur_new_a": 11.8,
+    "eur_new_b": 11.8,
+    "note": "needed"
+   },
+   {
+    "part": "Four capacitors, damper",
+    "eur_lean": 13.15,
+    "eur_new_a": 13.15,
+    "eur_new_b": 13.15,
+    "note": "needed for a steady voltage"
+   },
+   {
+    "part": "Trip board 57.5 V: thyristor and 1 ohm",
+    "eur_lean": 24.46,
+    "eur_new_a": 24.46,
+    "eur_new_b": 24.46,
+    "note": "needed: protects the battery"
+   },
+   {
+    "part": "Fuse and holder",
+    "eur_lean": 23.35,
+    "eur_new_a": 23.35,
+    "eur_new_b": 23.35,
+    "note": "needed: cable can short"
+   },
+   {
+    "part": "Surge arrester; new: two varistors",
+    "eur_lean": 40.0,
+    "eur_new_a": 5.0,
+    "eur_new_b": 5.0,
+    "note": "ESTIMATE; pull the plug in a thunderstorm"
+   },
+   {
+    "part": "Controller",
+    "eur_lean": 25.0,
+    "eur_new_a": 0.0,
+    "eur_new_b": 0.0,
+    "note": "not needed"
+   },
+   {
+    "part": "Three heat switches in the coils",
+    "eur_lean": 10.5,
+    "eur_new_a": 0.0,
+    "eur_new_b": 10.5,
+    "note": "B only"
+   },
+   {
+    "part": "Holding magnet, spring; new: plate that turns the jet away",
+    "eur_lean": 25.0,
+    "eur_new_a": 0.0,
+    "eur_new_b": 30.0,
+    "note": "B only, ESTIMATE"
+   },
+   {
+    "part": "12 V battery",
+    "eur_lean": 30.0,
+    "eur_new_a": 0.0,
+    "eur_new_b": 0.0,
+    "note": "not needed"
+   },
+   {
+    "part": "Relief valve 1.3 bar",
+    "eur_lean": 20.0,
+    "eur_new_a": 20.0,
+    "eur_new_b": 20.0,
+    "note": "needed behind a ram, not for a wheel"
+   },
+   {
+    "part": "Steel cabinet; new: plastic box IP65",
+    "eur_lean": 45.0,
+    "eur_new_a": 22.0,
+    "eur_new_b": 22.0,
+    "note": "ESTIMATE"
+   },
+   {
+    "part": "Metal sheet, glands; lamp left out",
+    "eur_lean": 25.0,
+    "eur_new_a": 20.0,
+    "eur_new_b": 20.0,
+    "note": "sheet carries the 1 ohm resistor outside the box"
+   },
+   {
+    "part": "Small box, cable ends, Y cable",
+    "eur_lean": 69.0,
+    "eur_new_a": 40.0,
+    "eur_new_b": 40.0,
+    "note": "12 + 3 + 25 EUR, ESTIMATE; 30 A cable seen at 7.95 EUR"
+   },
+   {
+    "part": "Cable 25 m, 2 x 10 mm2; new: 2 x 6 mm2",
+    "eur_lean": 150.0,
+    "eur_new_a": 89.0,
+    "eur_new_b": 89.0,
+    "note": "1.78 EUR a meter, shop page"
+   },
+   {
+    "part": "Small roof, earth rod; new: cover",
+    "eur_lean": 95.0,
+    "eur_new_a": 15.0,
+    "eur_new_b": 15.0,
+    "note": "plastic box below 60 V; ask the electrician"
+   }
+  ],
+  "sums": {
+   "lean": 607.26,
+   "new_a": 283.76,
+   "new_b": 324.26
+  },
+  "rule": "A if the coils stay below 65 C with the trip board fired and below 85 C with shorted wires, 35 C air, water running, nobody comes; else B",
+  "one_module_at_relief_pressure_c": {
+   "trip": 45,
+   "short": 52,
+   "open": 54
+  },
+  "lasting_current_in_a_short_a": {
+   "1 module, 2 m": 2.8,
+   "2 modules, 2 m": 5.6,
+   "1 module, 4 m": 7.7
+  },
+  "blocked_nozzle_no_relief_valve_v": 62.9
+ },
+ "sharing": {
+  "strength": [
+   {
+    "what": "one lid for two chambers, the shared M16 rods carry both",
+    "swing_mpa": 16.6,
+    "limit": 20.2,
+    "times_safe": 1.21,
+    "needed": 1.35
+   },
+   {
+    "what": "the same with M20 rods",
+    "swing_mpa": 10.7,
+    "limit": 20.2,
+    "times_safe": 1.89,
+    "needed": 1.35
+   },
+   {
+    "what": "lid 10 mm",
+    "swing_mpa": 43.4,
+    "limit": 50.0,
+    "times_safe": 1.15,
+    "needed": 1.35
+   },
+   {
+    "what": "lid 12 mm",
+    "swing_mpa": 34.4,
+    "limit": 50.0,
+    "times_safe": 1.45,
+    "needed": 1.35
+   },
+   {
+    "what": "lid 15 mm",
+    "swing_mpa": 22.4,
+    "limit": 50.0,
+    "times_safe": 2.23,
+    "needed": 1.35
+   },
+   {
+    "what": "top plate of the air vessel 15 mm, outlet shut, valve stuck, 5.65 bar, held by its rods",
+    "swing_mpa": 45.5,
+    "limit": 156.7,
+    "times_safe": 3.45,
+    "needed": 1.35
+   },
+   {
+    "what": "top plate of the air vessel 10 mm, outlet shut, valve stuck, 5.65 bar, held by its rods",
+    "swing_mpa": 102.3,
+    "limit": 156.7,
+    "times_safe": 1.53,
+    "needed": 1.35
+   },
+   {
+    "what": "top plate of the air vessel 8 mm, outlet shut, valve stuck, 5.65 bar, held by its rods",
+    "swing_mpa": 159.9,
+    "limit": 156.7,
+    "times_safe": 0.98,
+    "needed": 1.35
+   }
+  ],
+  "words": {
+   "one_block_kg": 416,
+   "one_block": "two blocks of 208 kg in one: two people cannot turn it, saves only a little concrete",
+   "one_vessel": "saves about 25 EUR of pipe, needs about 20 EUR of connecting pipe, and one fault stops both rams",
+   "one_intake": "already counted today: 150 EUR once, 25 EUR for every module"
+  }
+ },
+ "money": {
+  "grid": [
+   {
+    "drop_m": 2.0,
+    "stream_l_s": 6.0,
+    "ram_today": {
+     "eur": 2155,
+     "watts": 24.8,
+     "own_use_w": 5.0,
+     "kwh_a": 112,
+     "eur_per_yearly_kwh": 19.26,
+     "payback_y": null
+    },
+    "ram_new": {
+     "eur": 1707,
+     "watts": 31.3,
+     "own_use_w": 0.5,
+     "kwh_a": 176,
+     "eur_per_yearly_kwh": 9.7,
+     "payback_y": 282,
+     "modules": 1,
+     "to_nozzles_l_s": 0.622,
+     "nozzles": 1,
+     "box": "A",
+     "coil_c_if_nobody_stops": {
+      "trip": 43,
+      "short": 49,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.6,
+     "amps": 1.7,
+     "eur_parts": {
+      "generator": 661,
+      "box": 284,
+      "rams": 587,
+      "intake_and_pipes": 175
+     }
+    },
+    "ram_today_parts_list": {
+     "eur": 2604,
+     "watts": 24.8,
+     "own_use_w": 5.0,
+     "kwh_a": 112,
+     "eur_per_yearly_kwh": 23.26,
+     "payback_y": null
+    },
+    "ram_new_parts_list": {
+     "eur": 2158,
+     "watts": 31.3,
+     "own_use_w": 0.5,
+     "kwh_a": 176,
+     "eur_per_yearly_kwh": 12.27,
+     "payback_y": 357,
+     "modules": 1,
+     "to_nozzles_l_s": 0.622,
+     "nozzles": 1,
+     "box": "A",
+     "coil_c_if_nobody_stops": {
+      "trip": 43,
+      "short": 49,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.6,
+     "amps": 1.7,
+     "eur_parts": {
+      "generator": 641,
+      "box": 284,
+      "rams": 1058,
+      "intake_and_pipes": 175
+     }
+    },
+    "wheel_today": {
+     "eur": 1925,
+     "watts": 31.8,
+     "own_use_w": 5.0,
+     "kwh_a": 152,
+     "eur_per_yearly_kwh": 12.65,
+     "payback_y": 188
+    },
+    "wheel_new": {
+     "eur": 1488,
+     "watts": 31.9,
+     "own_use_w": 0.5,
+     "kwh_a": 179,
+     "eur_per_yearly_kwh": 8.31,
+     "payback_y": 78,
+     "box": "A",
+     "coil_c_if_nobody_stops": {
+      "trip": 43,
+      "short": 46,
+      "open": 52
+     },
+     "worst_open_v": 52.8
+    },
+    "wheel_cut_to_size": {
+     "eur": 1388,
+     "watts": 31.9,
+     "own_use_w": 0.5,
+     "kwh_a": 179,
+     "eur_per_yearly_kwh": 7.75,
+     "payback_y": 73,
+     "box": "A",
+     "coil_c_if_nobody_stops": {
+      "trip": 43,
+      "short": 46,
+      "open": 52
+     },
+     "worst_open_v": 52.8
+    },
+    "slow_wheel_today": {
+     "eur": 2629,
+     "watts": 60.0,
+     "own_use_w": 5.0,
+     "kwh_a": 303,
+     "eur_per_yearly_kwh": 8.68,
+     "payback_y": 44
+    },
+    "slow_wheel_new": {
+     "eur": 2246,
+     "watts": 61.9,
+     "own_use_w": 0.5,
+     "kwh_a": 338,
+     "eur_per_yearly_kwh": 6.64,
+     "payback_y": 31,
+     "box": "A",
+     "coil_c_if_nobody_stops": {
+      "trip": 54,
+      "short": 79,
+      "open": 53
+     },
+     "worst_open_v": 54.3
+    },
+    "slow_wheel_cautious": {
+     "eur": 2246,
+     "watts": 48.3,
+     "own_use_w": 0.5,
+     "kwh_a": 267,
+     "eur_per_yearly_kwh": 8.41,
+     "payback_y": 47
+    }
+   },
+   {
+    "drop_m": 2.0,
+    "stream_l_s": 12.0,
+    "ram_today": {
+     "eur": 2700,
+     "watts": 59.4,
+     "own_use_w": 5.0,
+     "kwh_a": 299,
+     "eur_per_yearly_kwh": 9.02,
+     "payback_y": 78
+    },
+    "ram_new": {
+     "eur": 2307,
+     "watts": 63.6,
+     "own_use_w": 2.0,
+     "kwh_a": 339,
+     "eur_per_yearly_kwh": 6.82,
+     "payback_y": 48,
+     "modules": 2,
+     "to_nozzles_l_s": 1.244,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 57,
+      "short": 97,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.9,
+     "amps": 3.4,
+     "eur_parts": {
+      "generator": 709,
+      "box": 324,
+      "rams": 1074,
+      "intake_and_pipes": 200
+     }
+    },
+    "ram_today_parts_list": {
+     "eur": 3598,
+     "watts": 59.4,
+     "own_use_w": 5.0,
+     "kwh_a": 299,
+     "eur_per_yearly_kwh": 12.02,
+     "payback_y": 103
+    },
+    "ram_new_parts_list": {
+     "eur": 3231,
+     "watts": 63.6,
+     "own_use_w": 2.0,
+     "kwh_a": 339,
+     "eur_per_yearly_kwh": 9.54,
+     "payback_y": 68,
+     "modules": 2,
+     "to_nozzles_l_s": 1.244,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 57,
+      "short": 97,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.9,
+     "amps": 3.4,
+     "eur_parts": {
+      "generator": 689,
+      "box": 324,
+      "rams": 2018,
+      "intake_and_pipes": 200
+     }
+    },
+    "wheel_today": {
+     "eur": 1925,
+     "watts": 63.6,
+     "own_use_w": 5.0,
+     "kwh_a": 321,
+     "eur_per_yearly_kwh": 5.99,
+     "payback_y": 29
+    },
+    "wheel_new": {
+     "eur": 1559,
+     "watts": 65.4,
+     "own_use_w": 2.0,
+     "kwh_a": 348,
+     "eur_per_yearly_kwh": 4.48,
+     "payback_y": 21,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 57,
+      "short": 89,
+      "open": 52
+     },
+     "worst_open_v": 52.8
+    },
+    "wheel_cut_to_size": {
+     "eur": 1505,
+     "watts": 65.4,
+     "own_use_w": 2.0,
+     "kwh_a": 348,
+     "eur_per_yearly_kwh": 4.33,
+     "payback_y": 20,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 57,
+      "short": 89,
+      "open": 52
+     },
+     "worst_open_v": 52.8
+    },
+    "slow_wheel_today": {
+     "eur": 2629,
+     "watts": 104.0,
+     "own_use_w": 5.0,
+     "kwh_a": 526,
+     "eur_per_yearly_kwh": 5.0,
+     "payback_y": 20
+    },
+    "slow_wheel_new": {
+     "eur": 2257,
+     "watts": 104.0,
+     "own_use_w": 2.0,
+     "kwh_a": 541,
+     "eur_per_yearly_kwh": 4.17,
+     "payback_y": 16,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 91,
+      "short": 239,
+      "open": 54
+     },
+     "worst_open_v": 54.3
+    },
+    "slow_wheel_cautious": {
+     "eur": 2257,
+     "watts": 97.0,
+     "own_use_w": 2.0,
+     "kwh_a": 507,
+     "eur_per_yearly_kwh": 4.45,
+     "payback_y": 18
+    }
+   },
+   {
+    "drop_m": 2.0,
+    "stream_l_s": 19.0,
+    "ram_today": {
+     "eur": 3245,
+     "watts": 89.0,
+     "own_use_w": 5.0,
+     "kwh_a": 451,
+     "eur_per_yearly_kwh": 7.19,
+     "payback_y": 44
+    },
+    "ram_new": {
+     "eur": 2819,
+     "watts": 93.0,
+     "own_use_w": 2.0,
+     "kwh_a": 487,
+     "eur_per_yearly_kwh": 5.78,
+     "payback_y": 33,
+     "modules": 3,
+     "to_nozzles_l_s": 1.866,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 75,
+      "short": 178,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.9,
+     "amps": 5.0,
+     "eur_parts": {
+      "generator": 709,
+      "box": 324,
+      "rams": 1561,
+      "intake_and_pipes": 225
+     }
+    },
+    "ram_today_parts_list": {
+     "eur": 4592,
+     "watts": 89.0,
+     "own_use_w": 5.0,
+     "kwh_a": 451,
+     "eur_per_yearly_kwh": 10.17,
+     "payback_y": 63
+    },
+    "ram_new_parts_list": {
+     "eur": 4215,
+     "watts": 93.0,
+     "own_use_w": 2.0,
+     "kwh_a": 487,
+     "eur_per_yearly_kwh": 8.65,
+     "payback_y": 50,
+     "modules": 3,
+     "to_nozzles_l_s": 1.866,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 75,
+      "short": 178,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.9,
+     "amps": 5.0,
+     "eur_parts": {
+      "generator": 689,
+      "box": 324,
+      "rams": 2976,
+      "intake_and_pipes": 225
+     }
+    },
+    "wheel_today": {
+     "eur": 1925,
+     "watts": 100.7,
+     "own_use_w": 5.0,
+     "kwh_a": 509,
+     "eur_per_yearly_kwh": 3.78,
+     "payback_y": 15
+    },
+    "wheel_new": {
+     "eur": 1559,
+     "watts": 102.5,
+     "own_use_w": 2.0,
+     "kwh_a": 534,
+     "eur_per_yearly_kwh": 2.92,
+     "payback_y": 11,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 79,
+      "short": 180,
+      "open": 53
+     },
+     "worst_open_v": 52.8
+    },
+    "wheel_cut_to_size": {
+     "eur": 1559,
+     "watts": 102.5,
+     "own_use_w": 2.0,
+     "kwh_a": 534,
+     "eur_per_yearly_kwh": 2.92,
+     "payback_y": 11,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 79,
+      "short": 180,
+      "open": 53
+     },
+     "worst_open_v": 52.8
+    },
+    "slow_wheel_today": {
+     "eur": 2629,
+     "watts": 104.0,
+     "own_use_w": 5.0,
+     "kwh_a": 526,
+     "eur_per_yearly_kwh": 5.0,
+     "payback_y": 20
+    },
+    "slow_wheel_new": {
+     "eur": 2257,
+     "watts": 104.0,
+     "own_use_w": 2.0,
+     "kwh_a": 541,
+     "eur_per_yearly_kwh": 4.17,
+     "payback_y": 16,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 144,
+      "short": 633,
+      "open": 54
+     },
+     "worst_open_v": 54.3
+    },
+    "slow_wheel_cautious": {
+     "eur": 2257,
+     "watts": 104.0,
+     "own_use_w": 2.0,
+     "kwh_a": 541,
+     "eur_per_yearly_kwh": 4.17,
+     "payback_y": 16
+    }
+   },
+   {
+    "drop_m": 3.0,
+    "stream_l_s": 6.0,
+    "ram_today": {
+     "eur": 2155,
+     "watts": 52.6,
+     "own_use_w": 5.0,
+     "kwh_a": 264,
+     "eur_per_yearly_kwh": 8.18,
+     "payback_y": 62
+    },
+    "ram_new": {
+     "eur": 1804,
+     "watts": 56.7,
+     "own_use_w": 0.5,
+     "kwh_a": 311,
+     "eur_per_yearly_kwh": 5.8,
+     "payback_y": 36,
+     "modules": 1,
+     "to_nozzles_l_s": 1.105,
+     "nozzles": 2,
+     "box": "A",
+     "coil_c_if_nobody_stops": {
+      "trip": 54,
+      "short": 82,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.8,
+     "amps": 3.0,
+     "eur_parts": {
+      "generator": 709,
+      "box": 284,
+      "rams": 637,
+      "intake_and_pipes": 175
+     }
+    },
+    "ram_today_parts_list": {
+     "eur": 2604,
+     "watts": 52.6,
+     "own_use_w": 5.0,
+     "kwh_a": 264,
+     "eur_per_yearly_kwh": 9.88,
+     "payback_y": 74
+    },
+    "ram_new_parts_list": {
+     "eur": 2295,
+     "watts": 56.7,
+     "own_use_w": 0.5,
+     "kwh_a": 311,
+     "eur_per_yearly_kwh": 7.38,
+     "payback_y": 45,
+     "modules": 1,
+     "to_nozzles_l_s": 1.105,
+     "nozzles": 2,
+     "box": "A",
+     "coil_c_if_nobody_stops": {
+      "trip": 54,
+      "short": 82,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.8,
+     "amps": 3.0,
+     "eur_parts": {
+      "generator": 689,
+      "box": 284,
+      "rams": 1147,
+      "intake_and_pipes": 175
+     }
+    },
+    "wheel_today": {
+     "eur": 1925,
+     "watts": 47.7,
+     "own_use_w": 5.0,
+     "kwh_a": 238,
+     "eur_per_yearly_kwh": 8.1,
+     "payback_y": 50
+    },
+    "wheel_new": {
+     "eur": 1488,
+     "watts": 50.7,
+     "own_use_w": 0.5,
+     "kwh_a": 280,
+     "eur_per_yearly_kwh": 5.32,
+     "payback_y": 28,
+     "box": "A",
+     "coil_c_if_nobody_stops": {
+      "trip": 50,
+      "short": 66,
+      "open": 52
+     },
+     "worst_open_v": 52.8
+    },
+    "wheel_cut_to_size": {
+     "eur": 1388,
+     "watts": 50.7,
+     "own_use_w": 0.5,
+     "kwh_a": 280,
+     "eur_per_yearly_kwh": 4.96,
+     "payback_y": 27,
+     "box": "A",
+     "coil_c_if_nobody_stops": {
+      "trip": 50,
+      "short": 66,
+      "open": 52
+     },
+     "worst_open_v": 52.8
+    }
+   },
+   {
+    "drop_m": 3.0,
+    "stream_l_s": 12.0,
+    "ram_today": {
+     "eur": 2700,
+     "watts": 104.0,
+     "own_use_w": 5.0,
+     "kwh_a": 526,
+     "eur_per_yearly_kwh": 5.14,
+     "payback_y": 25
+    },
+    "ram_new": {
+     "eur": 2525,
+     "watts": 110.1,
+     "own_use_w": 2.0,
+     "kwh_a": 571,
+     "eur_per_yearly_kwh": 4.42,
+     "payback_y": 20,
+     "modules": 2,
+     "to_nozzles_l_s": 2.211,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 85,
+      "short": 239,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.8,
+     "amps": 5.9,
+     "eur_parts": {
+      "generator": 709,
+      "box": 324,
+      "rams": 1173,
+      "intake_and_pipes": 200
+     }
+    },
+    "ram_today_parts_list": {
+     "eur": 3598,
+     "watts": 104.0,
+     "own_use_w": 5.0,
+     "kwh_a": 526,
+     "eur_per_yearly_kwh": 6.85,
+     "payback_y": 33
+    },
+    "ram_new_parts_list": {
+     "eur": 3527,
+     "watts": 110.1,
+     "own_use_w": 2.0,
+     "kwh_a": 571,
+     "eur_per_yearly_kwh": 6.18,
+     "payback_y": 28,
+     "modules": 2,
+     "to_nozzles_l_s": 2.211,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 85,
+      "short": 239,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.8,
+     "amps": 5.9,
+     "eur_parts": {
+      "generator": 689,
+      "box": 324,
+      "rams": 2195,
+      "intake_and_pipes": 200
+     }
+    },
+    "wheel_today": {
+     "eur": 1925,
+     "watts": 95.4,
+     "own_use_w": 5.0,
+     "kwh_a": 483,
+     "eur_per_yearly_kwh": 3.98,
+     "payback_y": 16
+    },
+    "wheel_new": {
+     "eur": 1559,
+     "watts": 101.0,
+     "own_use_w": 2.0,
+     "kwh_a": 527,
+     "eur_per_yearly_kwh": 2.96,
+     "payback_y": 12,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 78,
+      "short": 176,
+      "open": 53
+     },
+     "worst_open_v": 52.8
+    },
+    "wheel_cut_to_size": {
+     "eur": 1505,
+     "watts": 101.0,
+     "own_use_w": 2.0,
+     "kwh_a": 527,
+     "eur_per_yearly_kwh": 2.86,
+     "payback_y": 11,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 78,
+      "short": 176,
+      "open": 53
+     },
+     "worst_open_v": 52.8
+    }
+   },
+   {
+    "drop_m": 3.0,
+    "stream_l_s": 19.0,
+    "ram_today": {
+     "eur": 3303,
+     "watts": 161.3,
+     "own_use_w": 5.0,
+     "kwh_a": 789,
+     "eur_per_yearly_kwh": 4.19,
+     "payback_y": 18
+    },
+    "ram_new": {
+     "eur": 3087,
+     "watts": 159.0,
+     "own_use_w": 2.0,
+     "kwh_a": 793,
+     "eur_per_yearly_kwh": 3.89,
+     "payback_y": 17,
+     "modules": 3,
+     "to_nozzles_l_s": 3.432,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 121,
+      "short": 556,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.7,
+     "amps": 8.7,
+     "eur_parts": {
+      "generator": 709,
+      "box": 324,
+      "rams": 1710,
+      "intake_and_pipes": 225
+     }
+    },
+    "ram_today_parts_list": {
+     "eur": 4650,
+     "watts": 161.3,
+     "own_use_w": 5.0,
+     "kwh_a": 789,
+     "eur_per_yearly_kwh": 5.89,
+     "payback_y": 25
+    },
+    "ram_new_parts_list": {
+     "eur": 4600,
+     "watts": 159.0,
+     "own_use_w": 2.0,
+     "kwh_a": 793,
+     "eur_per_yearly_kwh": 5.8,
+     "payback_y": 25,
+     "modules": 3,
+     "to_nozzles_l_s": 3.432,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 121,
+      "short": 556,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.7,
+     "amps": 8.7,
+     "eur_parts": {
+      "generator": 689,
+      "box": 324,
+      "rams": 3243,
+      "intake_and_pipes": 225
+     }
+    },
+    "wheel_today": {
+     "eur": 1983,
+     "watts": 151.0,
+     "own_use_w": 5.0,
+     "kwh_a": 744,
+     "eur_per_yearly_kwh": 2.66,
+     "payback_y": 10
+    },
+    "wheel_new": {
+     "eur": 1678,
+     "watts": 157.6,
+     "own_use_w": 2.0,
+     "kwh_a": 787,
+     "eur_per_yearly_kwh": 2.13,
+     "payback_y": 8,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 120,
+      "short": 459,
+      "open": 53
+     },
+     "worst_open_v": 52.8
+    },
+    "wheel_cut_to_size": {
+     "eur": 1678,
+     "watts": 157.6,
+     "own_use_w": 2.0,
+     "kwh_a": 787,
+     "eur_per_yearly_kwh": 2.13,
+     "payback_y": 8,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 120,
+      "short": 459,
+      "open": 53
+     },
+     "worst_open_v": 52.8
+    }
+   },
+   {
+    "drop_m": 4.0,
+    "stream_l_s": 6.0,
+    "ram_today": {
+     "eur": 2155,
+     "watts": 81.2,
+     "own_use_w": 5.0,
+     "kwh_a": 412,
+     "eur_per_yearly_kwh": 5.23,
+     "payback_y": 26
+    },
+    "ram_new": {
+     "eur": 1887,
+     "watts": 85.4,
+     "own_use_w": 2.0,
+     "kwh_a": 449,
+     "eur_per_yearly_kwh": 4.2,
+     "payback_y": 20,
+     "modules": 1,
+     "to_nozzles_l_s": 1.698,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 70,
+      "short": 153,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 19.0,
+     "amps": 4.5,
+     "eur_parts": {
+      "generator": 709,
+      "box": 324,
+      "rams": 679,
+      "intake_and_pipes": 175
+     }
+    },
+    "ram_today_parts_list": {
+     "eur": 2604,
+     "watts": 81.2,
+     "own_use_w": 5.0,
+     "kwh_a": 412,
+     "eur_per_yearly_kwh": 6.32,
+     "payback_y": 31
+    },
+    "ram_new_parts_list": {
+     "eur": 2401,
+     "watts": 85.4,
+     "own_use_w": 2.0,
+     "kwh_a": 449,
+     "eur_per_yearly_kwh": 5.34,
+     "payback_y": 25,
+     "modules": 1,
+     "to_nozzles_l_s": 1.698,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 70,
+      "short": 153,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 19.0,
+     "amps": 4.5,
+     "eur_parts": {
+      "generator": 689,
+      "box": 324,
+      "rams": 1213,
+      "intake_and_pipes": 175
+     }
+    },
+    "wheel_today": {
+     "eur": 1925,
+     "watts": 63.6,
+     "own_use_w": 5.0,
+     "kwh_a": 321,
+     "eur_per_yearly_kwh": 5.99,
+     "payback_y": 29
+    },
+    "wheel_new": {
+     "eur": 1559,
+     "watts": 69.3,
+     "own_use_w": 2.0,
+     "kwh_a": 368,
+     "eur_per_yearly_kwh": 4.23,
+     "payback_y": 19,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 59,
+      "short": 97,
+      "open": 52
+     },
+     "worst_open_v": 52.8
+    },
+    "wheel_cut_to_size": {
+     "eur": 1459,
+     "watts": 69.3,
+     "own_use_w": 2.0,
+     "kwh_a": 368,
+     "eur_per_yearly_kwh": 3.96,
+     "payback_y": 18,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 59,
+      "short": 97,
+      "open": 52
+     },
+     "worst_open_v": 52.8
+    }
+   },
+   {
+    "drop_m": 4.0,
+    "stream_l_s": 12.0,
+    "ram_today": {
+     "eur": 2758,
+     "watts": 159.6,
+     "own_use_w": 5.0,
+     "kwh_a": 782,
+     "eur_per_yearly_kwh": 3.53,
+     "payback_y": 14
+    },
+    "ram_new": {
+     "eur": 2609,
+     "watts": 157.8,
+     "own_use_w": 2.0,
+     "kwh_a": 788,
+     "eur_per_yearly_kwh": 3.31,
+     "payback_y": 13,
+     "modules": 2,
+     "to_nozzles_l_s": 3.396,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 120,
+      "short": 548,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.7,
+     "amps": 8.6,
+     "eur_parts": {
+      "generator": 709,
+      "box": 324,
+      "rams": 1257,
+      "intake_and_pipes": 200
+     }
+    },
+    "ram_today_parts_list": {
+     "eur": 3656,
+     "watts": 159.6,
+     "own_use_w": 5.0,
+     "kwh_a": 782,
+     "eur_per_yearly_kwh": 4.68,
+     "payback_y": 19
+    },
+    "ram_new_parts_list": {
+     "eur": 3658,
+     "watts": 157.8,
+     "own_use_w": 2.0,
+     "kwh_a": 788,
+     "eur_per_yearly_kwh": 4.64,
+     "payback_y": 19,
+     "modules": 2,
+     "to_nozzles_l_s": 3.396,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 120,
+      "short": 548,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.7,
+     "amps": 8.6,
+     "eur_parts": {
+      "generator": 689,
+      "box": 324,
+      "rams": 2326,
+      "intake_and_pipes": 200
+     }
+    },
+    "wheel_today": {
+     "eur": 1983,
+     "watts": 127.1,
+     "own_use_w": 5.0,
+     "kwh_a": 636,
+     "eur_per_yearly_kwh": 3.12,
+     "payback_y": 12
+    },
+    "wheel_new": {
+     "eur": 1678,
+     "watts": 136.8,
+     "own_use_w": 2.0,
+     "kwh_a": 695,
+     "eur_per_yearly_kwh": 2.41,
+     "payback_y": 9,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 103,
+      "short": 320,
+      "open": 53
+     },
+     "worst_open_v": 52.8
+    },
+    "wheel_cut_to_size": {
+     "eur": 1624,
+     "watts": 136.8,
+     "own_use_w": 2.0,
+     "kwh_a": 695,
+     "eur_per_yearly_kwh": 2.33,
+     "payback_y": 9,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 103,
+      "short": 320,
+      "open": 53
+     },
+     "worst_open_v": 52.8
+    }
+   },
+   {
+    "drop_m": 4.0,
+    "stream_l_s": 19.0,
+    "ram_today": {
+     "eur": 3303,
+     "watts": 200.0,
+     "own_use_w": 5.0,
+     "kwh_a": 946,
+     "eur_per_yearly_kwh": 3.49,
+     "payback_y": 14
+    },
+    "ram_new": {
+     "eur": 3213,
+     "watts": 200.0,
+     "own_use_w": 2.0,
+     "kwh_a": 959,
+     "eur_per_yearly_kwh": 3.35,
+     "payback_y": 13,
+     "modules": 3,
+     "to_nozzles_l_s": 5.208,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 170,
+      "short": 741,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.6,
+     "amps": 12.7,
+     "eur_parts": {
+      "generator": 709,
+      "box": 324,
+      "rams": 1836,
+      "intake_and_pipes": 225
+     }
+    },
+    "ram_today_parts_list": {
+     "eur": 4650,
+     "watts": 200.0,
+     "own_use_w": 5.0,
+     "kwh_a": 946,
+     "eur_per_yearly_kwh": 4.91,
+     "payback_y": 20
+    },
+    "ram_new_parts_list": {
+     "eur": 4797,
+     "watts": 200.0,
+     "own_use_w": 2.0,
+     "kwh_a": 959,
+     "eur_per_yearly_kwh": 5.0,
+     "payback_y": 20,
+     "modules": 3,
+     "to_nozzles_l_s": 5.208,
+     "nozzles": 2,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 170,
+      "short": 741,
+      "open": 50
+     },
+     "worst_open_v": 54.1,
+     "volts": 18.6,
+     "amps": 12.7,
+     "eur_parts": {
+      "generator": 689,
+      "box": 324,
+      "rams": 3440,
+      "intake_and_pipes": 225
+     }
+    },
+    "wheel_today": {
+     "eur": 1983,
+     "watts": 200.0,
+     "own_use_w": 5.0,
+     "kwh_a": 946,
+     "eur_per_yearly_kwh": 2.1,
+     "payback_y": 7
+    },
+    "wheel_new": {
+     "eur": 1678,
+     "watts": 200.0,
+     "own_use_w": 2.0,
+     "kwh_a": 959,
+     "eur_per_yearly_kwh": 1.75,
+     "payback_y": 6,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 157,
+      "short": 686,
+      "open": 53
+     },
+     "worst_open_v": 52.8
+    },
+    "wheel_cut_to_size": {
+     "eur": 1678,
+     "watts": 200.0,
+     "own_use_w": 2.0,
+     "kwh_a": 959,
+     "eur_per_yearly_kwh": 1.75,
+     "payback_y": 6,
+     "box": "B",
+     "coil_c_if_nobody_stops": {
+      "trip": 157,
+      "short": 686,
+      "open": 53
+     },
+     "worst_open_v": 52.8
+    }
+   }
+  ],
+  "check_against_e6": [
+   [
+    19.26,
+    14.4,
+    12.65,
+    12.7
+   ],
+   [
+    9.02,
+    7.7,
+    5.99,
+    6.0
+   ],
+   [
+    7.19,
+    6.3,
+    3.78,
+    3.8
+   ],
+   [
+    8.18,
+    7.5,
+    8.1,
+    8.1
+   ],
+   [
+    5.14,
+    4.8,
+    3.98,
+    4.0
+   ],
+   [
+    4.19,
+    4.0,
+    2.66,
+    2.7
+   ],
+   [
+    5.23,
+    5.0,
+    5.99,
+    6.0
+   ],
+   [
+    3.53,
+    3.4,
+    3.12,
+    3.1
+   ],
+   [
+    3.49,
+    3.5,
+    2.1,
+    2.1
+   ]
+  ],
+  "steps": [
+   {
+    "drop_m": 2.0,
+    "stream_l_s": 6.0,
+    "goal": 8.7,
+    "steps": [
+     {
+      "step": "today",
+      "eur": 2155,
+      "watts": 24.8,
+      "own_use_w": 5.0,
+      "kwh_a": 112,
+      "eur_per_yearly_kwh": 19.26,
+      "payback_y": null
+     },
+     {
+      "step": "generator read from its own model, not from the line in e6 (no change to the machine)",
+      "saves_eur_per_kwh": 4.94,
+      "without_it": 12.12,
+      "eur": 2155,
+      "watts": 31.5,
+      "own_use_w": 5.0,
+      "kwh_a": 150,
+      "eur_per_yearly_kwh": 14.32,
+      "payback_y": null
+     },
+     {
+      "step": "magnet knob set so that the ram takes all the water",
+      "saves_eur_per_kwh": 0.0,
+      "without_it": 9.7,
+      "eur": 2155,
+      "watts": 31.5,
+      "own_use_w": 5.0,
+      "kwh_a": 150,
+      "eur_per_yearly_kwh": 14.32,
+      "payback_y": null
+     },
+     {
+      "step": "box without electronics",
+      "saves_eur_per_kwh": 3.97,
+      "without_it": 13.59,
+      "eur": 1831,
+      "watts": 31.5,
+      "own_use_w": 0.5,
+      "kwh_a": 177,
+      "eur_per_yearly_kwh": 10.35,
+      "payback_y": 286
+     },
+     {
+      "step": "simpler generator parts: one nozzle up to 1.1 L/s, wider hose, no ball valves",
+      "saves_eur_per_kwh": 0.52,
+      "without_it": 10.22,
+      "eur": 1730,
+      "watts": 31.3,
+      "own_use_w": 0.5,
+      "kwh_a": 176,
+      "eur_per_yearly_kwh": 9.83,
+      "payback_y": 286
+     },
+     {
+      "step": "module bought as in its list; the longer pipe above 2 m of drop is now counted",
+      "saves_eur_per_kwh": 0.13,
+      "without_it": 9.83,
+      "eur": 1707,
+      "watts": 31.3,
+      "own_use_w": 0.5,
+      "kwh_a": 176,
+      "eur_per_yearly_kwh": 9.7,
+      "payback_y": 282
+     }
+    ]
+   },
+   {
+    "drop_m": 2.0,
+    "stream_l_s": 12.0,
+    "goal": 6.0,
+    "steps": [
+     {
+      "step": "today",
+      "eur": 2700,
+      "watts": 59.4,
+      "own_use_w": 5.0,
+      "kwh_a": 299,
+      "eur_per_yearly_kwh": 9.02,
+      "payback_y": 78
+     },
+     {
+      "step": "generator read from its own model, not from the line in e6 (no change to the machine)",
+      "saves_eur_per_kwh": 0.6,
+      "without_it": 7.29,
+      "eur": 2700,
+      "watts": 63.5,
+      "own_use_w": 5.0,
+      "kwh_a": 321,
+      "eur_per_yearly_kwh": 8.42,
+      "payback_y": 65
+     },
+     {
+      "step": "magnet knob set so that the ram takes all the water",
+      "saves_eur_per_kwh": 0.0,
+      "without_it": 6.82,
+      "eur": 2700,
+      "watts": 63.5,
+      "own_use_w": 5.0,
+      "kwh_a": 321,
+      "eur_per_yearly_kwh": 8.42,
+      "payback_y": 65
+     },
+     {
+      "step": "box without electronics",
+      "saves_eur_per_kwh": 1.26,
+      "without_it": 8.05,
+      "eur": 2417,
+      "watts": 63.5,
+      "own_use_w": 2.0,
+      "kwh_a": 338,
+      "eur_per_yearly_kwh": 7.16,
+      "payback_y": 51
+     },
+     {
+      "step": "simpler generator parts: one nozzle up to 1.1 L/s, wider hose, no ball valves",
+      "saves_eur_per_kwh": 0.18,
+      "without_it": 6.99,
+      "eur": 2363,
+      "watts": 63.6,
+      "own_use_w": 2.0,
+      "kwh_a": 339,
+      "eur_per_yearly_kwh": 6.98,
+      "payback_y": 50
+     },
+     {
+      "step": "module bought as in its list; the longer pipe above 2 m of drop is now counted",
+      "saves_eur_per_kwh": 0.16,
+      "without_it": 6.98,
+      "eur": 2307,
+      "watts": 63.6,
+      "own_use_w": 2.0,
+      "kwh_a": 339,
+      "eur_per_yearly_kwh": 6.82,
+      "payback_y": 48
+     }
+    ]
+   },
+   {
+    "drop_m": 4.0,
+    "stream_l_s": 6.0,
+    "goal": 4.0,
+    "steps": [
+     {
+      "step": "today",
+      "eur": 2155,
+      "watts": 81.2,
+      "own_use_w": 5.0,
+      "kwh_a": 412,
+      "eur_per_yearly_kwh": 5.23,
+      "payback_y": 26
+     },
+     {
+      "step": "generator read from its own model, not from the line in e6 (no change to the machine)",
+      "saves_eur_per_kwh": 0.2,
+      "without_it": 4.41,
+      "eur": 2155,
+      "watts": 84.5,
+      "own_use_w": 5.0,
+      "kwh_a": 429,
+      "eur_per_yearly_kwh": 5.03,
+      "payback_y": 24
+     },
+     {
+      "step": "magnet knob set so that the ram takes all the water",
+      "saves_eur_per_kwh": 0.0,
+      "without_it": 4.2,
+      "eur": 2155,
+      "watts": 84.5,
+      "own_use_w": 5.0,
+      "kwh_a": 429,
+      "eur_per_yearly_kwh": 5.03,
+      "payback_y": 24
+     },
+     {
+      "step": "box without electronics",
+      "saves_eur_per_kwh": 0.83,
+      "without_it": 5.01,
+      "eur": 1872,
+      "watts": 84.5,
+      "own_use_w": 2.0,
+      "kwh_a": 445,
+      "eur_per_yearly_kwh": 4.2,
+      "payback_y": 20
+     },
+     {
+      "step": "simpler generator parts: one nozzle up to 1.1 L/s, wider hose, no ball valves",
+      "saves_eur_per_kwh": 0.16,
+      "without_it": 4.36,
+      "eur": 1818,
+      "watts": 85.4,
+      "own_use_w": 2.0,
+      "kwh_a": 449,
+      "eur_per_yearly_kwh": 4.04,
+      "payback_y": 19
+     },
+     {
+      "step": "module bought as in its list; the longer pipe above 2 m of drop is now counted",
+      "saves_eur_per_kwh": -0.16,
+      "without_it": 4.04,
+      "eur": 1887,
+      "watts": 85.4,
+      "own_use_w": 2.0,
+      "kwh_a": 449,
+      "eur_per_yearly_kwh": 4.2,
+      "payback_y": 20
+     }
+    ]
+   }
+  ]
+ },
+ "hub_motor": {
+  "module_of_first_design": {
+   "nozzle_wheel_mm": 331,
+   "free_rpm": 754,
+   "working_rpm": 377,
+   "volts": 23.6,
+   "worst_open_v": 57.0,
+   "eur": 1353,
+   "drag": [
+    {
+     "drag_nm": 0.0,
+     "drag_w": 0.0,
+     "dc_w": 33.9,
+     "eur_per_yearly_kwh": 7.12
+    },
+    {
+     "drag_nm": 0.1,
+     "drag_w": 3.9,
+     "dc_w": 30.3,
+     "eur_per_yearly_kwh": 7.92
+    },
+    {
+     "drag_nm": 0.2,
+     "drag_w": 7.9,
+     "dc_w": 26.7,
+     "eur_per_yearly_kwh": 8.94
+    },
+    {
+     "drag_nm": 0.3,
+     "drag_w": 11.8,
+     "dc_w": 23.1,
+     "eur_per_yearly_kwh": 10.27
+    },
+    {
+     "drag_nm": 0.5,
+     "drag_w": 19.7,
+     "dc_w": 15.8,
+     "eur_per_yearly_kwh": 15.24
+    },
+    {
+     "drag_nm": 0.9,
+     "drag_w": 35.5,
+     "dc_w": 1.1,
+     "eur_per_yearly_kwh": null
+    }
+   ],
+   "wins_below_nm": 0.27,
+   "wins_below_w": 10.5
+  },
+  "module_of_parts_list": {
+   "nozzle_wheel_mm": 331,
+   "free_rpm": 754,
+   "working_rpm": 377,
+   "volts": 23.6,
+   "worst_open_v": 57.0,
+   "eur": 1824,
+   "drag": [
+    {
+     "drag_nm": 0.0,
+     "drag_w": 0.0,
+     "dc_w": 33.9,
+     "eur_per_yearly_kwh": 9.6
+    },
+    {
+     "drag_nm": 0.1,
+     "drag_w": 3.9,
+     "dc_w": 30.3,
+     "eur_per_yearly_kwh": 10.68
+    },
+    {
+     "drag_nm": 0.2,
+     "drag_w": 7.9,
+     "dc_w": 26.7,
+     "eur_per_yearly_kwh": 12.05
+    },
+    {
+     "drag_nm": 0.3,
+     "drag_w": 11.8,
+     "dc_w": 23.1,
+     "eur_per_yearly_kwh": 13.85
+    },
+    {
+     "drag_nm": 0.5,
+     "drag_w": 19.7,
+     "dc_w": 15.8,
+     "eur_per_yearly_kwh": 20.55
+    },
+    {
+     "drag_nm": 0.9,
+     "drag_w": 35.5,
+     "dc_w": 1.1,
+     "eur_per_yearly_kwh": null
+    }
+   ],
+   "wins_below_nm": 0.21,
+   "wins_below_w": 8.5
+  }
+ },
+ "random_draws": [
+  {
+   "drop_m": 2.0,
+   "stream_l_s": 6.0,
+   "goal": 8.7,
+   "ram": [
+    8.6,
+    10.2,
+    12.1
+   ],
+   "wheel_cut_to_size": [
+    6.5,
+    8.0,
+    10.0
+   ],
+   "ram_parts_list": [
+    10.9,
+    12.9,
+    15.2
+   ],
+   "ram_meets_goal_pct": 6,
+   "ram_cheaper_than_wheel_pct": 3,
+   "parts_list_meets_goal_pct": 0,
+   "parts_list_cheaper_than_wheel_pct": 0,
+   "slow_wheel": [
+    5.9,
+    7.1,
+    8.6
+   ],
+   "ram_cheaper_than_slow_wheel_pct": 0
+  },
+  {
+   "drop_m": 2.0,
+   "stream_l_s": 12.0,
+   "goal": 6.0,
+   "ram": [
+    6.1,
+    7.2,
+    8.4
+   ],
+   "wheel_cut_to_size": [
+    3.7,
+    4.5,
+    5.5
+   ],
+   "ram_parts_list": [
+    8.5,
+    10.1,
+    11.9
+   ],
+   "ram_meets_goal_pct": 3,
+   "ram_cheaper_than_wheel_pct": 0,
+   "parts_list_meets_goal_pct": 0,
+   "parts_list_cheaper_than_wheel_pct": 0,
+   "slow_wheel": [
+    3.8,
+    4.4,
+    5.0
+   ],
+   "ram_cheaper_than_slow_wheel_pct": 0
+  },
+  {
+   "drop_m": 4.0,
+   "stream_l_s": 6.0,
+   "goal": 4.0,
+   "ram": [
+    3.8,
+    4.5,
+    5.2
+   ],
+   "wheel_cut_to_size": [
+    3.4,
+    4.1,
+    5.0
+   ],
+   "ram_parts_list": [
+    4.8,
+    5.7,
+    6.6
+   ],
+   "ram_meets_goal_pct": 15,
+   "ram_cheaper_than_wheel_pct": 27,
+   "parts_list_meets_goal_pct": 0,
+   "parts_list_cheaper_than_wheel_pct": 1
+  },
+  {
+   "drop_m": 2.0,
+   "stream_l_s": 19.0,
+   "goal": null,
+   "ram": [
+    5.2,
+    6.1,
+    7.1
+   ],
+   "wheel_cut_to_size": [
+    2.7,
+    3.1,
+    3.7
+   ],
+   "ram_parts_list": [
+    7.7,
+    9.1,
+    10.7
+   ],
+   "ram_meets_goal_pct": null,
+   "ram_cheaper_than_wheel_pct": 0,
+   "parts_list_meets_goal_pct": null,
+   "parts_list_cheaper_than_wheel_pct": 0,
+   "slow_wheel": [
+    3.8,
+    4.4,
+    5.0
+   ],
+   "ram_cheaper_than_slow_wheel_pct": 0
+  },
+  {
+   "drop_m": 3.0,
+   "stream_l_s": 6.0,
+   "goal": null,
+   "ram": [
+    5.1,
+    6.0,
+    7.0
+   ],
+   "wheel_cut_to_size": [
+    4.2,
+    5.1,
+    6.3
+   ],
+   "ram_parts_list": [
+    6.6,
+    7.7,
+    8.9
+   ],
+   "ram_meets_goal_pct": null,
+   "ram_cheaper_than_wheel_pct": 10,
+   "parts_list_meets_goal_pct": null,
+   "parts_list_cheaper_than_wheel_pct": 0
+  },
+  {
+   "drop_m": 3.0,
+   "stream_l_s": 12.0,
+   "goal": null,
+   "ram": [
+    3.9,
+    4.6,
+    5.3
+   ],
+   "wheel_cut_to_size": [
+    2.6,
+    3.0,
+    3.6
+   ],
+   "ram_parts_list": [
+    5.5,
+    6.4,
+    7.4
+   ],
+   "ram_meets_goal_pct": null,
+   "ram_cheaper_than_wheel_pct": 0,
+   "parts_list_meets_goal_pct": null,
+   "parts_list_cheaper_than_wheel_pct": 0
+  }
+ ],
+ "ties": [
+  {
+   "drop_m": 2.0,
+   "stream_l_s": 6.0,
+   "goal": 8.7,
+   "ram": 9.7,
+   "ram_parts_list": 12.27,
+   "wheel_cut_to_size": 7.75,
+   "nozzle_wheel_efficiency_for_a_tie": 0.82,
+   "nozzle_wheel_efficiency_for_the_goal": 0.73,
+   "water_wheel_efficiency_for_a_tie": 0.32,
+   "ram_with_printed_turgo_wheel": 9.35,
+   "a_module_may_cost_for_a_tie": 267,
+   "a_module_may_cost_for_the_goal": 434,
+   "parts_list_turgo_and_own_tools": 11.44,
+   "own_tools_ram": 9.34,
+   "own_tools_wheel": 7.4,
+   "ram_loses_10_pct_of_the_year": 10.78
+  },
+  {
+   "drop_m": 2.0,
+   "stream_l_s": 12.0,
+   "goal": 6.0,
+   "ram": 6.82,
+   "ram_parts_list": 9.54,
+   "wheel_cut_to_size": 4.33,
+   "nozzle_wheel_efficiency_for_a_tie": null,
+   "nozzle_wheel_efficiency_for_the_goal": 0.75,
+   "water_wheel_efficiency_for_a_tie": 0.24,
+   "ram_with_printed_turgo_wheel": 6.58,
+   "a_module_may_cost_for_a_tie": 190,
+   "a_module_may_cost_for_the_goal": 473,
+   "parts_list_turgo_and_own_tools": 9.05,
+   "own_tools_ram": 6.62,
+   "own_tools_wheel": 4.14,
+   "ram_loses_10_pct_of_the_year": 7.56
+  },
+  {
+   "drop_m": 4.0,
+   "stream_l_s": 6.0,
+   "goal": 4.0,
+   "ram": 4.2,
+   "ram_parts_list": 5.34,
+   "wheel_cut_to_size": 3.96,
+   "nozzle_wheel_efficiency_for_a_tie": 0.7,
+   "nozzle_wheel_efficiency_for_the_goal": 0.69,
+   "water_wheel_efficiency_for_a_tie": 0.35,
+   "ram_with_printed_turgo_wheel": 4.06,
+   "a_module_may_cost_for_a_tie": 501,
+   "a_module_may_cost_for_the_goal": 519,
+   "parts_list_turgo_and_own_tools": 5.04,
+   "own_tools_ram": 4.06,
+   "own_tools_wheel": 3.79,
+   "ram_loses_10_pct_of_the_year": 4.67
+  }
+ ]
+}

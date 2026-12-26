@@ -1,0 +1,54 @@
+{
+ "evidence": "[SIM]",
+ "check_round_plate_mpa": {
+  "simulated": 27.53,
+  "exact": 27.84
+ },
+ "lids": [
+  {
+   "thickness_mm": 10.0,
+   "tets": 15456,
+   "load_n_per_bar": 5227,
+   "bolt_n_per_bar": 653,
+   "stress_mpa_per_bar": 21.7,
+   "at_mm": [
+    65,
+    130,
+    8
+   ],
+   "stress_at_bolts_mpa_per_bar": 36.5,
+   "bends_mm_per_bar": 0.089,
+   "weight_kg": 9.6
+  },
+  {
+   "thickness_mm": 12.0,
+   "tets": 17850,
+   "load_n_per_bar": 5227,
+   "bolt_n_per_bar": 653,
+   "stress_mpa_per_bar": 17.2,
+   "at_mm": [
+    -66,
+    -130,
+    10
+   ],
+   "stress_at_bolts_mpa_per_bar": 32.4,
+   "bends_mm_per_bar": 0.055,
+   "weight_kg": 11.5
+  },
+  {
+   "thickness_mm": 15.0,
+   "tets": 19410,
+   "load_n_per_bar": 5227,
+   "bolt_n_per_bar": 653,
+   "stress_mpa_per_bar": 11.2,
+   "at_mm": [
+    65,
+    131,
+    12
+   ],
+   "stress_at_bolts_mpa_per_bar": 23.7,
+   "bends_mm_per_bar": 0.032,
+   "weight_kg": 14.4
+  }
+ ]
+}

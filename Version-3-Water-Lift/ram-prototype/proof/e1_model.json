@@ -1,0 +1,95 @@
+{
+ "evidence": "[CHECK]",
+ "energy_balance_pct_of_the_pond": [
+  {
+   "pipe_sections": 30,
+   "eff": 0.694,
+   "entrance": 5.7,
+   "pipe_friction": 4.22,
+   "waste_valves_and_leaving_water": 9.61,
+   "delivery_valve": 11.05,
+   "useful_pressure": 69.38,
+   "change_of_stored_energy": 0.03,
+   "not_found_pct": 0.01
+  },
+  {
+   "pipe_sections": 60,
+   "eff": 0.682,
+   "entrance": 5.68,
+   "pipe_friction": 4.21,
+   "waste_valves_and_leaving_water": 9.56,
+   "delivery_valve": 10.86,
+   "useful_pressure": 68.18,
+   "change_of_stored_energy": 1.5,
+   "not_found_pct": 0.01
+  },
+  {
+   "pipe_sections": 120,
+   "eff": 0.682,
+   "entrance": 5.68,
+   "pipe_friction": 4.21,
+   "waste_valves_and_leaving_water": 9.56,
+   "delivery_valve": 10.86,
+   "useful_pressure": 68.21,
+   "change_of_stored_energy": 1.48,
+   "not_found_pct": 0.0
+  }
+ ],
+ "sudden_stop": {
+  "wave_speed_m_s": 220,
+  "peak_m": 1.1199,
+  "peak_theory_m": 1.1199,
+  "period_s": 0.10922,
+  "period_theory_s": 0.10922
+ },
+ "second_model": [
+  {
+   "hold_n": 30.0,
+   "stiff_column": {
+    "v_shut": 1.411,
+    "stream_l_s": 6.18,
+    "eff": 0.749
+   },
+   "wave_model_very_stiff_pipe": {
+    "stream_l_s": 6.01,
+    "eff": 0.776
+   },
+   "wave_model_sewer_pipe": {
+    "stream_l_s": 5.3,
+    "eff": 0.762
+   }
+  },
+  {
+   "hold_n": 50.0,
+   "stiff_column": {
+    "v_shut": 1.725,
+    "stream_l_s": 7.73,
+    "eff": 0.678
+   },
+   "wave_model_very_stiff_pipe": {
+    "stream_l_s": 7.63,
+    "eff": 0.681
+   },
+   "wave_model_sewer_pipe": {
+    "stream_l_s": 6.99,
+    "eff": 0.682
+   }
+  },
+  {
+   "hold_n": 70.0,
+   "stiff_column": {
+    "v_shut": 1.988,
+    "stream_l_s": 9.14,
+    "eff": 0.609
+   },
+   "wave_model_very_stiff_pipe": {
+    "stream_l_s": 8.98,
+    "eff": 0.601
+   },
+   "wave_model_sewer_pipe": {
+    "stream_l_s": 7.9,
+    "eff": 0.621
+   }
+  }
+ ]
+}

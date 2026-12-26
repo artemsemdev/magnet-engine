@@ -1,0 +1,48 @@
+{
+ "evidence": "[CALC]",
+ "reference_water_to_battery": 0.27,
+ "ideas": [
+  {
+   "idea": "Water plugs falling in thin tubes",
+   "published": "440 microwatt per tube, 10.4 % of the fall energy, measured",
+   "for_100_w": "227,273 tubes; with 2 m of drop used completely 48 L/s",
+   "best_case": "10.5% against 27% of our machine",
+   "note": "even if every tube works as in the lab, it needs 2.6 times as much water, before the electronics that turn high voltage into battery current"
+  },
+  {
+   "idea": "Films that make electricity from rain drops",
+   "published": "216 microwatt at most per device, measured, news release",
+   "for_100_w": "462,963 devices, only while it rains",
+   "best_case": "9 Wh per m2 and year if nothing is lost",
+   "note": "a roof of 100 m2 gives at most 0.9 kWh a year; one solar module of 2 m2 gives about 400"
+  },
+  {
+   "idea": "Electricity from evaporating water",
+   "published": "about 25 mV and 12 nA with gold electrodes, measured",
+   "for_100_w": "1e+12 devices",
+   "best_case": "0.07 nanowatt per device",
+   "note": "much of the power reported elsewhere comes from electrodes that corrode, as in a battery"
+  },
+  {
+   "idea": "Venturi that turns 2 m into 6 m",
+   "published": "60 % is the target of the developer, before the turbine, not measured",
+   "for_100_w": "13 L/s with a very good small turbine of 77 %",
+   "best_case": "39% to the battery, wheel 27%",
+   "note": "it could beat our wheel on paper, but the test model was 8 m long and made for more than 10 kW"
+  },
+  {
+   "idea": "Magnetic gear in place of the belt",
+   "published": "62 % at best, measured",
+   "for_100_w": "161 W on the wheel shaft",
+   "best_case": "62 % against 81% for belt and generator",
+   "note": "saves the belt, loses a quarter of the power"
+  },
+  {
+   "idea": "Vortex in a round basin",
+   "published": "9.8 to 25.4 %, thesis 2024, search result only; 69 % claimed in 2025",
+   "for_100_w": "25 L/s at 25.4 %",
+   "best_case": "21% to the battery against 27%",
+   "note": "turns slowly and needs a concrete basin"
+  }
+ ]
+}

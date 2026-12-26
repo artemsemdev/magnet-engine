@@ -1,0 +1,40 @@
+group,part,quantity,unit,eur_each,eur_together,price_from
+Water,"Drive pipe PVC-U 110 x 6.6 mm, PN 16: 5 pieces of 1 m, the first cut to 0.76 m",5,m,15.83,79.15,shop page
+Water,"Glue couplers 110 mm, PN 16: 5 join the pipe, 1 becomes the collar",6,piece,7.66,45.96,shop page
+Water,"Steel tube 193.7 x 6.3 mm, 600 mm, ends cut square: air vessel",1,piece,70.00,70.00,"ESTIMATE, 17.5 kg at 4 EUR"
+Water,"Sewer pipe DN 250 (250 x 6.2 mm), 1 m, 320 mm needed: form of the chamber",1,piece,29.99,29.99,shop page
+Water,"Sewer pipe DN 200, piece of 0.5 m: form of the riser",1,piece,8.00,8.00,ESTIMATE
+Water,"Tank connector 50 mm, 0.8 m of pipe 50 mm, tee 50 with 1 inch branch",1,set,22.00,22.00,ESTIMATE
+Water,"Safety valve, adjustable 1 to 3 bar, 1 inch, set to 1.3 bar",1,piece,28.00,28.00,ESTIMATE
+Water,Ball valve 1 1/4 inch with adapter from 50 mm and hose tail,1,set,22.00,22.00,ESTIMATE
+Water,"Pressure gauge 0 to 4 bar and vent cock, both G 1/4",1,set,16.00,16.00,ESTIMATE
+Water,"Copper tube 8 x 1 mm, 0.5 m, sleeve, small check valve and clamp: sip of air",1,set,10.00,10.00,ESTIMATE
+Water,"PVC glue and cleaner, half a set",1,set,19.00,19.00,shop page
+Block,"Concrete C35/45, bags of 40 kg",6,bag,9.00,54.00,"ESTIMATE, C25/30 costs 5.95 EUR in a shop"
+Block,"Reinforcing steel 8 mm: 5 rings of 2.3 m, 3 bars of 0.35 m",13,m,0.90,11.70,ESTIMATE
+Block,"Foam tape 3 mm, 2 tubes of silicone",1,set,14.00,14.00,ESTIMATE
+Block,"Melamine board 19 mm for the form, can be used again",1,set,25.00,25.00,ESTIMATE
+Plates,"Steel plates 15 mm: 1 of 370 x 370, 2 of 240 x 240 mm",0.25,m2,390.00,97.50,"ESTIMATE, from the shop price of 10 mm"
+Plates,"Laser cutting of 36 holes, freight",1,set,55.00,55.00,ESTIMATE
+Plates,"Two-part epoxy for steel under water, 0.55 kg: plates and vessel, 0.5 mm thick",2,can,24.90,49.80,shop page
+Plates,Blasting of three plates and the vessel,1,set,25.00,25.00,ESTIMATE
+Plates,"Threaded rod M16, stainless, 1 m: 8 pieces of 350 mm for the lid, 2 of 215 mm for the bar above it",4,piece,6.00,24.00,ESTIMATE
+Plates,"Threaded rod M12, stainless, 1 m: 4 x (690 + 265) mm for the air vessel",4,piece,3.28,13.12,shop page
+Plates,"Nuts M12 and M16, washers, 12 large washers for the concrete, 4 coupling nuts M12 x 36, 4 screws M12 x 40 that hold them while you cast, 2 coupling nuts M16 x 48, stainless",1,set,31.00,31.00,ESTIMATE
+Valves,"Discs POM: 4 of 80 x 12, 3 of 75 x 10 mm, cut from a bar",7,piece,4.50,31.50,ESTIMATE
+Valves,"Rubber NR/SBR 5 mm with fabric, 65 Shore: valves, seals and spare sets for years",1,m2,27.00,27.00,shop page
+Valves,"Ring magnet NdFeB 27 / 16 x 5 mm, N42, one is spare",4,piece,3.00,12.00,ESTIMATE
+Valves,"Washers M14, 28 x 2.5 mm, zinc-plated steel, not stainless: the magnet has to pull on them; rubber 3 mm",1,set,6.00,6.00,ESTIMATE
+Valves,Plastic bush 14 / 16 x 20 mm for wet use,11,piece,1.80,19.80,ESTIMATE
+Valves,"Compression spring, stainless, wire 1.0, 24 mm outside, 40 mm long, 0.2 N/mm",3,piece,2.00,6.00,ESTIMATE
+Valves,"Stainless: 2 m of threaded rod M8, 1 m of tube 14 x 2 mm, 28 nuts M8, 2 flange nuts M8, 17 thick washers M8 (DIN 7349), 7 washers 24 x 2, hexagon screws with nuts: 5 of M6 x 140 and 4 of M6 x 100",1,set,48.00,48.00,ESTIMATE
+Valves,"PETG or ASA, 1 kg each: 2 cages, 3 knobs, 2 magnet cups, 3 rings, parts of the form, gauges, test discs",2,spool,20.00,40.00,ESTIMATE
+Valves,"Epoxy for the magnets, thread lock",1,set,12.00,12.00,ESTIMATE
+Starter,"Ring magnet NdFeB 40 / 23 x 6 mm, N42, better N42H if you can get it. 2 more for 3 to 4 m of drop",2,piece,8.87,17.74,shop page
+Starter,"Disc magnet NdFeB 20 x 5 mm, N42, better N42H if you can get it. 2 more for 3 to 4 m of drop",2,piece,2.62,5.24,shop page
+Starter,"Flat bar 80 x 12 mm, aluminum, 350 mm",1,piece,13.00,13.00,ESTIMATE
+Site,"Pressure sensor 0 to 10 bar, G 1/4, with a small logger, and a plug G 1/4: shows the hits in the chamber",1,set,25.00,25.00,ESTIMATE
+Site,"4 stakes of steel, clamp",1,set,12.00,12.00,ESTIMATE
+Site,"Flap for the pipe mouth: board 300 x 300 x 18 mm, flap 160 x 160 x 12 mm, stick of 1.2 m, screws",1,set,18.00,18.00,ESTIMATE
+Site,"Cover over the lid: boards, 4 legs, against sun, ice and hands",1,set,15.00,15.00,ESTIMATE
+Together,,,,,1058.50,

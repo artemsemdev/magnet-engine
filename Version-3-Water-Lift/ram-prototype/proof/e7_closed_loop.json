@@ -1,0 +1,86 @@
+{
+ "evidence": "[SIM]",
+ "all_losses_smaller": [
+  {
+   "losses_left_pct": 100,
+   "back_pct": 65.7,
+   "found_again_pct": 100.0,
+   "beats_min": 86
+  },
+  {
+   "losses_left_pct": 50,
+   "back_pct": 80.7,
+   "found_again_pct": 100.0,
+   "beats_min": 88
+  },
+  {
+   "losses_left_pct": 20,
+   "back_pct": 91.6,
+   "found_again_pct": 100.0,
+   "beats_min": 97
+  },
+  {
+   "losses_left_pct": 10,
+   "back_pct": 95.5,
+   "found_again_pct": 100.0,
+   "beats_min": 106
+  },
+  {
+   "losses_left_pct": 5,
+   "back_pct": 97.6,
+   "found_again_pct": 100.0,
+   "beats_min": 128
+  },
+  {
+   "losses_left_pct": 2,
+   "back_pct": 98.8,
+   "found_again_pct": 100.0,
+   "beats_min": 164
+  },
+  {
+   "losses_left_pct": 1,
+   "back_pct": 99.3,
+   "found_again_pct": 100.0,
+   "beats_min": 135
+  }
+ ],
+ "one_loss_switched_off": [
+  {
+   "without": "pipe friction",
+   "back_pct": 68.9,
+   "found_again_pct": 100.0,
+   "beats_min": 86
+  },
+  {
+   "without": "entrance",
+   "back_pct": 70.6,
+   "found_again_pct": 100.0,
+   "beats_min": 88
+  },
+  {
+   "without": "waste valves",
+   "back_pct": 71.1,
+   "found_again_pct": 100.0,
+   "beats_min": 77
+  },
+  {
+   "without": "delivery valve",
+   "back_pct": 77.2,
+   "found_again_pct": 100.0,
+   "beats_min": 86
+  }
+ ],
+ "highest_pct": 99.3,
+ "one_tank": {
+  "tank_l": 1000,
+  "height_m": 2.0,
+  "in_the_tank_wh": 5.45,
+  "module_takes_l_s": 5.706,
+  "comes_back_l_s": 0.622,
+  "empty_after_s": 197,
+  "into_the_battery_wh": 1.71,
+  "generator_w": 31,
+  "pump_that_lifts_all_water_back_w": 187,
+  "note": "Pump with 60 % efficiency. The generator water runs back into the tank for free, although it would have to stay 2 m higher"
+ }
+}

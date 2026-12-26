@@ -1,0 +1,12 @@
+wheel,rpm,water_l_s,model,change,cells,torque_nm_last_turn,torque_measured_nm,difference_percent,head_m,efficiency_of_this_head_percent
+A,411,3.6667,slice,base,22935,0.828,0.706,17.3,1.71,58.0
+A,495,3.6667,slice,base,22935,0.749,0.637,17.6,1.89,57.1
+A,787,3.6667,slice,base,22935,0.441,0.265,66.4,2.11,47.9
+A,495,3.6667,slice,cells 1.5 times larger,10239,0.755,0.637,18.5,1.93,56.6
+A,495,3.6667,slice,cells 1.5 times smaller,50461,0.782,0.637,22.8,1.9,59.4
+A,495,3.6667,slice,time step about 3 times smaller,22935,0.785,0.637,23.2,1.91,59.4
+A,495,3.6667,half wheel,"disc, 1 mm side slit, real nozzle width",158360,0.755,0.637,18.5,1.91,57.2
+A,495,3.6667,slice,"cells 1.5 times larger, nozzle opening +0.5 mm",10232,0.734,0.637,15.2,1.87,56.5
+A,495,3.6667,slice,"cells 1.5 times larger, nozzle opening -0.5 mm",10225,0.802,0.637,25.9,2.03,57.0
+A,495,3.6667,slice,"cells 1.5 times larger, wall roughness 0.2 mm",10234,0.699,0.637,9.7,2.0,50.4
+B,586,3.3,slice,base,39626,1.163,,,2.9,76.2

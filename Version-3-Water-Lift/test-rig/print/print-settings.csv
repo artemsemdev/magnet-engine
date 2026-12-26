@@ -1,0 +1,25 @@
+part,file,qty,material,size_mm,orientation,layer_mm,walls,infill_pct,infill_type,supports,brim_mm,notes,mass_g_each,time_h_each
+Bearing block,bearing_block.3mf,1,PETG,100 x 100 x 100,Flange on the bed,0.20,6,40,gyroid,no,0,"Bearings must slide in with hand pressure; if tight, sand the seats",185.8,4.8
+Brake arm,brake_arm.3mf,1,PETG,244 x 196 x 24,"Flat, bearing boss up",0.20,6,50,gyroid,no,0,The long straight edge carries the spirit level: sand off any blobs,155.1,4.0
+"Magnet holder, arm side",caliper_inner.3mf,1,PETG,156 x 91 x 18,Face toward the disc on the bed,0.20,5,50,gyroid,no,0,Floor under the magnets 1.4 mm,172.2,4.4
+"Magnet holder, outer side",caliper_outer.3mf,1,PETG,156 x 91 x 18,Face toward the disc on the bed,0.20,5,50,gyroid,no,0,Floor under the magnets 1.4 mm,172.2,4.4
+Spacer bar,caliper_spacer.3mf,1,PETG,156 x 20 x 8,Flat,0.20,5,100,gyroid,no,0,,30.4,1.0
+Hub of the brake disc,brake_hub.3mf,1,PETG,60 x 60 x 36,Flange on the bed,0.20,6,60,gyroid,no,0,,46.7,1.4
+Spacer tube,disc_spacer.3mf,1,PETG,17 x 17 x 10,Standing,0.20,5,100,gyroid,no,3,,1.4,0.3
+Nozzle A,A_nozzle.3mf,1,PETG,92.8 x 75 x 235,Standing on the pipe end,0.20,5,20,gyroid,no,5,235 mm tall: slow outer walls; sand the inside as far as a finger reaches,334.6,8.4
+Housing A,A_body.3mf,1,PETG,174 x 199.4 x 99,Back wall on the bed,0.20,4,25,gyroid,no,0,,315.9,7.9
+Cover A,A_cover.3mf,1,PETG,132 x 199.4 x 6,Flat,0.20,4,30,gyroid,no,0,Clear PETG shows the water,73.0,2.0
+Wheel A,A_wheel.3mf,1,PETG,100 x 100 x 87.5,Disc on the bed,0.20,5,100,gyroid,no,3,"Take off blobs, keep the outer edges thin",165.6,4.3
+Front disc A,A_front_disc.3mf,1,PETG,100 x 100 x 24,Blade side on the bed,0.20,5,100,gyroid,no,0,,72.9,2.0
+Distance tube A,A_standoff.3mf,4,PETG,16 x 16 x 23,Standing,0.20,5,100,gyroid,no,3,,4.9,0.4
+Housing B with nozzle,B_body.3mf,1,PETG,185 x 179 x 43,Back wall on the bed,0.20,5,30,gyroid,no,0,Sand the channel smooth; the edge at the wheel must stay sharp,225.4,5.7
+Cover B,B_cover.3mf,1,PETG,166 x 170 x 13,Outer face on the bed,0.20,5,30,gyroid,no,0,Clear PETG shows the water,90.9,2.5
+Pipe adapter B,B_adapter.3mf,1,PETG,84.5 x 79.6 x 175,Standing on the pipe end,0.20,5,25,gyroid,no,5,,205.1,5.2
+Wheel B,B_wheel.3mf,1,PETG,100 x 100 x 31,Disc on the bed,0.20,5,100,gyroid,no,3,Blades are three to four lines thick: line width 0.4 to 0.45 mm,62.2,1.8
+Front disc B,B_front_disc.3mf,1,PETG,100 x 100 x 24,Blade side on the bed,0.20,5,100,gyroid,no,0,,74.9,2.1
+Distance tube B,B_standoff.3mf,4,PETG,16 x 16 x 51.5,Standing,0.20,5,100,gyroid,no,3,,10.9,0.5
+Blade C,C_blade.3mf,11,PETG,25 x 49.9 x 64.7,Standing on the root,0.20,4,100,gyroid,no,5,Print one more as a spare; keep the entry edge thin,15.6,0.6
+Hub C,C_hub.3mf,1,PETG,123 x 123 x 80,Closed side on the bed,0.20,5,40,gyroid,no,0,,301.1,7.6
+Outer ring C,C_ring.3mf,1,PETG,244.2 x 244.3 x 50,Lying flat,0.20,5,100,gyroid,no,3,244 mm wide,168.0,4.3
+"Nozzle C, 30 mm",C_nozzle.3mf,1,PETG,75 x 84.5 x 160,Standing on the pipe end,0.20,5,30,gyroid,no,5,The mouth decides the water: measure its diameter in two directions,127.0,3.3
+Aiming gauge C,C_aim_gauge.3mf,1,PETG,35 x 35 x 135.1,Standing,0.20,4,20,gyroid,no,5,,42.2,1.3

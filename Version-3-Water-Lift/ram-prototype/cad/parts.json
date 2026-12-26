@@ -1,0 +1,6668 @@
+{
+ "evidence": "[CALC] from the model",
+ "parts": [
+  {
+   "id": "block",
+   "name": "Concrete block C35/45, cast upside down",
+   "material": "concrete",
+   "purpose": "carries all forces",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    690.0,
+    400.0,
+    415.0
+   ],
+   "volume_cm3": 88513.05,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "collar",
+   "name": "Collar: 47 mm of a glue coupler 110, glued on the drive pipe, cast in",
+   "material": "PVC-U",
+   "purpose": "its two ends pass the push along the pipe on to the concrete",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    90.8,
+    124.9,
+    133.6
+   ],
+   "volume_cm3": 131.05,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chamber_form",
+   "name": "Sewer pipe DN 250 (250 x 6.2), 320 mm: form of the chamber, stays in",
+   "material": "PVC-U",
+   "purpose": "smooth and tight chamber",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    250.0,
+    249.9,
+    320.0
+   ],
+   "volume_cm3": 1449.46,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "chamber_cap",
+   "name": "Bottom of the chamber form with a slope of 30 mm",
+   "material": "PETG",
+   "purpose": "the slope takes a third of the stress out of the concrete",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    246.8,
+    246.9,
+    55.0
+   ],
+   "volume_cm3": 320.66,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -350.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "print": {
+    "orient": "flat",
+    "walls": 4,
+    "infill": 40,
+    "brim": 0,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Stays in the concrete. No brim: it already fills a bed of 250 mm.",
+    "size_mm": [
+     246.8,
+     246.9,
+     55.0
+    ],
+    "mass_g": 317.0,
+    "time_h": 8.0,
+    "steep_overhang_cm2": 0.0,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "riser",
+   "name": "Sewer pipe DN 200, cut at 22 degrees: form of the riser, stays in",
+   "material": "PVC-U",
+   "purpose": "leads the water up to the delivery valve",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    200.0,
+    200.0,
+    196.5
+   ],
+   "volume_cm3": 434.45,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "riser_floor_a",
+   "name": "Floor of the riser beside the drive pipe, left",
+   "material": "PETG",
+   "purpose": "closes the form between sewer pipe and drive pipe",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    165.5,
+    48.7,
+    93.8
+   ],
+   "volume_cm3": 34.76,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "print": {
+    "orient": "flat",
+    "walls": 4,
+    "infill": 40,
+    "brim": 0,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Glued in with silicone, stays in the concrete.",
+    "size_mm": [
+     185.9,
+     48.7,
+     26.0
+    ],
+    "mass_g": 40.1,
+    "time_h": 1.2,
+    "steep_overhang_cm2": 0.0,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "riser_floor_b",
+   "name": "Floor of the riser beside the drive pipe, right",
+   "material": "PETG",
+   "purpose": "closes the form between sewer pipe and drive pipe",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    165.5,
+    48.7,
+    93.8
+   ],
+   "volume_cm3": 34.76,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "print": {
+    "orient": "flat",
+    "walls": 4,
+    "infill": 40,
+    "brim": 0,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Glued in with silicone, stays in the concrete.",
+    "size_mm": [
+     185.9,
+     48.7,
+     26.0
+    ],
+    "mass_g": 40.1,
+    "time_h": 1.2,
+    "steep_overhang_cm2": 0.0,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "pipe_foam",
+   "name": "Soft foam tape 3 mm around drive pipe and collar",
+   "material": "PE foam",
+   "purpose": "keeps the pulses of the pipe away from the concrete",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    401.0,
+    131.0,
+    263.8
+   ],
+   "volume_cm3": 222.18,
+   "valid": true,
+   "solids": 4,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stirrup",
+   "name": "Closed ring of reinforcing steel 8 mm, 632 x 342 mm",
+   "material": "steel",
+   "purpose": "holds the block together even if the concrete cracks",
+   "qty": 5,
+   "turns": false,
+   "size_mm": [
+    640.0,
+    350.0,
+    8.0
+   ],
+   "volume_cm3": 97.03,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -27.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -190.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -250.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -310.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -385.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tie_bar",
+   "name": "Reinforcing steel 8 mm, 340 mm, between riser and chamber",
+   "material": "steel",
+   "purpose": "second line across the block",
+   "qty": 3,
+   "turns": false,
+   "size_mm": [
+    8.0,
+    340.0,
+    8.0
+   ],
+   "volume_cm3": 16.98,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -173.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -40.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -173.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -100.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -173.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -330.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "drive_pipe",
+   "name": "Drive pipe PVC-U 110 x 6.6, PN 16, 5 m",
+   "material": "PVC-U",
+   "purpose": "the moving water in it is the hammer",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    4677.1,
+    110.0,
+    1974.9
+   ],
+   "volume_cm3": 10512.89,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pipe_joint",
+   "name": "Glue coupler 110, PN 16, first joint of the drive pipe, 250 mm outside the block",
+   "material": "PVC-U",
+   "purpose": "the pipe behind it can be cut off and replaced",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    159.8,
+    124.9,
+    161.4
+   ],
+   "volume_cm3": 328.14,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snifter_tube",
+   "name": "Copper tube 8 x 1, 110 mm, bent once, cast in",
+   "material": "copper",
+   "purpose": "lets a sip of air in at every beat",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    8.0,
+    72.9,
+    35.0
+   ],
+   "volume_cm3": 2.21,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "snifter_top",
+   "name": "Copper tube 8 x 1, 300 mm, with sleeve, small check valve and clamp",
+   "material": "copper",
+   "purpose": "keeps the air vessel full; lies above the splash water",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    18.0,
+    18.0,
+    300.0
+   ],
+   "volume_cm3": 14.27,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -322.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       160.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rod_lid",
+   "name": "Threaded rod M16 x 350, stainless, with 2 nuts and 2 washers",
+   "material": "stainless steel",
+   "purpose": "holds the lid",
+   "qty": 8,
+   "turns": false,
+   "size_mm": [
+    50.0,
+    50.0,
+    350.0
+   ],
+   "volume_cm3": 86.64,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       147.016076491
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       74.908432457
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       74.908432457
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       147.016076491
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -74.908432457
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       147.016076491
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -147.016076491
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       74.908432457
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -147.016076491
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -74.908432457
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -74.908432457
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -147.016076491
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       74.908432457
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -147.016076491
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       147.016076491
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -74.908432457
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rod_vessel",
+   "name": "Threaded rod M12 x 690, stainless, with nut and washer",
+   "material": "stainless steel",
+   "purpose": "holds delivery plate and air vessel",
+   "qty": 4,
+   "turns": false,
+   "size_mm": [
+    24.0,
+    24.0,
+    690.0
+   ],
+   "volume_cm3": 80.83,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -414.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -92.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -414.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       92.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -230.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -92.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -230.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       92.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "anchor_vessel",
+   "name": "Threaded rod M12 x 265, stainless, with coupling nut M12 x 36, nut and washer, cast in",
+   "material": "stainless steel",
+   "purpose": "anchor of the air vessel; nothing sticks out when the block is turned over",
+   "qty": 4,
+   "turns": false,
+   "size_mm": [
+    36.0,
+    36.0,
+    283.0
+   ],
+   "volume_cm3": 41.91,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -414.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -92.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -414.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       92.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -230.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -92.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -230.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       92.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lid",
+   "name": "Lid, steel 15 mm, zinc-plated or painted",
+   "material": "steel",
+   "purpose": "carries the four waste valves",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    370.0,
+    370.0,
+    15.0
+   ],
+   "volume_cm3": 1831.26,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sensor_plug",
+   "name": "Plug G 1/4 with seal, or the pressure sensor during the test",
+   "material": "stainless steel",
+   "purpose": "closes the hole for the pressure sensor",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    18.0,
+    18.0,
+    17.0
+   ],
+   "volume_cm3": 2.86,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -92.718385457
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -37.460659342
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lid_gasket",
+   "name": "Rubber NR/SBR 5 mm with fabric, under the lid",
+   "material": "rubber",
+   "purpose": "seal",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    370.0,
+    370.0,
+    5.0
+   ],
+   "volume_cm3": 428.97,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delivery_plate",
+   "name": "Plate of the delivery valve, steel 15 mm",
+   "material": "steel",
+   "purpose": "carries the three delivery valves",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    240.0,
+    240.0,
+    15.0
+   ],
+   "volume_cm3": 711.31,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "delivery_gasket",
+   "name": "Rubber NR/SBR 5 mm with fabric, under the delivery plate",
+   "material": "rubber",
+   "purpose": "seal",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    240.0,
+    240.0,
+    5.0
+   ],
+   "volume_cm3": 142.54,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vessel",
+   "name": "Air vessel: steel tube 193.7 x 6.3, 600 mm, painted inside and outside",
+   "material": "steel",
+   "purpose": "turns pushes into a steady flow",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    193.6,
+    193.6,
+    600.0
+   ],
+   "volume_cm3": 2221.73,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -322.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vessel_gasket",
+   "name": "Rubber ring NR/SBR 5 mm, 200 / 176",
+   "material": "rubber",
+   "purpose": "seal at both ends of the vessel",
+   "qty": 2,
+   "turns": false,
+   "size_mm": [
+    200.0,
+    200.0,
+    5.0
+   ],
+   "volume_cm3": 35.42,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -322.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -322.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       625.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "top_plate",
+   "name": "Top plate, steel 15 mm",
+   "material": "steel",
+   "purpose": "closes the vessel, carries outlet, gauge and vent cock",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    240.0,
+    240.0,
+    15.0
+   ],
+   "volume_cm3": 804.2,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dip_tube",
+   "name": "Outlet: tank connector 50 mm, dip tube PVC-U 50 x 3.7, tee 50 with 1 inch branch",
+   "material": "PVC-U",
+   "purpose": "takes water, never air; sets the water level",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    97.0,
+    90.0,
+    655.0
+   ],
+   "volume_cm3": 578.31,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -322.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "gauge",
+   "name": "Pressure gauge 0 to 4 bar, G 1/4",
+   "material": "steel",
+   "purpose": "shows the pressure behind the ram",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    62.0,
+    24.0,
+    101.0
+   ],
+   "volume_cm3": 77.41,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -256.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       645.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "relief_valve",
+   "name": "Safety valve, adjustable, 1 inch, set to 1.3 bar",
+   "material": "steel",
+   "purpose": "opens when the outlet is blocked: keeps the hits small and the voltage of the generator below 60 V; no tap between it and the vessel",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    69.0,
+    69.0,
+    112.0
+   ],
+   "volume_cm3": 210.34,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -374.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       740.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vent_cock",
+   "name": "Vent cock G 1/4",
+   "material": "steel",
+   "purpose": "lets the pressure out before anybody opens a nut",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    16.2,
+    33.0,
+    38.0
+   ],
+   "volume_cm3": 5.81,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -322.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       66.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       645.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "disc",
+   "name": "Disc of the waste valve, POM 80 x 12 (for the first test printed in PETG)",
+   "material": "POM",
+   "purpose": "closes one hole",
+   "qty": 4,
+   "turns": true,
+   "size_mm": [
+    80.0,
+    80.0,
+    12.0
+   ],
+   "volume_cm3": 58.2,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -32.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -32.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -32.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -32.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "print": {
+    "orient": "flat",
+    "walls": 6,
+    "infill": 100,
+    "brim": 0,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Only for the test. For day and night cut them from POM.",
+    "size_mm": [
+     80.0,
+     80.0,
+     12.0
+    ],
+    "mass_g": 82.1,
+    "time_h": 2.0,
+    "steep_overhang_cm2": 0.0,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "disc_delivery",
+   "name": "Disc of the delivery valve, POM 75 x 10 (for the first test printed in PETG)",
+   "material": "POM",
+   "purpose": "closes one hole",
+   "qty": 3,
+   "turns": true,
+   "size_mm": [
+    75.0,
+    75.0,
+    10.0
+   ],
+   "volume_cm3": 42.4,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       25.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       25.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       25.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "print": {
+    "orient": "flat",
+    "walls": 6,
+    "infill": 100,
+    "brim": 0,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Only for the test. For day and night cut them from POM.",
+    "size_mm": [
+     75.0,
+     75.0,
+     10.0
+    ],
+    "mass_g": 59.8,
+    "time_h": 1.6,
+    "steep_overhang_cm2": 0.0,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "disc_rubber",
+   "name": "Rubber of the waste valve: two layers of 5 mm NR/SBR with fabric, 80 mm",
+   "material": "rubber",
+   "purpose": "seals and softens the hit; new every six months",
+   "qty": 4,
+   "turns": true,
+   "size_mm": [
+    80.0,
+    80.0,
+    10.0
+   ],
+   "volume_cm3": 48.65,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rubber_delivery",
+   "name": "Rubber of the delivery valve: 5 mm NR/SBR with fabric, 75 mm",
+   "material": "rubber",
+   "purpose": "seals and softens the hit; new every six months",
+   "qty": 3,
+   "turns": true,
+   "size_mm": [
+    75.0,
+    75.0,
+    5.0
+   ],
+   "volume_cm3": 21.28,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "washer_thick",
+   "name": "Washer M8, 21 x 4 (DIN 7349), stainless",
+   "material": "stainless steel",
+   "purpose": "clamps disc and tube",
+   "qty": 17,
+   "turns": true,
+   "size_mm": [
+    21.0,
+    21.0,
+    4.0
+   ],
+   "volume_cm3": 1.16,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -36.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -10.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -36.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -10.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -36.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -10.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -36.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -10.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       16.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       35.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       97.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       16.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       35.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       97.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       16.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       35.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       97.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "washer_24",
+   "name": "Washer M8, 24 x 2 (DIN 9021), stainless",
+   "material": "stainless steel",
+   "purpose": "stops the waste valve on the rubber; one more below the lock nut of every knob",
+   "qty": 7,
+   "turns": true,
+   "size_mm": [
+    24.0,
+    24.0,
+    2.0
+   ],
+   "volume_cm3": 0.79,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       134.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       128.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       128.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       128.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       159.4
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       158.4
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       157.4
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tube_waste",
+   "name": "Tube above the disc, waste valve: stainless 14 x 2, 134 mm",
+   "material": "stainless steel",
+   "purpose": "slides in the guide, its length sets the stroke of 15 mm; carries more than half of every hit",
+   "qty": 3,
+   "turns": true,
+   "size_mm": [
+    14.0,
+    14.0,
+    134.0
+   ],
+   "volume_cm3": 10.1,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -6.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -6.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -6.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tube_first",
+   "name": "Tube above the disc, valve 1: stainless 14 x 2, 140 mm",
+   "material": "stainless steel",
+   "purpose": "6 mm longer, because valve 1 stops on three rubber rings",
+   "qty": 1,
+   "turns": true,
+   "size_mm": [
+    14.0,
+    14.0,
+    140.0
+   ],
+   "volume_cm3": 10.55,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -6.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tube_waste_in",
+   "name": "Tube inside disc and rubber, waste valve: stainless 14 x 2, 21.5 mm",
+   "material": "stainless steel",
+   "purpose": "steel on steel from nut to nut, so the thread does not work alone",
+   "qty": 4,
+   "turns": true,
+   "size_mm": [
+    14.0,
+    14.0,
+    21.5
+   ],
+   "volume_cm3": 1.62,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -32.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -32.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -32.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       -32.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tube_delivery",
+   "name": "Tube above the disc, delivery valve: stainless 14 x 2, 58 mm",
+   "material": "stainless steel",
+   "purpose": "slides in the guide",
+   "qty": 3,
+   "turns": true,
+   "size_mm": [
+    14.0,
+    14.0,
+    58.0
+   ],
+   "volume_cm3": 4.37,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       39.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       39.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       39.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tube_delivery_in",
+   "name": "Tube inside disc and rubber, delivery valve: stainless 14 x 2, 14.5 mm",
+   "material": "stainless steel",
+   "purpose": "steel on steel from nut to nut",
+   "qty": 3,
+   "turns": true,
+   "size_mm": [
+    14.0,
+    14.0,
+    14.5
+   ],
+   "volume_cm3": 1.09,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       20.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stem_waste",
+   "name": "Threaded rod M8, stainless, 220 mm, with 2 nuts",
+   "material": "stainless steel",
+   "purpose": "joins disc, tubes and knob; new every 6 months",
+   "qty": 3,
+   "turns": true,
+   "size_mm": [
+    15.0,
+    13.0,
+    220.0
+   ],
+   "volume_cm3": 12.3,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stem_first",
+   "name": "Threaded rod M8, stainless, 210 mm, with 3 nuts, for valve 1",
+   "material": "stainless steel",
+   "purpose": "10 mm shorter, its upper nut sits 6 mm higher, the third nut locks the magnet cup; new every 6 months",
+   "qty": 1,
+   "turns": true,
+   "size_mm": [
+    15.0,
+    13.0,
+    210.0
+   ],
+   "volume_cm3": 12.42,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stem_delivery",
+   "name": "Threaded rod M8, stainless, 110 mm, with 2 nuts",
+   "material": "stainless steel",
+   "purpose": "joins disc and tubes",
+   "qty": 3,
+   "turns": true,
+   "size_mm": [
+    15.0,
+    13.0,
+    110.0
+   ],
+   "volume_cm3": 6.78,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "spring",
+   "name": "Compression spring, stainless, wire 1.0, 24 mm, 40 mm long, 0.2 N/mm",
+   "material": "stainless steel",
+   "purpose": "shuts the delivery valve before the water turns back",
+   "qty": 3,
+   "turns": false,
+   "size_mm": [
+    25.0,
+    25.0,
+    25.0
+   ],
+   "volume_cm3": 0.32,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       35.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       35.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       35.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stroke_ring",
+   "name": "Stroke ring 8 mm",
+   "material": "PETG",
+   "purpose": "stops the delivery valve after 10 mm",
+   "qty": 3,
+   "turns": true,
+   "size_mm": [
+    21.8,
+    21.8,
+    8.0
+   ],
+   "volume_cm3": 1.65,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       39.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       39.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       39.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "print": {
+    "orient": "flat",
+    "walls": 5,
+    "infill": 100,
+    "brim": 0,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Glue the rubber ring of 3 mm on top.",
+    "size_mm": [
+     21.8,
+     21.8,
+     8.0
+    ],
+    "mass_g": 2.1,
+    "time_h": 0.3,
+    "steep_overhang_cm2": 0.0,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "stroke_rubber",
+   "name": "Rubber ring 3 mm on the stroke ring, 22 / 15",
+   "material": "rubber",
+   "purpose": "softens the stop of the delivery valve",
+   "qty": 3,
+   "turns": true,
+   "size_mm": [
+    21.8,
+    21.8,
+    3.0
+   ],
+   "volume_cm3": 0.62,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       47.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       47.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       47.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bush",
+   "name": "Plastic bush 14 / 16 x 20, for wet use",
+   "material": "iglidur",
+   "purpose": "guide without grease",
+   "qty": 11,
+   "turns": false,
+   "size_mm": [
+    16.0,
+    16.0,
+    20.0
+   ],
+   "volume_cm3": 0.9,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       61.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       96.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       61.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       96.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       61.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       96.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       61.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       96.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       62.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -369.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       62.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -298.5
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -40.703193978
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       62.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "target_washer",
+   "name": "Washer M14, 28 x 2.5, zinc-plated steel",
+   "material": "zinc-plated steel",
+   "purpose": "the magnet pulls on it",
+   "qty": 4,
+   "turns": false,
+   "size_mm": [
+    28.0,
+    28.0,
+    2.5
+   ],
+   "volume_cm3": 1.1,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       122.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       122.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       122.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       122.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cushion",
+   "name": "Rubber ring 5 mm below the steel washer, 28 / 15",
+   "material": "rubber",
+   "purpose": "softens the stop when a valve opens",
+   "qty": 4,
+   "turns": false,
+   "size_mm": [
+    28.0,
+    28.0,
+    5.0
+   ],
+   "volume_cm3": 2.17,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       117.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       117.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       117.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       117.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bumper",
+   "name": "Rubber ring 3 mm on the steel washer, 24 / 15",
+   "material": "rubber",
+   "purpose": "softens the stop when a valve opens; three of them on valve 1",
+   "qty": 6,
+   "turns": false,
+   "size_mm": [
+    24.0,
+    24.0,
+    3.0
+   ],
+   "volume_cm3": 0.81,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       125.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       128.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       131.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       125.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       125.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       125.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "magnet_ring",
+   "name": "Ring magnet NdFeB 27 / 16 x 5, N42",
+   "material": "NdFeB",
+   "purpose": "holds the waste valve open until the water is fast",
+   "qty": 3,
+   "turns": true,
+   "size_mm": [
+    27.0,
+    27.0,
+    5.0
+   ],
+   "volume_cm3": 1.86,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       134.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       133.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       132.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "knob",
+   "name": "Knob with nut M8 from below: sets the distance of the magnet",
+   "material": "PETG",
+   "purpose": "tuning by hand; the web between its nut and the lock nut holds it in both directions, no glue",
+   "qty": 3,
+   "turns": true,
+   "size_mm": [
+    35.8,
+    35.8,
+    26.0
+   ],
+   "volume_cm3": 19.45,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       133.4
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       132.4
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       131.4
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "print": {
+    "orient": "upside down, magnet pocket up",
+    "walls": 5,
+    "infill": 100,
+    "brim": 0,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Print it in ASA. Glue the magnet in with epoxy and cover it with epoxy: water must not touch it.",
+    "size_mm": [
+     35.8,
+     35.8,
+     26.0
+    ],
+    "mass_g": 24.7,
+    "time_h": 0.9,
+    "steep_overhang_cm2": 0.0,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "knob_nuts",
+   "name": "Nut M8, stainless: one inside the knob, one on top of it",
+   "material": "stainless steel",
+   "purpose": "the web of the knob is squeezed between them",
+   "qty": 6,
+   "turns": true,
+   "size_mm": [
+    15.0,
+    13.0,
+    6.5
+   ],
+   "volume_cm3": 0.62,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       146.45
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       161.4
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       145.45
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       160.4
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       144.45
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       159.4
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "starter_cup",
+   "name": "Cup for the starter magnets, one layer, up to 2.5 m of drop",
+   "material": "PETG",
+   "purpose": "the same cup on rod 1 and, upside down, below the bar",
+   "qty": 2,
+   "turns": true,
+   "size_mm": [
+    46.0,
+    46.0,
+    23.4
+   ],
+   "volume_cm3": 27.4,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       149.5
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       -1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       215.8
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "print": {
+    "orient": "flat, magnet pocket up",
+    "walls": 5,
+    "infill": 100,
+    "brim": 0,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Print it in ASA. Ring and disc glued in with epoxy, poles against each other, faces covered with epoxy.",
+    "size_mm": [
+     46.0,
+     46.0,
+     23.4
+    ],
+    "mass_g": 34.8,
+    "time_h": 1.1,
+    "steep_overhang_cm2": 5.4,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "starter_cup_high",
+   "name": "The same cup for two layers of magnets, for 3 to 4 m of drop",
+   "material": "PETG",
+   "purpose": "takes the place of starter_cup where the drop is higher",
+   "qty": 2,
+   "turns": false,
+   "size_mm": [
+    46.0,
+    46.0,
+    29.4
+   ],
+   "volume_cm3": 30.6,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [],
+   "print": {
+    "orient": "flat, magnet pocket up",
+    "walls": 5,
+    "infill": 100,
+    "brim": 0,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Only for 3 to 4 m of drop, in place of starter_cup.",
+    "size_mm": [
+     46.0,
+     46.0,
+     29.4
+    ],
+    "mass_g": 38.9,
+    "time_h": 1.2,
+    "steep_overhang_cm2": 5.4,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "starter_nut",
+   "name": "Flange nut M8 (DIN 6923), stainless",
+   "material": "stainless steel",
+   "purpose": "sits in the slot of the cup",
+   "qty": 2,
+   "turns": true,
+   "size_mm": [
+    17.8,
+    17.8,
+    8.0
+   ],
+   "volume_cm3": 0.97,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       155.55
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       -1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       -1.0,
+       209.75
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "starter_ring",
+   "name": "Ring magnet NdFeB 40 / 23 x 6, N42",
+   "material": "NdFeB",
+   "purpose": "equal poles of the two sets face each other and push valve 1 open",
+   "qty": 2,
+   "turns": true,
+   "size_mm": [
+    40.0,
+    40.0,
+    6.0
+   ],
+   "volume_cm3": 5.04,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       166.9
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       192.4
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "starter_disc",
+   "name": "Disc magnet NdFeB 20 x 5, N42, poles the other way round than the ring",
+   "material": "NdFeB",
+   "purpose": "makes the push short: strong when the valve is shut, almost nothing when it is open",
+   "qty": 2,
+   "turns": true,
+   "size_mm": [
+    20.0,
+    20.0,
+    5.0
+   ],
+   "volume_cm3": 1.57,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       167.9
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       192.4
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "starter_bar",
+   "name": "Flat bar 80 x 12, aluminum, 350 mm, on two posts",
+   "material": "aluminum",
+   "purpose": "carries the upper magnets",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    299.1,
+    299.1,
+    12.0
+   ],
+   "volume_cm3": 329.1,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "starter_post",
+   "name": "Threaded rod M16 x 215, stainless, with coupling nut M16 x 48, 2 nuts and 2 washers",
+   "material": "stainless steel",
+   "purpose": "stands on a rod of the lid, so the block stays the same with or without the starter magnet",
+   "qty": 2,
+   "turns": false,
+   "size_mm": [
+    30.0,
+    30.0,
+    244.0
+   ],
+   "volume_cm3": 68.42,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -74.908432457
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       147.016076491
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       147.016076491
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -74.908432457
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "starter_rod",
+   "name": "Threaded rod M8, stainless, 65 mm, with 3 nuts",
+   "material": "stainless steel",
+   "purpose": "turn it to set the air between the magnets",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    15.0,
+    13.0,
+    65.0
+   ],
+   "volume_cm3": 5.14,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       46.669047558
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cage_waste",
+   "name": "Guide cage for the four waste valves",
+   "material": "PETG",
+   "purpose": "guides the stems, carries the steel washers",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    226.0,
+    226.0,
+    105.0
+   ],
+   "volume_cm3": 422.68,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "print": {
+    "orient": "upside down",
+    "walls": 6,
+    "infill": 60,
+    "brim": 4,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Print it in ASA. Feet point up. New one ready on the shelf.",
+    "size_mm": [
+     226.0,
+     226.0,
+     105.0
+    ],
+    "mass_g": 474.9,
+    "time_h": 11.8,
+    "steep_overhang_cm2": 17.5,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "cage_delivery",
+   "name": "Guide cage for the three delivery valves",
+   "material": "PETG",
+   "purpose": "guides the stems, stops the springs",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    151.0,
+    153.1,
+    65.0
+   ],
+   "volume_cm3": 148.63,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -322.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ],
+   "print": {
+    "orient": "upside down",
+    "walls": 6,
+    "infill": 60,
+    "brim": 4,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Print it in ASA.",
+    "size_mm": [
+     151.0,
+     153.1,
+     65.0
+    ],
+    "mass_g": 175.7,
+    "time_h": 4.5,
+    "steep_overhang_cm2": 0.0,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "screw_m6_waste",
+   "name": "Screw M6 x 140, stainless, hexagon head below, nut above",
+   "material": "stainless steel",
+   "purpose": "holds the cage",
+   "qty": 5,
+   "turns": false,
+   "size_mm": [
+    11.5,
+    10.0,
+    140.5
+   ],
+   "volume_cm3": 4.55,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       104.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       104.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -104.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -104.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "screw_m6_delivery",
+   "name": "Screw M6 x 100, stainless, hexagon head below, nut above",
+   "material": "stainless steel",
+   "purpose": "holds the cage",
+   "qty": 4,
+   "turns": false,
+   "size_mm": [
+    11.5,
+    10.0,
+    100.5
+   ],
+   "volume_cm3": 3.42,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -322.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -244.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       0.0
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -361.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       67.549981495
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    },
+    {
+     "heads": "A",
+     "place": [
+      [
+       1.0,
+       0.0,
+       0.0,
+       -361.0
+      ],
+      [
+       0.0,
+       1.0,
+       0.0,
+       -67.549981495
+      ],
+      [
+       0.0,
+       0.0,
+       1.0,
+       0.0
+      ],
+      [
+       0,
+       0,
+       0,
+       1
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rubber_template",
+   "name": "Cutting template for rubber discs and rings",
+   "material": "PETG",
+   "purpose": "cut around it with a knife, use the holes for the punch",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    80.0,
+    80.0,
+    4.0
+   ],
+   "volume_cm3": 18.38,
+   "valid": true,
+   "solids": 2,
+   "closed_mesh": true,
+   "copies": [],
+   "print": {
+    "orient": "flat",
+    "walls": 4,
+    "infill": 30,
+    "brim": 0,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "",
+    "size_mm": [
+     80.0,
+     80.0,
+     4.0
+    ],
+    "mass_g": 17.8,
+    "time_h": 0.7,
+    "steep_overhang_cm2": 0.0,
+    "closed_mesh": true
+   }
+  },
+  {
+   "id": "gap_gauges",
+   "name": "Six forks to set the magnet gap: 7, 8, 9, 10, 11 and 12 mm",
+   "material": "PETG",
+   "purpose": "slide one between knob and cage, turn the knob until it touches",
+   "qty": 1,
+   "turns": false,
+   "size_mm": [
+    246.0,
+    48.0,
+    11.4
+   ],
+   "volume_cm3": 46.69,
+   "valid": true,
+   "solids": 1,
+   "closed_mesh": true,
+   "copies": [],
+   "print": {
+    "orient": "flat",
+    "walls": 4,
+    "infill": 100,
+    "brim": 0,
+    "layer": 0.2,
+    "supports": "no",
+    "pattern": "gyroid",
+    "top_bottom": 5,
+    "notes": "Every fork is 0.6 mm thinner than its number, because the magnet sits 0.6 mm below the rim.",
+    "size_mm": [
+     246.0,
+     48.0,
+     11.4
+    ],
+    "mass_g": 59.3,
+    "time_h": 1.7,
+    "steep_overhang_cm2": 0.0,
+    "closed_mesh": true
+   }
+  }
+ ]
+}

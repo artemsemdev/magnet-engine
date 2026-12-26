@@ -1,0 +1,2853 @@
+{
+ "evidence": "[SIM]",
+ "worst_case_magnets_alike": {
+  "2 m": {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "spread": 0.0,
+   "equal": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.684,
+    6.245,
+    6.624
+   ],
+   "delivers_l_s": [
+    0.6,
+    0.645,
+    0.709
+   ],
+   "eff": [
+    0.481,
+    0.544,
+    0.608
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    16.253,
+    18.604
+   ],
+   "hit_j": 4.481,
+   "hit_valve_1_j": 4.481,
+   "hit_valves_2_to_4_j": 0.646,
+   "hit_open_j": 0.762,
+   "stream_all_l_s": 6.25
+  },
+  "3 m": {
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "spread": 0.0,
+   "equal": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.921,
+    6.487,
+    7.103
+   ],
+   "delivers_l_s": [
+    1.129,
+    1.242,
+    1.434
+   ],
+   "eff": [
+    0.601,
+    0.646,
+    0.746
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    15.186,
+    17.247
+   ],
+   "hit_j": 4.243,
+   "hit_valve_1_j": 4.243,
+   "hit_valves_2_to_4_j": 0.708,
+   "hit_open_j": 1.042,
+   "stream_all_l_s": 6.49
+  },
+  "4 m": {
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "spread": 0.0,
+   "equal": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    6.04,
+    6.801,
+    7.256
+   ],
+   "delivers_l_s": [
+    1.686,
+    1.865,
+    1.978
+   ],
+   "eff": [
+    0.636,
+    0.723,
+    0.816
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    14.663,
+    16.331
+   ],
+   "hit_j": 3.98,
+   "hit_valve_1_j": 3.98,
+   "hit_valves_2_to_4_j": 0.719,
+   "hit_open_j": 1.195,
+   "stream_all_l_s": 6.8
+  }
+ },
+ "outlet_shut": [
+  {
+   "relief_or_shut_outlet_bar": 1.3,
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 13.25,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.513,
+    5.311,
+    5.63
+   ],
+   "delivers_l_s": [
+    0.35,
+    0.39,
+    0.436
+   ],
+   "eff": [
+    0.481,
+    0.522,
+    0.594
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    22.66,
+    25.597
+   ],
+   "hit_j": 5.333,
+   "hit_valve_1_j": 5.333,
+   "hit_valves_2_to_4_j": 1.489,
+   "hit_open_j": 0.921,
+   "stream_all_l_s": 5.31
+  },
+  {
+   "relief_or_shut_outlet_bar": 1.5,
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 15.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.322,
+    4.925,
+    5.354
+   ],
+   "delivers_l_s": [
+    0.272,
+    0.306,
+    0.355
+   ],
+   "eff": [
+    0.454,
+    0.499,
+    0.56
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    25.165,
+    30.489
+   ],
+   "hit_j": 5.775,
+   "hit_valve_1_j": 5.775,
+   "hit_valves_2_to_4_j": 1.537,
+   "hit_open_j": 1.015,
+   "stream_all_l_s": 4.92
+  },
+  {
+   "relief_or_shut_outlet_bar": 2.0,
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 20.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    3.507,
+    3.889,
+    4.333
+   ],
+   "delivers_l_s": [
+    0.124,
+    0.146,
+    0.196
+   ],
+   "eff": [
+    0.362,
+    0.419,
+    0.511
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    32.022,
+    38.065
+   ],
+   "hit_j": 6.861,
+   "hit_valve_1_j": 6.861,
+   "hit_valves_2_to_4_j": 2.222,
+   "hit_open_j": 1.232,
+   "stream_all_l_s": 3.89
+  },
+  {
+   "relief_or_shut_outlet_bar": 2.5,
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 25.5,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    2.129,
+    2.798,
+    3.568
+   ],
+   "delivers_l_s": [
+    0.02,
+    0.055,
+    0.085
+   ],
+   "eff": [
+    0.133,
+    0.281,
+    0.325
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    38.61,
+    44.717
+   ],
+   "hit_j": 8.159,
+   "hit_valve_1_j": 8.159,
+   "hit_valves_2_to_4_j": 1.932,
+   "hit_open_j": 1.449,
+   "stream_all_l_s": 2.8
+  },
+  {
+   "relief_or_shut_outlet_bar": 2.9,
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 30.0,
+   "starter_magnet": true,
+   "runs_pct": 6,
+   "stream_l_s": [
+    2.439,
+    2.439,
+    2.439
+   ],
+   "delivers_l_s": [
+    0.011,
+    0.011,
+    0.011
+   ],
+   "eff": [
+    0.072,
+    0.072,
+    0.072
+   ],
+   "beats_min": 56,
+   "peak_m": [
+    43.576,
+    43.576
+   ],
+   "hit_j": 8.923,
+   "hit_valve_1_j": 8.923,
+   "hit_valves_2_to_4_j": 1.329,
+   "hit_open_j": 1.495,
+   "stream_all_l_s": 1.99
+  },
+  {
+   "relief_or_shut_outlet_bar": 3.9,
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 40.0,
+   "starter_magnet": true,
+   "runs_pct": 0,
+   "stream_l_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delivers_l_s": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "eff": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "beats_min": 0,
+   "peak_m": [
+    0.0,
+    0.0
+   ],
+   "hit_j": 0.0,
+   "hit_valve_1_j": 0.0,
+   "hit_valves_2_to_4_j": 0.0,
+   "hit_open_j": 0.0,
+   "stream_all_l_s": 0.2
+  },
+  {
+   "relief_or_shut_outlet_bar": 4.9,
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 50.0,
+   "starter_magnet": true,
+   "runs_pct": 0,
+   "stream_l_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delivers_l_s": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "eff": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "beats_min": 0,
+   "peak_m": [
+    0.0,
+    0.0
+   ],
+   "hit_j": 0.0,
+   "hit_valve_1_j": 0.0,
+   "hit_valves_2_to_4_j": 0.0,
+   "hit_open_j": 0.0,
+   "stream_all_l_s": -0.07
+  },
+  {
+   "relief_or_shut_outlet_bar": 1.3,
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 13.25,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.034,
+    5.811,
+    6.241
+   ],
+   "delivers_l_s": [
+    0.689,
+    0.77,
+    0.88
+   ],
+   "eff": [
+    0.576,
+    0.647,
+    0.687
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    20.411,
+    21.378
+   ],
+   "hit_j": 5.506,
+   "hit_valve_1_j": 5.506,
+   "hit_valves_2_to_4_j": 1.365,
+   "hit_open_j": 1.132,
+   "stream_all_l_s": 5.81
+  },
+  {
+   "relief_or_shut_outlet_bar": 1.5,
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 15.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.033,
+    5.604,
+    6.119
+   ],
+   "delivers_l_s": [
+    0.622,
+    0.663,
+    0.754
+   ],
+   "eff": [
+    0.574,
+    0.642,
+    0.699
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    23.505,
+    30.16
+   ],
+   "hit_j": 5.916,
+   "hit_valve_1_j": 5.916,
+   "hit_valves_2_to_4_j": 1.508,
+   "hit_open_j": 1.235,
+   "stream_all_l_s": 5.6
+  },
+  {
+   "relief_or_shut_outlet_bar": 2.0,
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 20.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.253,
+    4.894,
+    5.471
+   ],
+   "delivers_l_s": [
+    0.372,
+    0.412,
+    0.456
+   ],
+   "eff": [
+    0.556,
+    0.6,
+    0.672
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    30.546,
+    35.152
+   ],
+   "hit_j": 7.329,
+   "hit_valve_1_j": 7.329,
+   "hit_valves_2_to_4_j": 1.849,
+   "hit_open_j": 1.527,
+   "stream_all_l_s": 4.89
+  },
+  {
+   "relief_or_shut_outlet_bar": 2.5,
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 25.5,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    3.054,
+    3.908,
+    4.603
+   ],
+   "delivers_l_s": [
+    0.137,
+    0.212,
+    0.3
+   ],
+   "eff": [
+    0.403,
+    0.506,
+    0.578
+   ],
+   "beats_min": 70,
+   "peak_m": [
+    37.95,
+    42.515
+   ],
+   "hit_j": 8.808,
+   "hit_valve_1_j": 8.808,
+   "hit_valves_2_to_4_j": 5.425,
+   "hit_open_j": 1.796,
+   "stream_all_l_s": 3.91
+  },
+  {
+   "relief_or_shut_outlet_bar": 2.9,
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 30.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    2.96,
+    3.49,
+    3.872
+   ],
+   "delivers_l_s": [
+    0.114,
+    0.15,
+    0.192
+   ],
+   "eff": [
+    0.403,
+    0.469,
+    0.526
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    43.698,
+    47.036
+   ],
+   "hit_j": 9.773,
+   "hit_valve_1_j": 9.773,
+   "hit_valves_2_to_4_j": 6.227,
+   "hit_open_j": 2.01,
+   "stream_all_l_s": 3.49
+  },
+  {
+   "relief_or_shut_outlet_bar": 3.9,
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 40.0,
+   "starter_magnet": true,
+   "runs_pct": 62,
+   "stream_l_s": [
+    1.779,
+    2.421,
+    2.989
+   ],
+   "delivers_l_s": [
+    0.026,
+    0.041,
+    0.073
+   ],
+   "eff": [
+    0.183,
+    0.258,
+    0.347
+   ],
+   "beats_min": 56,
+   "peak_m": [
+    54.511,
+    56.657
+   ],
+   "hit_j": 11.464,
+   "hit_valve_1_j": 11.464,
+   "hit_valves_2_to_4_j": 1.585,
+   "hit_open_j": 2.422,
+   "stream_all_l_s": 2.12
+  },
+  {
+   "relief_or_shut_outlet_bar": 4.9,
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 50.0,
+   "starter_magnet": true,
+   "runs_pct": 0,
+   "stream_l_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delivers_l_s": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "eff": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "beats_min": 0,
+   "peak_m": [
+    0.0,
+    0.0
+   ],
+   "hit_j": 0.0,
+   "hit_valve_1_j": 0.0,
+   "hit_valves_2_to_4_j": 0.0,
+   "hit_open_j": 0.0,
+   "stream_all_l_s": 0.95
+  },
+  {
+   "relief_or_shut_outlet_bar": 1.3,
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 13.25,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.451,
+    6.038,
+    6.398
+   ],
+   "delivers_l_s": [
+    1.068,
+    1.155,
+    1.329
+   ],
+   "eff": [
+    0.621,
+    0.701,
+    0.78
+   ],
+   "beats_min": 70,
+   "peak_m": [
+    20.095,
+    23.161
+   ],
+   "hit_j": 5.478,
+   "hit_valve_1_j": 5.478,
+   "hit_valves_2_to_4_j": 1.305,
+   "hit_open_j": 1.371,
+   "stream_all_l_s": 6.04
+  },
+  {
+   "relief_or_shut_outlet_bar": 1.5,
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 15.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.187,
+    5.893,
+    6.426
+   ],
+   "delivers_l_s": [
+    0.898,
+    0.999,
+    1.133
+   ],
+   "eff": [
+    0.629,
+    0.69,
+    0.767
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    22.687,
+    24.601
+   ],
+   "hit_j": 5.937,
+   "hit_valve_1_j": 5.937,
+   "hit_valves_2_to_4_j": 1.46,
+   "hit_open_j": 1.516,
+   "stream_all_l_s": 5.89
+  },
+  {
+   "relief_or_shut_outlet_bar": 2.0,
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 20.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.761,
+    5.411,
+    5.827
+   ],
+   "delivers_l_s": [
+    0.603,
+    0.685,
+    0.773
+   ],
+   "eff": [
+    0.634,
+    0.673,
+    0.745
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    30.274,
+    31.518
+   ],
+   "hit_j": 7.421,
+   "hit_valve_1_j": 7.421,
+   "hit_valves_2_to_4_j": 1.772,
+   "hit_open_j": 1.663,
+   "stream_all_l_s": 5.41
+  },
+  {
+   "relief_or_shut_outlet_bar": 2.5,
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 25.5,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    3.349,
+    4.03,
+    4.837
+   ],
+   "delivers_l_s": [
+    0.24,
+    0.348,
+    0.439
+   ],
+   "eff": [
+    0.476,
+    0.579,
+    0.669
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    37.53,
+    39.998
+   ],
+   "hit_j": 9.852,
+   "hit_valve_1_j": 9.852,
+   "hit_valves_2_to_4_j": 5.604,
+   "hit_open_j": 2.174,
+   "stream_all_l_s": 4.03
+  },
+  {
+   "relief_or_shut_outlet_bar": 2.9,
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 30.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    3.569,
+    4.265,
+    4.696
+   ],
+   "delivers_l_s": [
+    0.285,
+    0.321,
+    0.378
+   ],
+   "eff": [
+    0.531,
+    0.615,
+    0.696
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    43.105,
+    45.452
+   ],
+   "hit_j": 9.858,
+   "hit_valve_1_j": 9.858,
+   "hit_valves_2_to_4_j": 3.214,
+   "hit_open_j": 2.359,
+   "stream_all_l_s": 4.27
+  },
+  {
+   "relief_or_shut_outlet_bar": 3.9,
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 40.0,
+   "starter_magnet": true,
+   "runs_pct": 44,
+   "stream_l_s": [
+    1.609,
+    2.905,
+    3.306
+   ],
+   "delivers_l_s": [
+    0.023,
+    0.089,
+    0.182
+   ],
+   "eff": [
+    0.136,
+    0.317,
+    0.594
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    55.932,
+    57.605
+   ],
+   "hit_j": 12.939,
+   "hit_valve_1_j": 12.939,
+   "hit_valves_2_to_4_j": 4.839,
+   "hit_open_j": 2.486,
+   "stream_all_l_s": 2.88
+  },
+  {
+   "relief_or_shut_outlet_bar": 4.9,
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 50.0,
+   "starter_magnet": true,
+   "runs_pct": 0,
+   "stream_l_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delivers_l_s": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "eff": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "beats_min": 0,
+   "peak_m": [
+    0.0,
+    0.0
+   ],
+   "hit_j": 0.0,
+   "hit_valve_1_j": 0.0,
+   "hit_valves_2_to_4_j": 0.0,
+   "hit_open_j": 0.0,
+   "stream_all_l_s": 1.99
+  }
+ ],
+ "valve_table": {
+  "opening_mm": [
+   2.0,
+   4.0,
+   6.0,
+   8.0,
+   11.0,
+   15.0,
+   20.0
+  ],
+  "loss": [
+   85.25,
+   27.43,
+   16.7,
+   11.95,
+   8.3,
+   5.97,
+   4.7
+  ],
+  "force_share": [
+   0.866,
+   0.713,
+   0.58,
+   0.488,
+   0.389,
+   0.3,
+   0.222
+  ]
+ },
+ "one_valve": {
+  "moving_kg": 0.422,
+  "valve_1_kg": 0.463,
+  "valve_1_two_layers_kg": 0.517,
+  "weight_in_water_n": 2.59,
+  "magnet_pull_n": {
+   "5": 5.0,
+   "6": 3.36,
+   "7": 2.35,
+   "8": 1.7,
+   "9": 1.27,
+   "10": 0.97,
+   "12": 0.6,
+   "15": 0.32,
+   "20": 0.13
+  }
+ },
+ "knob": [
+  {
+   "smallest_gap_mm": 15,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.299,
+    4.795,
+    5.319
+   ],
+   "delivers_l_s": [
+    0.437,
+    0.531,
+    0.608
+   ],
+   "eff": [
+    0.525,
+    0.574,
+    0.636
+   ],
+   "beats_min": 84,
+   "peak_m": [
+    16.557,
+    20.449
+   ],
+   "hit_j": 4.016,
+   "hit_valve_1_j": 4.016,
+   "hit_valves_2_to_4_j": 0.736,
+   "hit_open_j": 0.778,
+   "stream_all_l_s": 4.79
+  },
+  {
+   "smallest_gap_mm": 12,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.398,
+    5.074,
+    5.364
+   ],
+   "delivers_l_s": [
+    0.477,
+    0.532,
+    0.624
+   ],
+   "eff": [
+    0.516,
+    0.563,
+    0.624
+   ],
+   "beats_min": 84,
+   "peak_m": [
+    16.388,
+    20.073
+   ],
+   "hit_j": 4.072,
+   "hit_valve_1_j": 4.072,
+   "hit_valves_2_to_4_j": 0.8,
+   "hit_open_j": 0.777,
+   "stream_all_l_s": 5.07
+  },
+  {
+   "smallest_gap_mm": 10,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.673,
+    5.145,
+    5.673
+   ],
+   "delivers_l_s": [
+    0.499,
+    0.57,
+    0.68
+   ],
+   "eff": [
+    0.516,
+    0.573,
+    0.639
+   ],
+   "beats_min": 79,
+   "peak_m": [
+    16.045,
+    19.78
+   ],
+   "hit_j": 4.169,
+   "hit_valve_1_j": 4.169,
+   "hit_valves_2_to_4_j": 0.898,
+   "hit_open_j": 0.77,
+   "stream_all_l_s": 5.14
+  },
+  {
+   "smallest_gap_mm": 9,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.777,
+    5.281,
+    5.831
+   ],
+   "delivers_l_s": [
+    0.509,
+    0.572,
+    0.682
+   ],
+   "eff": [
+    0.512,
+    0.555,
+    0.634
+   ],
+   "beats_min": 79,
+   "peak_m": [
+    16.352,
+    19.525
+   ],
+   "hit_j": 4.142,
+   "hit_valve_1_j": 4.142,
+   "hit_valves_2_to_4_j": 1.136,
+   "hit_open_j": 0.794,
+   "stream_all_l_s": 5.28
+  },
+  {
+   "smallest_gap_mm": 8,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.038,
+    5.368,
+    6.003
+   ],
+   "delivers_l_s": [
+    0.54,
+    0.604,
+    0.704
+   ],
+   "eff": [
+    0.531,
+    0.577,
+    0.631
+   ],
+   "beats_min": 79,
+   "peak_m": [
+    16.899,
+    20.006
+   ],
+   "hit_j": 4.148,
+   "hit_valve_1_j": 4.148,
+   "hit_valves_2_to_4_j": 1.191,
+   "hit_open_j": 0.785,
+   "stream_all_l_s": 5.37
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.111,
+    5.706,
+    6.279
+   ],
+   "delivers_l_s": [
+    0.538,
+    0.622,
+    0.697
+   ],
+   "eff": [
+    0.513,
+    0.575,
+    0.611
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    16.276,
+    19.312
+   ],
+   "hit_j": 4.12,
+   "hit_valve_1_j": 4.12,
+   "hit_valves_2_to_4_j": 1.406,
+   "hit_open_j": 0.757,
+   "stream_all_l_s": 5.71
+  }
+ ],
+ "tests_without_the_bar": [
+  {
+   "smallest_gap_mm": 10,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.361,
+    4.934,
+    5.344
+   ],
+   "delivers_l_s": [
+    0.556,
+    0.628,
+    0.687
+   ],
+   "eff": [
+    0.602,
+    0.668,
+    0.765
+   ],
+   "beats_min": 79,
+   "peak_m": [
+    17.824,
+    23.439
+   ],
+   "hit_j": 3.652,
+   "hit_valve_1_j": 2.715,
+   "hit_valves_2_to_4_j": 3.652,
+   "hit_open_j": 0.323,
+   "stream_all_l_s": 4.93
+  },
+  {
+   "smallest_gap_mm": 9,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.529,
+    5.029,
+    5.355
+   ],
+   "delivers_l_s": [
+    0.563,
+    0.626,
+    0.696
+   ],
+   "eff": [
+    0.602,
+    0.656,
+    0.734
+   ],
+   "beats_min": 79,
+   "peak_m": [
+    16.841,
+    23.006
+   ],
+   "hit_j": 3.713,
+   "hit_valve_1_j": 1.53,
+   "hit_valves_2_to_4_j": 3.713,
+   "hit_open_j": 0.344,
+   "stream_all_l_s": 5.03
+  },
+  {
+   "smallest_gap_mm": 8,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.597,
+    5.132,
+    5.632
+   ],
+   "delivers_l_s": [
+    0.559,
+    0.64,
+    0.701
+   ],
+   "eff": [
+    0.591,
+    0.652,
+    0.731
+   ],
+   "beats_min": 79,
+   "peak_m": [
+    16.781,
+    20.728
+   ],
+   "hit_j": 3.738,
+   "hit_valve_1_j": 0.522,
+   "hit_valves_2_to_4_j": 3.738,
+   "hit_open_j": 0.308,
+   "stream_all_l_s": 5.13
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.759,
+    5.27,
+    5.715
+   ],
+   "delivers_l_s": [
+    0.577,
+    0.644,
+    0.751
+   ],
+   "eff": [
+    0.586,
+    0.631,
+    0.73
+   ],
+   "beats_min": 79,
+   "peak_m": [
+    16.387,
+    21.133
+   ],
+   "hit_j": 3.77,
+   "hit_valve_1_j": 0.295,
+   "hit_valves_2_to_4_j": 3.77,
+   "hit_open_j": 0.318,
+   "stream_all_l_s": 5.27
+  }
+ ],
+ "drops_without_the_bar": [
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 3.7,
+   "drop_m": 1.5,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.333,
+    4.669,
+    5.296
+   ],
+   "delivers_l_s": [
+    0.321,
+    0.362,
+    0.413
+   ],
+   "eff": [
+    0.489,
+    0.526,
+    0.587
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    16.047,
+    20.088
+   ],
+   "hit_j": 3.654,
+   "hit_valve_1_j": 0.204,
+   "hit_valves_2_to_4_j": 3.654,
+   "hit_open_j": 0.381,
+   "stream_all_l_s": 4.67
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.759,
+    5.27,
+    5.715
+   ],
+   "delivers_l_s": [
+    0.577,
+    0.644,
+    0.751
+   ],
+   "eff": [
+    0.586,
+    0.631,
+    0.73
+   ],
+   "beats_min": 79,
+   "peak_m": [
+    16.387,
+    21.133
+   ],
+   "hit_j": 3.77,
+   "hit_valve_1_j": 0.295,
+   "hit_valves_2_to_4_j": 3.77,
+   "hit_open_j": 0.318,
+   "stream_all_l_s": 5.27
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 6.4,
+   "drop_m": 2.5,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.99,
+    5.365,
+    5.99
+   ],
+   "delivers_l_s": [
+    0.8,
+    0.911,
+    1.018
+   ],
+   "eff": [
+    0.645,
+    0.699,
+    0.756
+   ],
+   "beats_min": 76,
+   "peak_m": [
+    16.596,
+    21.219
+   ],
+   "hit_j": 3.929,
+   "hit_valve_1_j": 0.477,
+   "hit_valves_2_to_4_j": 3.929,
+   "hit_open_j": 0.342,
+   "stream_all_l_s": 5.36
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.277,
+    5.761,
+    6.317
+   ],
+   "delivers_l_s": [
+    1.061,
+    1.215,
+    1.336
+   ],
+   "eff": [
+    0.66,
+    0.733,
+    0.824
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    15.966,
+    19.096
+   ],
+   "hit_j": 4.231,
+   "hit_valve_1_j": 1.599,
+   "hit_valves_2_to_4_j": 4.231,
+   "hit_open_j": 0.28,
+   "stream_all_l_s": 5.76
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.41,
+    5.87,
+    6.454
+   ],
+   "delivers_l_s": [
+    1.564,
+    1.691,
+    2.012
+   ],
+   "eff": [
+    0.721,
+    0.754,
+    0.853
+   ],
+   "beats_min": 67,
+   "peak_m": [
+    15.628,
+    16.853
+   ],
+   "hit_j": 4.425,
+   "hit_valve_1_j": 1.236,
+   "hit_valves_2_to_4_j": 4.425,
+   "hit_open_j": 0.358,
+   "stream_all_l_s": 5.87
+  }
+ ],
+ "pipe_length": [
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 3.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.757,
+    5.377,
+    5.798
+   ],
+   "delivers_l_s": [
+    0.381,
+    0.448,
+    0.559
+   ],
+   "eff": [
+    0.4,
+    0.434,
+    0.52
+   ],
+   "beats_min": 101,
+   "peak_m": [
+    16.187,
+    20.106
+   ],
+   "hit_j": 4.143,
+   "hit_valve_1_j": 4.143,
+   "hit_valves_2_to_4_j": 1.47,
+   "hit_open_j": 0.885,
+   "stream_all_l_s": 5.38
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 4.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.051,
+    5.595,
+    6.24
+   ],
+   "delivers_l_s": [
+    0.483,
+    0.566,
+    0.642
+   ],
+   "eff": [
+    0.467,
+    0.515,
+    0.584
+   ],
+   "beats_min": 87,
+   "peak_m": [
+    16.226,
+    20.696
+   ],
+   "hit_j": 4.115,
+   "hit_valve_1_j": 4.115,
+   "hit_valves_2_to_4_j": 1.459,
+   "hit_open_j": 0.831,
+   "stream_all_l_s": 5.6
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.111,
+    5.706,
+    6.279
+   ],
+   "delivers_l_s": [
+    0.538,
+    0.622,
+    0.697
+   ],
+   "eff": [
+    0.513,
+    0.575,
+    0.611
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    16.276,
+    19.312
+   ],
+   "hit_j": 4.12,
+   "hit_valve_1_j": 4.12,
+   "hit_valves_2_to_4_j": 1.406,
+   "hit_open_j": 0.757,
+   "stream_all_l_s": 5.71
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 6.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.225,
+    5.758,
+    6.314
+   ],
+   "delivers_l_s": [
+    0.576,
+    0.668,
+    0.764
+   ],
+   "eff": [
+    0.552,
+    0.597,
+    0.66
+   ],
+   "beats_min": 67,
+   "peak_m": [
+    15.972,
+    19.34
+   ],
+   "hit_j": 4.067,
+   "hit_valve_1_j": 4.067,
+   "hit_valves_2_to_4_j": 1.32,
+   "hit_open_j": 0.768,
+   "stream_all_l_s": 5.76
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 8.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.167,
+    5.804,
+    6.446
+   ],
+   "delivers_l_s": [
+    0.605,
+    0.699,
+    0.802
+   ],
+   "eff": [
+    0.568,
+    0.625,
+    0.716
+   ],
+   "beats_min": 51,
+   "peak_m": [
+    15.707,
+    18.039
+   ],
+   "hit_j": 4.083,
+   "hit_valve_1_j": 4.083,
+   "hit_valves_2_to_4_j": 1.235,
+   "hit_open_j": 0.75,
+   "stream_all_l_s": 5.8
+  }
+ ],
+ "drops": [
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 3.7,
+   "drop_m": 1.5,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.598,
+    5.361,
+    5.832
+   ],
+   "delivers_l_s": [
+    0.285,
+    0.353,
+    0.409
+   ],
+   "eff": [
+    0.418,
+    0.457,
+    0.515
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    16.132,
+    20.361
+   ],
+   "hit_j": 4.069,
+   "hit_valve_1_j": 4.069,
+   "hit_valves_2_to_4_j": 1.423,
+   "hit_open_j": 0.731,
+   "stream_all_l_s": 5.36
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.111,
+    5.706,
+    6.279
+   ],
+   "delivers_l_s": [
+    0.538,
+    0.622,
+    0.697
+   ],
+   "eff": [
+    0.513,
+    0.575,
+    0.611
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    16.276,
+    19.312
+   ],
+   "hit_j": 4.12,
+   "hit_valve_1_j": 4.12,
+   "hit_valves_2_to_4_j": 1.406,
+   "hit_open_j": 0.757,
+   "stream_all_l_s": 5.71
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 6.4,
+   "drop_m": 2.5,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.286,
+    5.929,
+    6.473
+   ],
+   "delivers_l_s": [
+    0.763,
+    0.904,
+    1.022
+   ],
+   "eff": [
+    0.579,
+    0.645,
+    0.719
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    16.115,
+    19.22
+   ],
+   "hit_j": 4.065,
+   "hit_valve_1_j": 4.065,
+   "hit_valves_2_to_4_j": 1.362,
+   "hit_open_j": 0.887,
+   "stream_all_l_s": 5.93
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.454,
+    6.21,
+    6.617
+   ],
+   "delivers_l_s": [
+    1.047,
+    1.144,
+    1.282
+   ],
+   "eff": [
+    0.583,
+    0.656,
+    0.744
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    15.491,
+    18.409
+   ],
+   "hit_j": 4.023,
+   "hit_valve_1_j": 4.023,
+   "hit_valves_2_to_4_j": 1.177,
+   "hit_open_j": 1.033,
+   "stream_all_l_s": 6.21
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.617,
+    6.134,
+    6.93
+   ],
+   "delivers_l_s": [
+    1.485,
+    1.736,
+    1.929
+   ],
+   "eff": [
+    0.655,
+    0.721,
+    0.789
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    14.63,
+    15.92
+   ],
+   "hit_j": 3.862,
+   "hit_valve_1_j": 3.862,
+   "hit_valves_2_to_4_j": 1.292,
+   "hit_open_j": 1.267,
+   "stream_all_l_s": 6.13
+  }
+ ],
+ "second_model_of_the_disc": [
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "disp": 1.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.466,
+    6.024,
+    6.363
+   ],
+   "delivers_l_s": [
+    0.63,
+    0.7,
+    0.781
+   ],
+   "eff": [
+    0.548,
+    0.607,
+    0.678
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    18.568,
+    19.278
+   ],
+   "hit_j": 1.715,
+   "hit_valve_1_j": 1.715,
+   "hit_valves_2_to_4_j": 0.491,
+   "hit_open_j": 0.411,
+   "stream_all_l_s": 6.02
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "disp": 1.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.911,
+    6.282,
+    6.901
+   ],
+   "delivers_l_s": [
+    1.123,
+    1.261,
+    1.413
+   ],
+   "eff": [
+    0.63,
+    0.691,
+    0.75
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    18.584,
+    19.254
+   ],
+   "hit_j": 1.872,
+   "hit_valve_1_j": 1.872,
+   "hit_valves_2_to_4_j": 0.508,
+   "hit_open_j": 0.419,
+   "stream_all_l_s": 6.28
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "disp": 1.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.957,
+    6.722,
+    7.103
+   ],
+   "delivers_l_s": [
+    1.713,
+    1.835,
+    2.086
+   ],
+   "eff": [
+    0.675,
+    0.73,
+    0.824
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    18.889,
+    19.428
+   ],
+   "hit_j": 1.767,
+   "hit_valve_1_j": 1.767,
+   "hit_valves_2_to_4_j": 0.521,
+   "hit_open_j": 0.443,
+   "stream_all_l_s": 6.72
+  }
+ ],
+ "second_model_worst_case": {
+  "2 m": {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "spread": 0.0,
+   "equal": true,
+   "disp": 1.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.87,
+    6.196,
+    6.885
+   ],
+   "delivers_l_s": [
+    0.65,
+    0.698,
+    0.795
+   ],
+   "eff": [
+    0.534,
+    0.577,
+    0.651
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    18.768,
+    19.411
+   ],
+   "hit_j": 1.932,
+   "hit_valve_1_j": 1.932,
+   "hit_valves_2_to_4_j": 0.14,
+   "hit_open_j": 0.418,
+   "stream_all_l_s": 6.2
+  },
+  "3 m": {
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "spread": 0.0,
+   "equal": true,
+   "disp": 1.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    6.184,
+    6.788,
+    7.387
+   ],
+   "delivers_l_s": [
+    1.213,
+    1.326,
+    1.5
+   ],
+   "eff": [
+    0.614,
+    0.696,
+    0.766
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    19.021,
+    19.442
+   ],
+   "hit_j": 1.967,
+   "hit_valve_1_j": 1.967,
+   "hit_valves_2_to_4_j": 0.151,
+   "hit_open_j": 0.406,
+   "stream_all_l_s": 6.79
+  },
+  "4 m": {
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "spread": 0.0,
+   "equal": true,
+   "disp": 1.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    6.24,
+    6.85,
+    7.223
+   ],
+   "delivers_l_s": [
+    1.767,
+    1.928,
+    2.037
+   ],
+   "eff": [
+    0.648,
+    0.741,
+    0.828
+   ],
+   "beats_min": 56,
+   "peak_m": [
+    19.148,
+    19.928
+   ],
+   "hit_j": 1.994,
+   "hit_valve_1_j": 1.994,
+   "hit_valves_2_to_4_j": 0.15,
+   "hit_open_j": 0.432,
+   "stream_all_l_s": 6.85
+  }
+ },
+ "is_the_peak_real": {
+  "what": "second model of the disc at 2 m of drop, finer and finer steps. Without the rubber the peak grows without end, so it is a fault of the calculation; with it the peak stays",
+  "runs": [
+   {
+    "rubber_seat": false,
+    "points_along_the_pipe": 30,
+    "peak_m": 30.1
+   },
+   {
+    "rubber_seat": false,
+    "points_along_the_pipe": 60,
+    "peak_m": 40.3
+   },
+   {
+    "rubber_seat": false,
+    "points_along_the_pipe": 120,
+    "peak_m": 52.5
+   },
+   {
+    "rubber_seat": true,
+    "points_along_the_pipe": 30,
+    "peak_m": 18.8
+   },
+   {
+    "rubber_seat": true,
+    "points_along_the_pipe": 60,
+    "peak_m": 18.7
+   },
+   {
+    "rubber_seat": true,
+    "points_along_the_pipe": 120,
+    "peak_m": 18.7
+   }
+  ]
+ },
+ "pressure": [
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 4.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.938,
+    6.624,
+    6.869
+   ],
+   "delivers_l_s": [
+    1.839,
+    2.013,
+    2.135
+   ],
+   "eff": [
+    0.585,
+    0.654,
+    0.737
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    6.264,
+    6.573
+   ],
+   "hit_j": 1.504,
+   "hit_valve_1_j": 1.504,
+   "hit_valves_2_to_4_j": 1.209,
+   "hit_open_j": 0.559,
+   "stream_all_l_s": 6.62
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 7.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.614,
+    6.318,
+    6.556
+   ],
+   "delivers_l_s": [
+    0.918,
+    0.992,
+    1.091
+   ],
+   "eff": [
+    0.546,
+    0.608,
+    0.663
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    11.146,
+    13.617
+   ],
+   "hit_j": 3.032,
+   "hit_valve_1_j": 3.032,
+   "hit_valves_2_to_4_j": 1.366,
+   "hit_open_j": 0.677,
+   "stream_all_l_s": 6.32
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.264,
+    5.735,
+    6.295
+   ],
+   "delivers_l_s": [
+    0.56,
+    0.635,
+    0.679
+   ],
+   "eff": [
+    0.511,
+    0.575,
+    0.606
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    15.701,
+    17.893
+   ],
+   "hit_j": 4.021,
+   "hit_valve_1_j": 4.021,
+   "hit_valves_2_to_4_j": 1.331,
+   "hit_open_j": 0.751,
+   "stream_all_l_s": 5.73
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 11.5,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.879,
+    5.425,
+    5.953
+   ],
+   "delivers_l_s": [
+    0.446,
+    0.493,
+    0.533
+   ],
+   "eff": [
+    0.485,
+    0.559,
+    0.605
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    18.909,
+    22.699
+   ],
+   "hit_j": 4.646,
+   "hit_valve_1_j": 4.646,
+   "hit_valves_2_to_4_j": 1.41,
+   "hit_open_j": 0.857,
+   "stream_all_l_s": 5.43
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 15.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.3,
+    4.893,
+    5.348
+   ],
+   "delivers_l_s": [
+    0.278,
+    0.31,
+    0.353
+   ],
+   "eff": [
+    0.459,
+    0.518,
+    0.565
+   ],
+   "beats_min": 70,
+   "peak_m": [
+    24.873,
+    31.976
+   ],
+   "hit_j": 5.763,
+   "hit_valve_1_j": 5.763,
+   "hit_valves_2_to_4_j": 1.531,
+   "hit_open_j": 1.014,
+   "stream_all_l_s": 4.89
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 20.0,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    3.501,
+    3.918,
+    4.315
+   ],
+   "delivers_l_s": [
+    0.124,
+    0.149,
+    0.195
+   ],
+   "eff": [
+    0.364,
+    0.425,
+    0.509
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    31.969,
+    37.81
+   ],
+   "hit_j": 6.891,
+   "hit_valve_1_j": 6.891,
+   "hit_valves_2_to_4_j": 1.9,
+   "hit_open_j": 1.224,
+   "stream_all_l_s": 3.92
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 30.0,
+   "starter_magnet": true,
+   "runs_pct": 5,
+   "stream_l_s": [
+    2.439,
+    2.439,
+    2.439
+   ],
+   "delivers_l_s": [
+    0.011,
+    0.011,
+    0.011
+   ],
+   "eff": [
+    0.072,
+    0.072,
+    0.072
+   ],
+   "beats_min": 56,
+   "peak_m": [
+    43.576,
+    43.576
+   ],
+   "hit_j": 8.923,
+   "hit_valve_1_j": 8.923,
+   "hit_valves_2_to_4_j": 1.329,
+   "hit_open_j": 1.495,
+   "stream_all_l_s": 1.85
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 45.0,
+   "starter_magnet": true,
+   "runs_pct": 0,
+   "stream_l_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delivers_l_s": [
+    -0.0,
+    -0.0,
+    0.0
+   ],
+   "eff": [
+    0.0,
+    -0.0,
+    0.0
+   ],
+   "beats_min": 0,
+   "peak_m": [
+    0.0,
+    0.0
+   ],
+   "hit_j": 0.0,
+   "hit_valve_1_j": 0.0,
+   "hit_valves_2_to_4_j": 0.0,
+   "hit_open_j": 0.0,
+   "stream_all_l_s": -0.18
+  }
+ ],
+ "pressure_without_the_bar": [
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 4.0,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.729,
+    5.959,
+    6.465
+   ],
+   "delivers_l_s": [
+    1.822,
+    1.971,
+    2.151
+   ],
+   "eff": [
+    0.631,
+    0.699,
+    0.748
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    6.989,
+    7.578
+   ],
+   "hit_j": 1.86,
+   "hit_valve_1_j": 0.147,
+   "hit_valves_2_to_4_j": 1.86,
+   "hit_open_j": 0.107,
+   "stream_all_l_s": 5.96
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 7.0,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.356,
+    5.64,
+    6.099
+   ],
+   "delivers_l_s": [
+    0.938,
+    1.016,
+    1.132
+   ],
+   "eff": [
+    0.616,
+    0.667,
+    0.718
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    11.057,
+    12.958
+   ],
+   "hit_j": 2.82,
+   "hit_valve_1_j": 0.22,
+   "hit_valves_2_to_4_j": 2.82,
+   "hit_open_j": 0.182,
+   "stream_all_l_s": 5.64
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.907,
+    5.289,
+    5.715
+   ],
+   "delivers_l_s": [
+    0.589,
+    0.644,
+    0.741
+   ],
+   "eff": [
+    0.598,
+    0.63,
+    0.726
+   ],
+   "beats_min": 79,
+   "peak_m": [
+    16.821,
+    21.029
+   ],
+   "hit_j": 3.775,
+   "hit_valve_1_j": 0.278,
+   "hit_valves_2_to_4_j": 3.775,
+   "hit_open_j": 0.316,
+   "stream_all_l_s": 5.29
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 11.5,
+   "starter_magnet": false,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.496,
+    4.889,
+    5.497
+   ],
+   "delivers_l_s": [
+    0.463,
+    0.494,
+    0.599
+   ],
+   "eff": [
+    0.582,
+    0.61,
+    0.693
+   ],
+   "beats_min": 79,
+   "peak_m": [
+    18.5,
+    23.178
+   ],
+   "hit_j": 4.367,
+   "hit_valve_1_j": 0.28,
+   "hit_valves_2_to_4_j": 4.367,
+   "hit_open_j": 0.374,
+   "stream_all_l_s": 4.89
+  }
+ ],
+ "first_plan_four_equal_valves": [
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "spread": 0.0,
+   "equal": "all four",
+   "disp": 0.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.593,
+    6.163,
+    6.556
+   ],
+   "delivers_l_s": [
+    0.652,
+    0.727,
+    0.794
+   ],
+   "eff": [
+    0.545,
+    0.621,
+    0.706
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    30.092,
+    32.658
+   ],
+   "hit_j": 2.356,
+   "hit_valve_1_j": 2.356,
+   "hit_valves_2_to_4_j": 2.356,
+   "hit_open_j": 0.322,
+   "stream_all_l_s": 6.16
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "spread": 0.0,
+   "equal": "all four",
+   "disp": 1.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.854,
+    6.215,
+    6.854
+   ],
+   "delivers_l_s": [
+    0.744,
+    0.796,
+    0.944
+   ],
+   "eff": [
+    0.623,
+    0.661,
+    0.74
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    19.179,
+    19.793
+   ],
+   "hit_j": 0.176,
+   "hit_valve_1_j": 0.176,
+   "hit_valves_2_to_4_j": 0.176,
+   "hit_open_j": 0.04,
+   "stream_all_l_s": 6.21
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "spread": 0.0,
+   "equal": "all four",
+   "disp": 0.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.832,
+    6.438,
+    6.824
+   ],
+   "delivers_l_s": [
+    1.227,
+    1.348,
+    1.469
+   ],
+   "eff": [
+    0.654,
+    0.725,
+    0.803
+   ],
+   "beats_min": 68,
+   "peak_m": [
+    27.451,
+    28.431
+   ],
+   "hit_j": 2.472,
+   "hit_valve_1_j": 2.472,
+   "hit_valves_2_to_4_j": 2.472,
+   "hit_open_j": 0.303,
+   "stream_all_l_s": 6.44
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 7.7,
+   "drop_m": 3.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "spread": 0.0,
+   "equal": "all four",
+   "disp": 1.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.963,
+    6.682,
+    7.307
+   ],
+   "delivers_l_s": [
+    1.312,
+    1.419,
+    1.591
+   ],
+   "eff": [
+    0.657,
+    0.769,
+    0.819
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    19.645,
+    20.267
+   ],
+   "hit_j": 0.188,
+   "hit_valve_1_j": 0.188,
+   "hit_valves_2_to_4_j": 0.188,
+   "hit_open_j": 0.031,
+   "stream_all_l_s": 6.68
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "spread": 0.0,
+   "equal": "all four",
+   "disp": 0.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.906,
+    6.589,
+    7.094
+   ],
+   "delivers_l_s": [
+    1.77,
+    1.961,
+    2.079
+   ],
+   "eff": [
+    0.678,
+    0.768,
+    0.876
+   ],
+   "beats_min": 62,
+   "peak_m": [
+    25.598,
+    27.017
+   ],
+   "hit_j": 2.555,
+   "hit_valve_1_j": 2.555,
+   "hit_valves_2_to_4_j": 2.555,
+   "hit_open_j": 0.254,
+   "stream_all_l_s": 6.59
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 10.4,
+   "drop_m": 4.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "spread": 0.0,
+   "equal": "all four",
+   "disp": 1.0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    6.182,
+    6.818,
+    7.191
+   ],
+   "delivers_l_s": [
+    1.861,
+    1.996,
+    2.23
+   ],
+   "eff": [
+    0.689,
+    0.78,
+    0.868
+   ],
+   "beats_min": 56,
+   "peak_m": [
+    19.622,
+    20.589
+   ],
+   "hit_j": 0.196,
+   "hit_valve_1_j": 0.196,
+   "hit_valves_2_to_4_j": 0.196,
+   "hit_open_j": 0.025,
+   "stream_all_l_s": 6.82
+  }
+ ],
+ "faults": [
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.264,
+    5.735,
+    6.295
+   ],
+   "delivers_l_s": [
+    0.56,
+    0.635,
+    0.679
+   ],
+   "eff": [
+    0.511,
+    0.575,
+    0.606
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    15.701,
+    17.893
+   ],
+   "hit_j": 4.021,
+   "hit_valve_1_j": 4.021,
+   "hit_valves_2_to_4_j": 1.331,
+   "hit_open_j": 0.751,
+   "stream_all_l_s": 5.73,
+   "name": "healthy"
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 1.5,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.054,
+    5.589,
+    5.902
+   ],
+   "delivers_l_s": [
+    0.375,
+    0.411,
+    0.446
+   ],
+   "eff": [
+    0.453,
+    0.516,
+    0.573
+   ],
+   "beats_min": 56,
+   "peak_m": [
+    15.633,
+    18.676
+   ],
+   "hit_j": 3.887,
+   "hit_valve_1_j": 3.887,
+   "hit_valves_2_to_4_j": 1.207,
+   "hit_open_j": 0.757,
+   "stream_all_l_s": 5.59,
+   "name": "pond 25 % lower"
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 1.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "runs_pct": 100,
+   "stream_l_s": [
+    4.814,
+    5.556,
+    6.138
+   ],
+   "delivers_l_s": [
+    0.196,
+    0.218,
+    0.242
+   ],
+   "eff": [
+    0.35,
+    0.398,
+    0.509
+   ],
+   "beats_min": 39,
+   "peak_m": [
+    15.66,
+    17.471
+   ],
+   "hit_j": 3.752,
+   "hit_valve_1_j": 3.752,
+   "hit_valves_2_to_4_j": 0.863,
+   "hit_open_j": 0.77,
+   "stream_all_l_s": 5.56,
+   "name": "pond 50 % lower"
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "leak": 2e-05,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.299,
+    5.887,
+    6.375
+   ],
+   "delivers_l_s": [
+    0.556,
+    0.62,
+    0.697
+   ],
+   "eff": [
+    0.504,
+    0.555,
+    0.608
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    16.362,
+    19.874
+   ],
+   "hit_j": 4.022,
+   "hit_valve_1_j": 4.022,
+   "hit_valves_2_to_4_j": 1.349,
+   "hit_open_j": 0.761,
+   "stream_all_l_s": 5.89,
+   "name": "sand: gap of 0.2 cm\u00b2 stays open"
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "leak": 0.0001,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.746,
+    6.161,
+    6.735
+   ],
+   "delivers_l_s": [
+    0.52,
+    0.577,
+    0.656
+   ],
+   "eff": [
+    0.448,
+    0.486,
+    0.537
+   ],
+   "beats_min": 76,
+   "peak_m": [
+    16.304,
+    19.446
+   ],
+   "hit_j": 3.965,
+   "hit_valve_1_j": 3.965,
+   "hit_valves_2_to_4_j": 1.324,
+   "hit_open_j": 0.735,
+   "stream_all_l_s": 6.16,
+   "name": "stone: gap of 1 cm\u00b2 stays open"
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "stuck": 1,
+   "runs_pct": 0,
+   "stream_l_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delivers_l_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "eff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beats_min": 0,
+   "peak_m": [
+    0.0,
+    0.0
+   ],
+   "hit_j": 0.0,
+   "hit_valve_1_j": 0.0,
+   "hit_valves_2_to_4_j": 0.0,
+   "hit_open_j": 0.0,
+   "stream_all_l_s": 7.49,
+   "name": "one disc stuck open"
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": true,
+   "start": 0,
+   "runs_pct": 100,
+   "stream_l_s": [
+    5.264,
+    5.719,
+    6.289
+   ],
+   "delivers_l_s": [
+    0.564,
+    0.634,
+    0.681
+   ],
+   "eff": [
+    0.506,
+    0.578,
+    0.605
+   ],
+   "beats_min": 73,
+   "peak_m": [
+    16.163,
+    18.73
+   ],
+   "hit_j": 4.097,
+   "hit_valve_1_j": 4.097,
+   "hit_valves_2_to_4_j": 1.35,
+   "hit_open_j": 0.775,
+   "stream_all_l_s": 5.72,
+   "name": "all discs shut"
+  },
+  {
+   "smallest_gap_mm": 7,
+   "pipe_m": 5.0,
+   "drop_m": 2.0,
+   "pressure_m": 9.8,
+   "starter_magnet": false,
+   "start": 0,
+   "runs_pct": 0,
+   "stream_l_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "delivers_l_s": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "eff": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "beats_min": 0,
+   "peak_m": [
+    0.0,
+    0.0
+   ],
+   "hit_j": 0.0,
+   "hit_valve_1_j": 0.0,
+   "hit_valves_2_to_4_j": 0.0,
+   "hit_open_j": 0.0,
+   "stream_all_l_s": 0.0,
+   "name": "all discs shut, no starter magnet"
+  }
+ ]
+}

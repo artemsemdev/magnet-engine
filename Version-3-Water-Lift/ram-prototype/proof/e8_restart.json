@@ -1,0 +1,396 @@
+{
+ "evidence": "[CALC] and [SIM]",
+ "push_n": {
+  "here_with_charged_discs": {
+   "2.0": 219.6,
+   "4.5": 111.0,
+   "6.0": 76.3
+  },
+  "studies_autopilot": {
+   "2.0": 219.6,
+   "4.5": 111.0,
+   "6.0": 76.3
+  },
+  "disc_wrong_way_round_at_4_5_mm": 63.8
+ },
+ "restart_from_standstill": [
+  {
+   "case": "no magnet, must fail",
+   "drop_m": 2.0,
+   "gap_mm": null,
+   "layers": 0,
+   "push_on_the_shut_valve_n": 0.0,
+   "push_on_the_open_valve_n": 0.0,
+   "water_holds_it_with_n": 98.6,
+   "pushes_times_as_hard": 0.0,
+   "starts": "0 of 20",
+   "beats_min": 0.0,
+   "highest_bar": 0.0
+  },
+  {
+   "case": "magnet 2 mm too far away, must fail",
+   "drop_m": 2.0,
+   "gap_mm": 6.5,
+   "layers": 1,
+   "push_on_the_shut_valve_n": 67.6,
+   "push_on_the_open_valve_n": 3.6,
+   "water_holds_it_with_n": 98.6,
+   "pushes_times_as_hard": 0.69,
+   "starts": "0 of 20",
+   "beats_min": 0.0,
+   "highest_bar": 0.0
+  },
+  {
+   "case": "both discs glued in the wrong way round, must fail",
+   "drop_m": 2.0,
+   "gap_mm": 4.5,
+   "layers": 1,
+   "push_on_the_shut_valve_n": 63.8,
+   "push_on_the_open_valve_n": 12.8,
+   "water_holds_it_with_n": 98.6,
+   "pushes_times_as_hard": 0.65,
+   "starts": "0 of 20",
+   "beats_min": 0.0,
+   "highest_bar": 0.0
+  },
+  {
+   "case": "as built",
+   "drop_m": 1.5,
+   "gap_mm": 5.7,
+   "layers": 1,
+   "push_on_the_shut_valve_n": 82.1,
+   "push_on_the_open_valve_n": 4.1,
+   "water_holds_it_with_n": 74.0,
+   "pushes_times_as_hard": 1.11,
+   "starts": "20 of 20",
+   "beats_min": 73.1,
+   "highest_bar": 1.85
+  },
+  {
+   "case": "as built",
+   "drop_m": 2.0,
+   "gap_mm": 4.5,
+   "layers": 1,
+   "push_on_the_shut_valve_n": 111.0,
+   "push_on_the_open_valve_n": 4.9,
+   "water_holds_it_with_n": 98.6,
+   "pushes_times_as_hard": 1.13,
+   "starts": "20 of 20",
+   "beats_min": 78.7,
+   "highest_bar": 1.92
+  },
+  {
+   "case": "as built",
+   "drop_m": 2.5,
+   "gap_mm": 3.6,
+   "layers": 1,
+   "push_on_the_shut_valve_n": 140.5,
+   "push_on_the_open_valve_n": 5.7,
+   "water_holds_it_with_n": 123.3,
+   "pushes_times_as_hard": 1.14,
+   "starts": "20 of 20",
+   "beats_min": 78.7,
+   "highest_bar": 1.91
+  },
+  {
+   "case": "as built",
+   "drop_m": 3.0,
+   "gap_mm": 4.8,
+   "layers": 2,
+   "push_on_the_shut_valve_n": 166.9,
+   "push_on_the_open_valve_n": 9.9,
+   "water_holds_it_with_n": 147.9,
+   "pushes_times_as_hard": 1.13,
+   "starts": "20 of 20",
+   "beats_min": 73.1,
+   "highest_bar": 1.76
+  },
+  {
+   "case": "as built",
+   "drop_m": 4.0,
+   "gap_mm": 3.6,
+   "layers": 2,
+   "push_on_the_shut_valve_n": 223.4,
+   "push_on_the_open_valve_n": 11.8,
+   "water_holds_it_with_n": 197.2,
+   "pushes_times_as_hard": 1.13,
+   "starts": "20 of 20",
+   "beats_min": 64.7,
+   "highest_bar": 1.59
+  },
+  {
+   "case": "pond 15 % lower",
+   "drop_m": 2.0,
+   "gap_mm": 4.5,
+   "layers": 1,
+   "push_on_the_shut_valve_n": 111.0,
+   "push_on_the_open_valve_n": 4.9,
+   "water_holds_it_with_n": 83.8,
+   "pushes_times_as_hard": 1.32,
+   "starts": "20 of 20",
+   "beats_min": 67.5,
+   "highest_bar": 1.86
+  },
+  {
+   "case": "gap 0.5 mm smaller",
+   "drop_m": 2.0,
+   "gap_mm": 4.0,
+   "layers": 1,
+   "push_on_the_shut_valve_n": 126.4,
+   "push_on_the_open_valve_n": 5.4,
+   "water_holds_it_with_n": 98.6,
+   "pushes_times_as_hard": 1.28,
+   "starts": "20 of 20",
+   "beats_min": 78.7,
+   "highest_bar": 1.91
+  },
+  {
+   "case": "gap 0.5 mm larger",
+   "drop_m": 2.0,
+   "gap_mm": 5.0,
+   "layers": 1,
+   "push_on_the_shut_valve_n": 97.7,
+   "push_on_the_open_valve_n": 4.6,
+   "water_holds_it_with_n": 98.6,
+   "pushes_times_as_hard": 0.99,
+   "starts": "20 of 20",
+   "beats_min": 78.7,
+   "highest_bar": 2.03
+  },
+  {
+   "case": "gap 0.5 mm smaller",
+   "drop_m": 4.0,
+   "gap_mm": 3.1,
+   "layers": 2,
+   "push_on_the_shut_valve_n": 253.3,
+   "push_on_the_open_valve_n": 12.7,
+   "water_holds_it_with_n": 197.2,
+   "pushes_times_as_hard": 1.28,
+   "starts": "20 of 20",
+   "beats_min": 64.7,
+   "highest_bar": 1.59
+  },
+  {
+   "case": "gap 0.5 mm larger",
+   "drop_m": 4.0,
+   "gap_mm": 4.1,
+   "layers": 2,
+   "push_on_the_shut_valve_n": 197.5,
+   "push_on_the_open_valve_n": 10.9,
+   "water_holds_it_with_n": 197.2,
+   "pushes_times_as_hard": 1.0,
+   "starts": "20 of 20",
+   "beats_min": 61.9,
+   "highest_bar": 1.51
+  },
+  {
+   "case": "all four valves 60 g heavier",
+   "drop_m": 2.0,
+   "gap_mm": 4.5,
+   "layers": 1,
+   "push_on_the_shut_valve_n": 111.0,
+   "push_on_the_open_valve_n": 4.9,
+   "water_holds_it_with_n": 98.6,
+   "pushes_times_as_hard": 1.13,
+   "starts": "20 of 20",
+   "beats_min": 73.1,
+   "highest_bar": 1.83
+  },
+  {
+   "case": "air vessel almost empty: 0.25 bar behind the ram",
+   "drop_m": 2.0,
+   "gap_mm": 4.5,
+   "layers": 1,
+   "push_on_the_shut_valve_n": 111.0,
+   "push_on_the_open_valve_n": 4.9,
+   "water_holds_it_with_n": 98.6,
+   "pushes_times_as_hard": 1.13,
+   "starts": "20 of 20",
+   "beats_min": 39.4,
+   "highest_bar": 0.46
+  }
+ ],
+ "field_against_the_magnets": [
+  {
+   "drop_m": 1.5,
+   "gap_mm": 5.7,
+   "layers": 1,
+   "field_ka_m_highest_and_mean_valve_shut": {
+    "disc": [
+     850,
+     567
+    ],
+    "ring": [
+     760,
+     577
+    ]
+   },
+   "field_ka_m_highest_and_mean_rubber_squeezed_by_2_mm": {
+    "disc": [
+     910,
+     603
+    ],
+    "ring": [
+     814,
+     599
+    ]
+   },
+   "field_ka_m_highest_and_mean_valve_open": {
+    "disc": [
+     712,
+     508
+    ],
+    "ring": [
+     681,
+     538
+    ]
+   }
+  },
+  {
+   "drop_m": 2.0,
+   "gap_mm": 4.5,
+   "layers": 1,
+   "field_ka_m_highest_and_mean_valve_shut": {
+    "disc": [
+     884,
+     587
+    ],
+    "ring": [
+     788,
+     589
+    ]
+   },
+   "field_ka_m_highest_and_mean_rubber_squeezed_by_2_mm": {
+    "disc": [
+     950,
+     635
+    ],
+    "ring": [
+     862,
+     619
+    ]
+   },
+   "field_ka_m_highest_and_mean_valve_open": {
+    "disc": [
+     713,
+     509
+    ],
+    "ring": [
+     682,
+     539
+    ]
+   }
+  },
+  {
+   "drop_m": 2.5,
+   "gap_mm": 3.6,
+   "layers": 1,
+   "field_ka_m_highest_and_mean_valve_shut": {
+    "disc": [
+     913,
+     606
+    ],
+    "ring": [
+     817,
+     600
+    ]
+   },
+   "field_ka_m_highest_and_mean_rubber_squeezed_by_2_mm": {
+    "disc": [
+     981,
+     666
+    ],
+    "ring": [
+     908,
+     640
+    ]
+   },
+   "field_ka_m_highest_and_mean_valve_open": {
+    "disc": [
+     715,
+     509
+    ],
+    "ring": [
+     682,
+     539
+    ]
+   }
+  },
+  {
+   "drop_m": 3.0,
+   "gap_mm": 4.8,
+   "layers": 2,
+   "field_ka_m_highest_and_mean_valve_shut": {
+    "disc": [
+     769,
+     431
+    ],
+    "ring": [
+     717,
+     503
+    ]
+   },
+   "field_ka_m_highest_and_mean_rubber_squeezed_by_2_mm": {
+    "disc": [
+     864,
+     479
+    ],
+    "ring": [
+     801,
+     532
+    ]
+   },
+   "field_ka_m_highest_and_mean_valve_open": {
+    "disc": [
+     553,
+     357
+    ],
+    "ring": [
+     610,
+     450
+    ]
+   }
+  },
+  {
+   "drop_m": 4.0,
+   "gap_mm": 3.6,
+   "layers": 2,
+   "field_ka_m_highest_and_mean_valve_shut": {
+    "disc": [
+     824,
+     457
+    ],
+    "ring": [
+     762,
+     519
+    ]
+   },
+   "field_ka_m_highest_and_mean_rubber_squeezed_by_2_mm": {
+    "disc": [
+     929,
+     521
+    ],
+    "ring": [
+     874,
+     560
+    ]
+   },
+   "field_ka_m_highest_and_mean_valve_open": {
+    "disc": [
+     555,
+     357
+    ],
+    "ring": [
+     611,
+     451
+    ]
+   }
+  }
+ ],
+ "magnets_hold_ka_m": {
+  "N42_at_20_c": 955,
+  "N42_at_60_c": 726,
+  "N42H_at_60_c": 1028,
+  "note": "lowest values of the grades and usual loss of 0.6 % for every degree, from data sheets of makers; at the edges only, so a small part of the push would be lost, once"
+ }
+}

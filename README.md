@@ -49,6 +49,8 @@ Both generators need the battery of the last row. Calculated for a house in Germ
 
 **Not sure about your wind?** We checked 58 million measured hours from 271 weather stations: [the map of Germany, with the best regions](Version-2-Wind/where/report.md). A garden between houses is not a good place, and we say so.
 
+**Experimental:** [version 3](Version-3-Water-Lift/README.md) collects our raw studies on lifting the water ourselves. No finished machine came out of it so far.
+
 ## Why you can trust the numbers
 
 - **Checked against a NASA wind tunnel.** It measured 0.370 for a well-known test rotor. Our program gives 0.356 for the same rotor.
@@ -85,7 +87,7 @@ Did you measure something, find a mistake or build a part? [Open an issue](https
 
 ## License
 
-**Free for your home. The author must always be named.** [Magnet Engine License](LICENSE), © 2026 Artem Semenov. It covers both versions: the engineering, the drawings, the software and the media.
+**Free for your home. The author must always be named.** [Magnet Engine License](LICENSE), © 2026 Artem Semenov. It covers all versions: the engineering, the drawings, the software and the media.
 
 - Every machine, document, video or web page that uses this design, or a part of it, must carry this credit:
 

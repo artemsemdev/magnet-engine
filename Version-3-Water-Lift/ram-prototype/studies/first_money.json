@@ -1,0 +1,369 @@
+{
+ "evidence": "[SIM], prices partly ESTIMATE",
+ "first_module_eur": 609.92,
+ "further_module_eur": 520,
+ "generator_with_lean_box_eur": 1370,
+ "cooling_eur": 58,
+ "systems": [
+  {
+   "machine": "1 ram module",
+   "drop_m": 2.0,
+   "stream_l_s": 5.5,
+   "eur": 2155,
+   "watts": 31,
+   "kwh_a": 149,
+   "eur_per_yearly_kwh": 14.4,
+   "payback_y": null,
+   "eur_per_yearly_kwh_5_95": [
+    12.3,
+    19.2
+   ],
+   "watts_5_95": [
+    25,
+    36
+   ]
+  },
+  {
+   "machine": "3 ram modules",
+   "drop_m": 2.0,
+   "stream_l_s": 16.4,
+   "eur": 3245,
+   "watts": 103,
+   "kwh_a": 519,
+   "eur_per_yearly_kwh": 6.3,
+   "payback_y": 34,
+   "eur_per_yearly_kwh_5_95": [
+    5.5,
+    7.9
+   ],
+   "watts_5_95": [
+    90,
+    104
+   ]
+  },
+  {
+   "machine": "4 ram modules",
+   "drop_m": 2.0,
+   "stream_l_s": 16.4,
+   "eur": 3790,
+   "watts": 103,
+   "kwh_a": 519,
+   "eur_per_yearly_kwh": 7.3,
+   "payback_y": 46,
+   "eur_per_yearly_kwh_5_95": [
+    6.4,
+    9.3
+   ],
+   "watts_5_95": [
+    90,
+    104
+   ]
+  },
+  {
+   "machine": "6 ram modules",
+   "drop_m": 2.0,
+   "stream_l_s": 32.7,
+   "eur": 4938,
+   "watts": 200,
+   "kwh_a": 946,
+   "eur_per_yearly_kwh": 5.2,
+   "payback_y": 25,
+   "eur_per_yearly_kwh_5_95": [
+    4.6,
+    6.5
+   ],
+   "watts_5_95": [
+    178,
+    200
+   ]
+  },
+  {
+   "machine": "2 ram modules",
+   "drop_m": 3.0,
+   "stream_l_s": 11.8,
+   "eur": 2700,
+   "watts": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 5.1,
+   "payback_y": 25,
+   "eur_per_yearly_kwh_5_95": [
+    4.5,
+    6.3
+   ],
+   "watts_5_95": [
+    104,
+    104
+   ]
+  },
+  {
+   "machine": "1 ram module",
+   "drop_m": 4.0,
+   "stream_l_s": 6.3,
+   "eur": 2155,
+   "watts": 89,
+   "kwh_a": 449,
+   "eur_per_yearly_kwh": 4.8,
+   "payback_y": 22,
+   "eur_per_yearly_kwh_5_95": [
+    4.1,
+    6.0
+   ],
+   "watts_5_95": [
+    79,
+    98
+   ]
+  },
+  {
+   "machine": "2 ram modules",
+   "drop_m": 4.0,
+   "stream_l_s": 12.6,
+   "eur": 2758,
+   "watts": 174,
+   "kwh_a": 844,
+   "eur_per_yearly_kwh": 3.3,
+   "payback_y": 13,
+   "eur_per_yearly_kwh_5_95": [
+    2.8,
+    4.1
+   ],
+   "watts_5_95": [
+    155,
+    194
+   ]
+  },
+  {
+   "machine": "wheel of step 7",
+   "drop_m": 2.0,
+   "stream_l_s": 18.9,
+   "eur": 1924,
+   "watts": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 3.8,
+   "payback_y": 15
+  },
+  {
+   "machine": "wheel of step 7, if the old test was too good",
+   "drop_m": 2.0,
+   "stream_l_s": 18.9,
+   "eur": 1924,
+   "watts": 100,
+   "kwh_a": 504,
+   "eur_per_yearly_kwh": 3.8,
+   "payback_y": 15
+  },
+  {
+   "machine": "slow wheel, filled from above",
+   "drop_m": 2.0,
+   "stream_l_s": 10.0,
+   "eur": 2628,
+   "watts": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 5.2,
+   "payback_y": 21
+  },
+  {
+   "machine": "slow wheel, cautious",
+   "drop_m": 2.0,
+   "stream_l_s": 10.0,
+   "eur": 2628,
+   "watts": 79,
+   "kwh_a": 401,
+   "eur_per_yearly_kwh": 6.6,
+   "payback_y": 28
+  }
+ ],
+ "same_water": [
+  {
+   "drop_m": 2.0,
+   "stream_l_s": 6.0,
+   "ram_modules": 1,
+   "ram": {
+    "eur": 2155,
+    "watts": 31,
+    "kwh_a": 149,
+    "eur_per_yearly_kwh": 14.4,
+    "payback_y": null
+   },
+   "wheel": {
+    "eur": 1924,
+    "watts": 32,
+    "kwh_a": 152,
+    "eur_per_yearly_kwh": 12.7,
+    "payback_y": 189
+   },
+   "slow_wheel": {
+    "eur": 2628,
+    "watts": 60,
+    "kwh_a": 303,
+    "eur_per_yearly_kwh": 8.7,
+    "payback_y": 44
+   }
+  },
+  {
+   "drop_m": 2.0,
+   "stream_l_s": 12.0,
+   "ram_modules": 2,
+   "ram": {
+    "eur": 2700,
+    "watts": 69,
+    "kwh_a": 349,
+    "eur_per_yearly_kwh": 7.7,
+    "payback_y": 53
+   },
+   "wheel": {
+    "eur": 1924,
+    "watts": 64,
+    "kwh_a": 321,
+    "eur_per_yearly_kwh": 6.0,
+    "payback_y": 29
+   },
+   "slow_wheel": {
+    "eur": 2628,
+    "watts": 104,
+    "kwh_a": 526,
+    "eur_per_yearly_kwh": 5.0,
+    "payback_y": 20
+   }
+  },
+  {
+   "drop_m": 2.0,
+   "stream_l_s": 19.0,
+   "ram_modules": 3,
+   "ram": {
+    "eur": 3245,
+    "watts": 103,
+    "kwh_a": 519,
+    "eur_per_yearly_kwh": 6.3,
+    "payback_y": 34
+   },
+   "wheel": {
+    "eur": 1924,
+    "watts": 101,
+    "kwh_a": 509,
+    "eur_per_yearly_kwh": 3.8,
+    "payback_y": 15
+   },
+   "slow_wheel": {
+    "eur": 2628,
+    "watts": 104,
+    "kwh_a": 526,
+    "eur_per_yearly_kwh": 5.0,
+    "payback_y": 20
+   }
+  },
+  {
+   "drop_m": 3.0,
+   "stream_l_s": 6.0,
+   "ram_modules": 1,
+   "ram": {
+    "eur": 2155,
+    "watts": 57,
+    "kwh_a": 288,
+    "eur_per_yearly_kwh": 7.5,
+    "payback_y": 50
+   },
+   "wheel": {
+    "eur": 1924,
+    "watts": 48,
+    "kwh_a": 237,
+    "eur_per_yearly_kwh": 8.1,
+    "payback_y": 50
+   }
+  },
+  {
+   "drop_m": 3.0,
+   "stream_l_s": 12.0,
+   "ram_modules": 2,
+   "ram": {
+    "eur": 2758,
+    "watts": 114,
+    "kwh_a": 572,
+    "eur_per_yearly_kwh": 4.8,
+    "payback_y": 22
+   },
+   "wheel": {
+    "eur": 1924,
+    "watts": 95,
+    "kwh_a": 482,
+    "eur_per_yearly_kwh": 4.0,
+    "payback_y": 16
+   }
+  },
+  {
+   "drop_m": 3.0,
+   "stream_l_s": 19.0,
+   "ram_modules": 3,
+   "ram": {
+    "eur": 3303,
+    "watts": 169,
+    "kwh_a": 822,
+    "eur_per_yearly_kwh": 4.0,
+    "payback_y": 17
+   },
+   "wheel": {
+    "eur": 1982,
+    "watts": 151,
+    "kwh_a": 743,
+    "eur_per_yearly_kwh": 2.7,
+    "payback_y": 10
+   }
+  },
+  {
+   "drop_m": 4.0,
+   "stream_l_s": 6.0,
+   "ram_modules": 1,
+   "ram": {
+    "eur": 2155,
+    "watts": 84,
+    "kwh_a": 428,
+    "eur_per_yearly_kwh": 5.0,
+    "payback_y": 24
+   },
+   "wheel": {
+    "eur": 1924,
+    "watts": 64,
+    "kwh_a": 321,
+    "eur_per_yearly_kwh": 6.0,
+    "payback_y": 29
+   }
+  },
+  {
+   "drop_m": 4.0,
+   "stream_l_s": 12.0,
+   "ram_modules": 2,
+   "ram": {
+    "eur": 2758,
+    "watts": 166,
+    "kwh_a": 809,
+    "eur_per_yearly_kwh": 3.4,
+    "payback_y": 14
+   },
+   "wheel": {
+    "eur": 1982,
+    "watts": 127,
+    "kwh_a": 635,
+    "eur_per_yearly_kwh": 3.1,
+    "payback_y": 12
+   }
+  },
+  {
+   "drop_m": 4.0,
+   "stream_l_s": 19.0,
+   "ram_modules": 3,
+   "ram": {
+    "eur": 3303,
+    "watts": 200,
+    "kwh_a": 946,
+    "eur_per_yearly_kwh": 3.5,
+    "payback_y": 14
+   },
+   "wheel": {
+    "eur": 1982,
+    "watts": 200,
+    "kwh_a": 946,
+    "eur_per_yearly_kwh": 2.1,
+    "payback_y": 7
+   }
+  }
+ ]
+}

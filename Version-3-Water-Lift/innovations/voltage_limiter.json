@@ -1,0 +1,1201 @@
+{
+ "evidence": "[SIM] and [CALC], no physical test",
+ "checks": {
+  "paper_limiter": {
+   "control_band_v": 6.15,
+   "resistor_ohm": 8.33,
+   "volts": [
+    45.88,
+    46.3,
+    45.4,
+    45.96,
+    45.49,
+    47.19
+   ],
+   "measured_w_read_from_fig_9": [
+    26,
+    46,
+    12,
+    30,
+    15,
+    104
+   ],
+   "calculated_w": [
+    36,
+    54,
+    16,
+    40,
+    20,
+    95
+   ],
+   "mean_error_pct": 24,
+   "with_start_at_45p2_v": [
+    28,
+    46,
+    8,
+    31,
+    12,
+    87
+   ],
+   "can_burn_at_48v_w": 135,
+   "volts_needed_for_300_w": 50.9
+  },
+  "free_running": {
+   "volts_before_diodes": 51.5,
+   "low_drop_py": 52.8,
+   "rpm": 1694,
+   "coil_c": 55,
+   "free_running_json_c": 55
+  },
+  "trip_board": {
+   "rpm_map": 477,
+   "rpm_pulses": 470,
+   "volts": 9.0,
+   "resistor_w": 61,
+   "coil_c_at_35": 78,
+   "version_1": {
+    "rpm": 478,
+    "volts": 9.1,
+    "resistor_w": 58,
+    "audit_coil_c": 81
+   },
+   "rpm_1s_after_load_loss": 1300,
+   "version_1_rpm_1s": 1309.0
+  },
+  "pulses_against_map": {
+   "copper_w": [
+    5.71,
+    5.72
+   ]
+  },
+  "short_pulses_against_map": {
+   "rpm": [
+    194,
+    204
+   ],
+   "copper_w": [
+    18.9,
+    19.9
+   ]
+  },
+  "perfect_generator": {
+   "shaft_w": 117.4,
+   "arrives_with_friction_w": 115.7
+  },
+  "tracking": {
+   "this_script": [
+    32,
+    67,
+    100
+   ],
+   "version_1": [
+    32,
+    67,
+    100
+   ]
+  }
+ },
+ "higher_voltage": [
+  {
+   "name": "today",
+   "turns": 24,
+   "diode_v": 0.85,
+   "open_v_worst": 52.8,
+   "rpm": 932,
+   "volts": 21.3,
+   "amps": 4.7,
+   "box_w": 100.01,
+   "battery_w": 98.04,
+   "copper_w": 5.13,
+   "diode_w": 7.98,
+   "cable_w": 1.96,
+   "coil_c": 55.71,
+   "more_w": 0.0,
+   "shaft_for_same_power_w": 117.4,
+   "water_saved_pct": -0.0,
+   "water_l_s": {
+    "1.5": 26.3,
+    "2.0": 18.9,
+    "3.0": 12.1,
+    "4.0": 8.9
+   }
+  },
+  {
+   "name": "30 V",
+   "turns": 34,
+   "diode_v": 0.85,
+   "open_v_worst": 74.7,
+   "rpm": 915,
+   "volts": 30.21,
+   "amps": 3.39,
+   "box_w": 102.43,
+   "battery_w": 101.41,
+   "copper_w": 5.34,
+   "diode_w": 5.76,
+   "cable_w": 1.02,
+   "coil_c": 56.12,
+   "more_w": 3.36,
+   "shaft_for_same_power_w": 113.38,
+   "water_saved_pct": 3.4,
+   "water_l_s": {
+    "1.5": 25.4,
+    "2.0": 18.3,
+    "3.0": 11.7,
+    "4.0": 8.6
+   }
+  },
+  {
+   "name": "35 V",
+   "turns": 39,
+   "diode_v": 0.85,
+   "open_v_worst": 85.7,
+   "rpm": 911,
+   "volts": 34.72,
+   "amps": 2.97,
+   "box_w": 103.18,
+   "battery_w": 102.39,
+   "copper_w": 5.39,
+   "diode_w": 5.05,
+   "cable_w": 0.79,
+   "coil_c": 56.22,
+   "more_w": 4.35,
+   "shaft_for_same_power_w": 112.27,
+   "water_saved_pct": 4.4,
+   "water_l_s": {
+    "1.5": 25.2,
+    "2.0": 18.1,
+    "3.0": 11.6,
+    "4.0": 8.5
+   }
+  },
+  {
+   "name": "40 V",
+   "turns": 45,
+   "diode_v": 0.85,
+   "open_v_worst": 98.9,
+   "rpm": 907,
+   "volts": 40.1,
+   "amps": 2.59,
+   "box_w": 103.86,
+   "battery_w": 103.27,
+   "copper_w": 5.45,
+   "diode_w": 4.4,
+   "cable_w": 0.6,
+   "coil_c": 56.34,
+   "more_w": 5.22,
+   "shaft_for_same_power_w": 111.3,
+   "water_saved_pct": 5.2,
+   "water_l_s": {
+    "1.5": 24.9,
+    "2.0": 17.9,
+    "3.0": 11.5,
+    "4.0": 8.4
+   }
+  },
+  {
+   "name": "45 V",
+   "turns": 51,
+   "diode_v": 0.85,
+   "open_v_worst": 112.1,
+   "rpm": 904,
+   "volts": 45.49,
+   "amps": 2.29,
+   "box_w": 104.38,
+   "battery_w": 103.91,
+   "copper_w": 5.49,
+   "diode_w": 3.9,
+   "cable_w": 0.47,
+   "coil_c": 56.42,
+   "more_w": 5.87,
+   "shaft_for_same_power_w": 110.61,
+   "water_saved_pct": 5.8,
+   "water_l_s": {
+    "1.5": 24.8,
+    "2.0": 17.8,
+    "3.0": 11.4,
+    "4.0": 8.4
+   }
+  },
+  {
+   "name": "today with Schottky bridge",
+   "turns": 24,
+   "diode_v": 0.5,
+   "open_v_worst": 52.8,
+   "rpm": 921,
+   "volts": 21.69,
+   "amps": 4.77,
+   "box_w": 103.37,
+   "battery_w": 101.35,
+   "copper_w": 5.27,
+   "diode_w": 4.77,
+   "cable_w": 2.02,
+   "coil_c": 55.97,
+   "more_w": 3.31,
+   "shaft_for_same_power_w": 113.41,
+   "water_saved_pct": 3.4,
+   "water_l_s": {
+    "1.5": 25.4,
+    "2.0": 18.3,
+    "3.0": 11.7,
+    "4.0": 8.6
+   }
+  },
+  {
+   "name": "today with MOSFET bridge",
+   "turns": 24,
+   "diode_v": 0.03,
+   "open_v_worst": 52.8,
+   "rpm": 904,
+   "volts": 22.15,
+   "amps": 4.88,
+   "box_w": 107.99,
+   "battery_w": 105.88,
+   "copper_w": 5.49,
+   "diode_w": 0.29,
+   "cable_w": 2.12,
+   "coil_c": 56.4,
+   "more_w": 7.83,
+   "shaft_for_same_power_w": 108.39,
+   "water_saved_pct": 7.7,
+   "water_l_s": {
+    "1.5": 24.3,
+    "2.0": 17.4,
+    "3.0": 11.2,
+    "4.0": 8.2
+   }
+  },
+  {
+   "name": "40 V with MOSFET bridge",
+   "turns": 45,
+   "diode_v": 0.03,
+   "open_v_worst": 98.9,
+   "rpm": 892,
+   "volts": 40.96,
+   "amps": 2.64,
+   "box_w": 108.17,
+   "battery_w": 107.55,
+   "copper_w": 5.65,
+   "diode_w": 0.16,
+   "cable_w": 0.62,
+   "coil_c": 56.73,
+   "more_w": 9.5,
+   "shaft_for_same_power_w": 106.79,
+   "water_saved_pct": 9.0,
+   "water_l_s": {
+    "1.5": 23.9,
+    "2.0": 17.2,
+    "3.0": 11.0,
+    "4.0": 8.1
+   }
+  }
+ ],
+ "load_loss": [
+  {
+   "turns": 24,
+   "works_at_v": 23.7,
+   "case": "nothing acts",
+   "peak_v": 49.8,
+   "seconds_to_46_57_60v": [
+    2.33,
+    null,
+    null
+   ],
+   "end_rpm": 1692,
+   "limiter_w": 0,
+   "phase_peak_a": 7,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.01
+  },
+  {
+   "turns": 24,
+   "works_at_v": 23.7,
+   "case": "flap only",
+   "peak_v": 45.4,
+   "seconds_to_46_57_60v": [
+    null,
+    null,
+    null
+   ],
+   "end_rpm": 1473,
+   "limiter_w": 0,
+   "phase_peak_a": 7,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.01
+  },
+  {
+   "turns": 24,
+   "works_at_v": 23.7,
+   "case": "limiter",
+   "peak_v": 45.4,
+   "seconds_to_46_57_60v": [
+    null,
+    null,
+    null
+   ],
+   "end_rpm": 1473,
+   "limiter_w": 0,
+   "phase_peak_a": 7,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.01
+  },
+  {
+   "turns": 24,
+   "works_at_v": 23.7,
+   "case": "limiter, flap jams",
+   "peak_v": 46.4,
+   "seconds_to_46_57_60v": [
+    2.33,
+    null,
+    null
+   ],
+   "end_rpm": 1613,
+   "limiter_w": 20,
+   "phase_peak_a": 7,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.03
+  },
+  {
+   "turns": 24,
+   "works_at_v": 23.7,
+   "case": "limiter open, trip board",
+   "peak_v": 45.4,
+   "seconds_to_46_57_60v": [
+    null,
+    null,
+    null
+   ],
+   "end_rpm": 1473,
+   "limiter_w": 0,
+   "phase_peak_a": 7,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.01
+  },
+  {
+   "turns": 34,
+   "works_at_v": 33.6,
+   "case": "nothing acts",
+   "peak_v": 71.1,
+   "seconds_to_46_57_60v": [
+    0.43,
+    1.21,
+    1.48
+   ],
+   "end_rpm": 1691,
+   "limiter_w": 0,
+   "phase_peak_a": 5,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.01
+  },
+  {
+   "turns": 34,
+   "works_at_v": 33.6,
+   "case": "flap only",
+   "peak_v": 64.7,
+   "seconds_to_46_57_60v": [
+    0.45,
+    1.43,
+    1.83
+   ],
+   "end_rpm": 1465,
+   "limiter_w": 0,
+   "phase_peak_a": 5,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.02
+  },
+  {
+   "turns": 34,
+   "works_at_v": 33.6,
+   "case": "limiter",
+   "peak_v": 47.3,
+   "seconds_to_46_57_60v": [
+    0.45,
+    null,
+    null
+   ],
+   "end_rpm": 1063,
+   "limiter_w": 0,
+   "phase_peak_a": 5,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.07
+  },
+  {
+   "turns": 34,
+   "works_at_v": 33.6,
+   "case": "limiter, flap jams",
+   "peak_v": 47.6,
+   "seconds_to_46_57_60v": [
+    0.43,
+    null,
+    null
+   ],
+   "end_rpm": 1217,
+   "limiter_w": 87,
+   "phase_peak_a": 5,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.09
+  },
+  {
+   "turns": 34,
+   "works_at_v": 33.6,
+   "case": "limiter open, trip board",
+   "peak_v": 57.5,
+   "seconds_to_46_57_60v": [
+    0.45,
+    1.43,
+    null
+   ],
+   "end_rpm": 51,
+   "limiter_w": 0,
+   "phase_peak_a": 22,
+   "torque_peak_nm": 8.7,
+   "trip_fired": true,
+   "energy_error_pct": 0.1
+  },
+  {
+   "turns": 45,
+   "works_at_v": 44.4,
+   "case": "nothing acts",
+   "peak_v": 94.4,
+   "seconds_to_46_57_60v": [
+    0.0,
+    0.32,
+    0.41
+   ],
+   "end_rpm": 1689,
+   "limiter_w": 0,
+   "phase_peak_a": 4,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.01
+  },
+  {
+   "turns": 45,
+   "works_at_v": 44.4,
+   "case": "flap only",
+   "peak_v": 85.5,
+   "seconds_to_46_57_60v": [
+    0.0,
+    0.33,
+    0.43
+   ],
+   "end_rpm": 1454,
+   "limiter_w": 0,
+   "phase_peak_a": 4,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.02
+  },
+  {
+   "turns": 45,
+   "works_at_v": 44.4,
+   "case": "limiter",
+   "peak_v": 47.8,
+   "seconds_to_46_57_60v": [
+    0.0,
+    null,
+    null
+   ],
+   "end_rpm": 800,
+   "limiter_w": 0,
+   "phase_peak_a": 4,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.07
+  },
+  {
+   "turns": 45,
+   "works_at_v": 44.4,
+   "case": "limiter, flap jams",
+   "peak_v": 47.9,
+   "seconds_to_46_57_60v": [
+    0.0,
+    null,
+    null
+   ],
+   "end_rpm": 942,
+   "limiter_w": 105,
+   "phase_peak_a": 4,
+   "torque_peak_nm": 1.9,
+   "trip_fired": false,
+   "energy_error_pct": 0.07
+  },
+  {
+   "turns": 45,
+   "works_at_v": 44.4,
+   "case": "limiter open, trip board",
+   "peak_v": 57.5,
+   "seconds_to_46_57_60v": [
+    0.0,
+    0.33,
+    null
+   ],
+   "end_rpm": 35,
+   "limiter_w": 0,
+   "phase_peak_a": 13,
+   "torque_peak_nm": 6.9,
+   "trip_fired": true,
+   "energy_error_pct": 0.06
+  }
+ ],
+ "flap_alone_must_close_in_s": {
+  "34": 3.17,
+  "45": 0.79
+ },
+ "water_does_not_stop": [
+  {
+   "case": "trip resistor",
+   "turns": 24,
+   "trip_ohm": 1.0,
+   "load": "trip resistor",
+   "air_c": 35.0,
+   "minutes_to_65": 19.2,
+   "minutes_to_100": null,
+   "minutes_to_155": null,
+   "coil_end_c": 78,
+   "magnet_end_c": 59,
+   "rpm_end": 479,
+   "copper_w": 13.0,
+   "resistor_w": 58,
+   "volts": 8.8,
+   "amps": 7.6,
+   "over_260": false
+  },
+  {
+   "case": "dead short",
+   "turns": 24,
+   "trip_ohm": 0.02,
+   "load": "short behind the bridge",
+   "air_c": 35.0,
+   "minutes_to_65": 10.1,
+   "minutes_to_100": 50.6,
+   "minutes_to_155": null,
+   "coil_end_c": 122,
+   "magnet_end_c": 78,
+   "rpm_end": 213,
+   "copper_w": 21.5,
+   "resistor_w": 2,
+   "volts": 1.3,
+   "amps": 9.6,
+   "over_260": false
+  },
+  {
+   "case": "limiter",
+   "turns": 45,
+   "trip_ohm": null,
+   "load": "limiter",
+   "air_c": 35.0,
+   "minutes_to_65": null,
+   "minutes_to_100": null,
+   "minutes_to_155": null,
+   "coil_end_c": 53,
+   "magnet_end_c": 47,
+   "rpm_end": 1052,
+   "copper_w": 3.7,
+   "resistor_w": 100,
+   "volts": 47.8,
+   "amps": 2.1,
+   "over_260": false
+  },
+  {
+   "case": "free running",
+   "turns": 24,
+   "trip_ohm": null,
+   "load": "nothing",
+   "air_c": 35.0,
+   "minutes_to_65": null,
+   "minutes_to_100": null,
+   "minutes_to_155": null,
+   "coil_end_c": 54,
+   "magnet_end_c": 49,
+   "rpm_end": 1693,
+   "copper_w": 0.0,
+   "resistor_w": 0,
+   "volts": 44.5,
+   "amps": 0.0,
+   "over_260": false
+  },
+  {
+   "case": "short at the three phases",
+   "turns": 24,
+   "trip_ohm": null,
+   "load": "phases",
+   "air_c": 35.0,
+   "minutes_to_65": 8.5,
+   "minutes_to_100": 29.4,
+   "minutes_to_155": 102.3,
+   "coil_end_c": 179,
+   "magnet_end_c": 100,
+   "rpm_end": 115,
+   "copper_w": 29.0,
+   "resistor_w": 0,
+   "volts": 0.0,
+   "amps": 8.1,
+   "over_260": false
+  },
+  {
+   "case": "40 V winding, trip resistor 1 ohm",
+   "turns": 45,
+   "trip_ohm": 1.0,
+   "load": "trip resistor",
+   "air_c": 35.0,
+   "minutes_to_65": 10.9,
+   "minutes_to_100": 72.9,
+   "minutes_to_155": null,
+   "coil_end_c": 111,
+   "magnet_end_c": 73,
+   "rpm_end": 253,
+   "copper_w": 19.7,
+   "resistor_w": 24,
+   "volts": 6.1,
+   "amps": 4.9,
+   "over_260": false
+  },
+  {
+   "case": "40 V winding, trip resistor 3.5 ohm",
+   "turns": 45,
+   "trip_ohm": 3.5,
+   "load": "trip resistor",
+   "air_c": 35.0,
+   "minutes_to_65": 16.9,
+   "minutes_to_100": null,
+   "minutes_to_155": null,
+   "coil_end_c": 82,
+   "magnet_end_c": 61,
+   "rpm_end": 438,
+   "copper_w": 14.0,
+   "resistor_w": 62,
+   "volts": 15.9,
+   "amps": 4.2,
+   "over_260": false
+  },
+  {
+   "case": "40 V winding, dead short",
+   "turns": 45,
+   "trip_ohm": 0.02,
+   "load": "short behind the bridge",
+   "air_c": 35.0,
+   "minutes_to_65": 9.2,
+   "minutes_to_100": 37.5,
+   "minutes_to_155": null,
+   "coil_end_c": 142,
+   "magnet_end_c": 85,
+   "rpm_end": 164,
+   "copper_w": 24.3,
+   "resistor_w": 1,
+   "volts": 1.2,
+   "amps": 5.4,
+   "over_260": false
+  },
+  {
+   "case": "40 V winding, limiter transistor shorted, 10 ohm",
+   "turns": 45,
+   "trip_ohm": 10.0,
+   "load": "trip resistor",
+   "air_c": 35.0,
+   "minutes_to_65": null,
+   "minutes_to_100": null,
+   "minutes_to_155": null,
+   "coil_end_c": 61,
+   "magnet_end_c": 51,
+   "rpm_end": 762,
+   "copper_w": 7.5,
+   "resistor_w": 94,
+   "volts": 32.7,
+   "amps": 3.1,
+   "over_260": false
+  },
+  {
+   "case": "dead short, air 10 C",
+   "turns": 24,
+   "trip_ohm": 0.02,
+   "load": "short behind the bridge",
+   "air_c": 10.0,
+   "minutes_to_65": 26.0,
+   "minutes_to_100": null,
+   "minutes_to_155": null,
+   "coil_end_c": 88,
+   "magnet_end_c": 48,
+   "rpm_end": 195,
+   "copper_w": 18.6,
+   "resistor_w": 2,
+   "volts": 1.3,
+   "amps": 9.4,
+   "over_260": false
+  },
+  {
+   "case": "limiter, cooling 40 % worse",
+   "turns": 45,
+   "trip_ohm": null,
+   "load": "limiter",
+   "air_c": 35.0,
+   "minutes_to_65": 281.3,
+   "minutes_to_100": null,
+   "minutes_to_155": null,
+   "coil_end_c": 65,
+   "magnet_end_c": 55,
+   "rpm_end": 1060,
+   "copper_w": 3.8,
+   "resistor_w": 100,
+   "volts": 47.8,
+   "amps": 2.1,
+   "over_260": false
+  }
+ ],
+ "resistor": {
+  "power_w": 100,
+  "surface_c_at_35": 191,
+  "note": "375 K at 300 W from the derating line of the maker (100 % at 25 C, 0 % at 400 C), exponent 0.8 E"
+ },
+ "tracking": [
+  {
+   "turns": 24,
+   "best_v": 22.4,
+   "v90": [
+    15.3,
+    29.4
+   ],
+   "holds 16 V": [
+    92,
+    92,
+    95,
+    100
+   ],
+   "stops below 16 V, 5 s pause": [
+    36,
+    73,
+    77,
+    100
+   ],
+   "stops below 16 V, 60 s pause": [
+    4,
+    30,
+    51,
+    100
+   ]
+  },
+  {
+   "turns": 34,
+   "best_v": 32.0,
+   "v90": [
+    21.9,
+    42.2
+   ],
+   "holds 16 V": [
+    75,
+    90,
+    87,
+    100
+   ],
+   "stops below 16 V, 5 s pause": [
+    29,
+    85,
+    80,
+    100
+   ],
+   "stops below 16 V, 60 s pause": [
+    3,
+    44,
+    54,
+    100
+   ]
+  },
+  {
+   "turns": 39,
+   "best_v": 36.9,
+   "v90": [
+    25.2,
+    47.5
+   ],
+   "holds 16 V": [
+    68,
+    88,
+    85,
+    100
+   ],
+   "stops below 16 V, 5 s pause": [
+    26,
+    84,
+    79,
+    100
+   ],
+   "stops below 16 V, 60 s pause": [
+    3,
+    44,
+    54,
+    100
+   ]
+  },
+  {
+   "turns": 45,
+   "best_v": 42.7,
+   "v90": [
+    29.2,
+    47.5
+   ],
+   "holds 16 V": [
+    61,
+    87,
+    81,
+    100
+   ],
+   "stops below 16 V, 5 s pause": [
+    23,
+    87,
+    78,
+    100
+   ],
+   "stops below 16 V, 60 s pause": [
+    2,
+    87,
+    61,
+    100
+   ]
+  },
+  {
+   "turns": 51,
+   "best_v": 47.5,
+   "v90": [
+    33.1,
+    47.5
+   ],
+   "holds 16 V": [
+    55,
+    100,
+    81,
+    100
+   ],
+   "stops below 16 V, 5 s pause": [
+    21,
+    100,
+    79,
+    100
+   ],
+   "stops below 16 V, 60 s pause": [
+    2,
+    100,
+    63,
+    100
+   ]
+  }
+ ],
+ "surplus": {
+  "generator_w": 100.0,
+  "given_kwh": 620,
+  "left_over_kwh": 16,
+  "range_by_place": [
+   12,
+   23
+  ],
+  "hours_a_year": 192,
+  "times_a_year": 53,
+  "longest_run_of_days": 22,
+  "by_month": [
+   0.0,
+   0.0,
+   0.3,
+   1.6,
+   3.2,
+   3.9,
+   3.7,
+   2.4,
+   0.7,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "also_left_over_from_4_modules_kwh": 70,
+  "lost_because_the_flap_waits_an_hour_kwh": 0.6
+ },
+ "wheel_ratio": [
+  {
+   "free_over_best": 1.8,
+   "best_rpm": 865,
+   "open_v_worst": 47.5,
+   "works_at_v": 19.8
+  },
+  {
+   "free_over_best": 2.0,
+   "best_rpm": 865,
+   "open_v_worst": 52.8,
+   "works_at_v": 19.8
+  },
+  {
+   "free_over_best": 2.2,
+   "best_rpm": 825,
+   "open_v_worst": 55.3,
+   "works_at_v": 18.9
+  },
+  {
+   "free_over_best": 2.4,
+   "best_rpm": 756,
+   "open_v_worst": 55.3,
+   "works_at_v": 17.3
+  },
+  {
+   "free_over_best": 2.6,
+   "best_rpm": 698,
+   "open_v_worst": 55.3,
+   "works_at_v": 16.0
+  },
+  {
+   "free_over_best": 2.8,
+   "best_rpm": 648,
+   "open_v_worst": 55.3,
+   "works_at_v": 14.8
+  }
+ ],
+ "money": {
+  "parts": [
+   {
+    "part": "Transistor 200 V, driver, control chip, divider, small board, spare transistor",
+    "eur": 30,
+    "source": "E; chip and transistor about 1 and 5 EUR, search result only"
+   },
+   {
+    "part": "Tube resistor 10 ohm 300 W",
+    "eur": 57.61,
+    "source": "as in version 2, search result only"
+   },
+   {
+    "part": "Steel cage and stone plate, outside",
+    "eur": 35,
+    "source": "E, as in version 2"
+   },
+   {
+    "part": "Second trip board with its own divider, thyristor and resistor, at the battery",
+    "eur": 25,
+    "source": "prices of version 1, small parts E"
+   },
+   {
+    "part": "Capacitors for 160 V in place of 100 V",
+    "eur": 15,
+    "source": "E; the open winding gives more than 100 V"
+   },
+   {
+    "part": "Fuse, temperature switch, cable glands",
+    "eur": 25,
+    "source": "E"
+   }
+  ],
+  "extra_eur": 188,
+  "rows": [
+   {
+    "name": "reference",
+    "eur": 2205,
+    "more_w": 0,
+    "kwh": 506,
+    "more_kwh": 0.0,
+    "eur_per_yearly_kwh": 4.36,
+    "payback_y": 17.4,
+    "eur_per_extra_kwh": null
+   },
+   {
+    "name": "30 V winding, limiter, second trip board",
+    "eur": 2393,
+    "more_w": 3.4,
+    "kwh": 522,
+    "more_kwh": 16.5,
+    "eur_per_yearly_kwh": 4.58,
+    "payback_y": 19.5,
+    "eur_per_extra_kwh": 11.4
+   },
+   {
+    "name": "35 V winding, limiter, second trip board",
+    "eur": 2393,
+    "more_w": 4.3,
+    "kwh": 527,
+    "more_kwh": 21.3,
+    "eur_per_yearly_kwh": 4.54,
+    "payback_y": 19.3,
+    "eur_per_extra_kwh": 8.8
+   },
+   {
+    "name": "40 V winding, limiter, second trip board",
+    "eur": 2393,
+    "more_w": 5.2,
+    "kwh": 531,
+    "more_kwh": 25.6,
+    "eur_per_yearly_kwh": 4.5,
+    "payback_y": 19.1,
+    "eur_per_extra_kwh": 7.3
+   },
+   {
+    "name": "45 V winding, limiter, second trip board",
+    "eur": 2393,
+    "more_w": 5.9,
+    "kwh": 535,
+    "more_kwh": 28.7,
+    "eur_per_yearly_kwh": 4.48,
+    "payback_y": 18.9,
+    "eur_per_extra_kwh": 6.5
+   },
+   {
+    "name": "40 V, thinner cable saves 60 EUR (E)",
+    "eur": 2333,
+    "more_w": 4.3,
+    "kwh": 527,
+    "more_kwh": 21.2,
+    "eur_per_yearly_kwh": 4.43,
+    "payback_y": 18.8,
+    "eur_per_extra_kwh": 6.0
+   },
+   {
+    "name": "MOSFET bridge, winding unchanged, 60 EUR (E)",
+    "eur": 2265,
+    "more_w": 7.8,
+    "kwh": 544,
+    "more_kwh": 38.3,
+    "eur_per_yearly_kwh": 4.16,
+    "payback_y": 16.2,
+    "eur_per_extra_kwh": 1.6
+   },
+   {
+    "name": "both, MOSFET bridge and 40 V winding with limiter",
+    "eur": 2453,
+    "more_w": 9.5,
+    "kwh": 552,
+    "more_kwh": 46.3,
+    "eur_per_yearly_kwh": 4.44,
+    "payback_y": 18.5,
+    "eur_per_extra_kwh": 5.3
+   },
+   {
+    "name": "Schottky bridge, winding unchanged, 15 EUR (E)",
+    "eur": 2220,
+    "more_w": 3.3,
+    "kwh": 522,
+    "more_kwh": 16.2,
+    "eur_per_yearly_kwh": 4.25,
+    "payback_y": 16.8,
+    "eur_per_extra_kwh": 0.9
+   },
+   {
+    "name": "limiter added to the winding of today, flap need not pause",
+    "eur": 2353,
+    "more_w": 0,
+    "kwh": 507,
+    "more_kwh": 0.6,
+    "eur_per_yearly_kwh": 4.64,
+    "payback_y": 20.1,
+    "eur_per_extra_kwh": 246.0
+   }
+  ],
+  "cable_10mm2": [
+   {
+    "cable_m": 10,
+    "diodes": {
+     "more_w": 4.4,
+     "more_kwh": 21,
+     "eur_per_extra_kwh": 8.7
+    },
+    "mosfet_bridge": {
+     "more_w": 0.8,
+     "more_kwh": 4,
+     "eur_per_extra_kwh": 50.3
+    }
+   },
+   {
+    "cable_m": 25,
+    "diodes": {
+     "more_w": 5.2,
+     "more_kwh": 26,
+     "eur_per_extra_kwh": 7.3
+    },
+    "mosfet_bridge": {
+     "more_w": 1.7,
+     "more_kwh": 8,
+     "eur_per_extra_kwh": 22.9
+    }
+   },
+   {
+    "cable_m": 50,
+    "diodes": {
+     "more_w": 6.5,
+     "more_kwh": 32,
+     "eur_per_extra_kwh": 5.9
+    },
+    "mosfet_bridge": {
+     "more_w": 3.1,
+     "more_kwh": 15,
+     "eur_per_extra_kwh": 12.2
+    }
+   },
+   {
+    "cable_m": 100,
+    "diodes": {
+     "more_w": 9.0,
+     "more_kwh": 44,
+     "eur_per_extra_kwh": 4.3
+    },
+    "mosfet_bridge": {
+     "more_w": 5.8,
+     "more_kwh": 28,
+     "eur_per_extra_kwh": 6.6
+    }
+   },
+   {
+    "cable_m": 150,
+    "diodes": {
+     "more_w": 11.2,
+     "more_kwh": 54,
+     "eur_per_extra_kwh": 3.4
+    },
+    "mosfet_bridge": {
+     "more_w": 8.2,
+     "more_kwh": 40,
+     "eur_per_extra_kwh": 4.7
+    }
+   },
+   {
+    "cable_m": 200,
+    "diodes": {
+     "more_w": 13.2,
+     "more_kwh": 64,
+     "eur_per_extra_kwh": 2.9
+    },
+    "mosfet_bridge": {
+     "more_w": 10.4,
+     "more_kwh": 51,
+     "eur_per_extra_kwh": 3.7
+    }
+   }
+  ]
+ },
+ "risk": {
+  "battery_eur": 1499.0,
+  "gain_eur_a": 8.4,
+  "cases": {
+   "careful": {
+    "limiter_fails_per_year": 0.42,
+    "trip_board_dead": 0.05,
+    "both_at_once": 0.1,
+    "battery_lost_once_in_years": 16,
+    "eur_a": 94.4
+   },
+   "middle": {
+    "limiter_fails_per_year": 0.1,
+    "trip_board_dead": 0.02,
+    "both_at_once": 0.05,
+    "battery_lost_once_in_years": 143,
+    "eur_a": 10.5
+   },
+   "hopeful": {
+    "limiter_fails_per_year": 0.01,
+    "trip_board_dead": 0.005,
+    "both_at_once": 0.02,
+    "battery_lost_once_in_years": 4000,
+    "eur_a": 0.4
+   }
+  },
+  "limit_on_a_times_b": 0.0056
+ }
+}

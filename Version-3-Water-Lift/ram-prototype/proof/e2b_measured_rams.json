@@ -1,0 +1,134 @@
+{
+ "evidence": "[CHECK]",
+ "versions": {
+  "old model": {
+   "steel_ram_1941": {
+    "points": 8,
+    "nothing_fitted": true,
+    "error_points_min_mean_max": [
+     0.7,
+     2.9,
+     6.2
+    ],
+    "closing_time_s_simulated": [
+     0.087,
+     0.107,
+     0.088,
+     0.098,
+     0.097,
+     0.099,
+     0.095,
+     0.097
+    ],
+    "measured": [
+     0.117,
+     0.117,
+     0.117,
+     0.117,
+     0.095,
+     0.095,
+     0.095,
+     0.095
+    ]
+   },
+   "plastic_ram_1993": {
+    "fitted_on_4_points": {
+     "delivery_loss_m_per_m_s": 9,
+     "backflow_ml": 40
+    },
+    "points_not_fitted": 7,
+    "error_points_min_mean_max": [
+     -8.3,
+     -3.0,
+     -0.2
+    ]
+   }
+  },
+  "closing force from flow simulation": {
+   "steel_ram_1941": {
+    "points": 8,
+    "nothing_fitted": true,
+    "error_points_min_mean_max": [
+     -1.9,
+     1.8,
+     5.2
+    ],
+    "closing_time_s_simulated": [
+     0.104,
+     0.105,
+     0.109,
+     0.118,
+     0.112,
+     0.118,
+     0.12,
+     0.12
+    ],
+    "measured": [
+     0.117,
+     0.117,
+     0.117,
+     0.117,
+     0.095,
+     0.095,
+     0.095,
+     0.095
+    ]
+   },
+   "plastic_ram_1993": {
+    "fitted_on_4_points": {
+     "delivery_loss_m_per_m_s": 7,
+     "backflow_ml": 40
+    },
+    "points_not_fitted": 7,
+    "error_points_min_mean_max": [
+     -4.8,
+     -0.4,
+     4.0
+    ]
+   }
+  },
+  "and discs push water": {
+   "steel_ram_1941": {
+    "points": 8,
+    "nothing_fitted": true,
+    "error_points_min_mean_max": [
+     0.6,
+     4.0,
+     9.3
+    ],
+    "closing_time_s_simulated": [
+     0.158,
+     0.154,
+     0.166,
+     0.167,
+     0.141,
+     0.157,
+     0.153,
+     0.15
+    ],
+    "measured": [
+     0.117,
+     0.117,
+     0.117,
+     0.117,
+     0.095,
+     0.095,
+     0.095,
+     0.095
+    ]
+   },
+   "plastic_ram_1993": {
+    "fitted_on_4_points": {
+     "delivery_loss_m_per_m_s": 9,
+     "backflow_ml": 40
+    },
+    "points_not_fitted": 7,
+    "error_points_min_mean_max": [
+     -5.8,
+     -0.7,
+     3.4
+    ]
+   }
+  }
+ }
+}

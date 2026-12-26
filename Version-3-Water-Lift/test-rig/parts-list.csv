@@ -1,0 +1,40 @@
+group,part,quantity,unit,eur_each,eur_together,often_at_hand
+Water,"Dirty-water pump, label at least 16 m3/h and 8 m",2,piece,75,150.00,yes
+Water,Spiral hose 40 mm,6,m,4,24.00,
+Water,"Spiral hose 75 mm, clear",1.5,m,13,19.50,
+Water,"Drain pipe DN 75: riser, overflow, measuring pipe",6.5,m,6,39.00,
+Water,"Branch DN 75/75, 87 degrees: overflow, outlet of the riser",2,piece,5,10.00,
+Water,Branch DN 75/50 with reducer DN 50/40 and 150 mm of pipe DN 40: pump inlets,2,piece,9,18.00,
+Water,Bend and end plug DN 75,1,set,6,6.00,
+Water,"Bend 87 degrees, 300 mm of pipe and rubber lip seal DN 110: swivel outlet",1,set,20,20.00,
+Water,"Hose clamps, 4 for 40 mm, 3 for 75 mm",1,set,14,14.00,
+Water,"Pipe clamps DN 75, rubber-lined, M8",7,piece,3,21.00,
+Water,Plastic box 600 x 400 x 220 mm: collects the water under the wheel,1,piece,18,18.00,yes
+Water,Tub 90 L for weighing,1,piece,12,12.00,yes
+Water,"Tub about 300 L, at most 450 mm high: stock",1,piece,60,60.00,yes
+Water,"Clear tube 6 mm inside, 4 m, with hose nozzle G1/8",1,set,10,10.00,
+Water,Clear shower curtain,1,piece,8,8.00,yes
+Stand,"Film-faced plywood 1,000 x 800 x 18 mm",1,piece,35,35.00,
+Stand,Timber 60 x 80 mm,11,m,4,44.00,yes
+Stand,"Shelves and batten, offcuts",1,set,15,15.00,yes
+Stand,"Shelf brackets: 4 of 400 mm, 2 of 250 mm",1,set,24,24.00,
+Stand,"Bolts to the frame 6 x M8, rods M8, wood screws",1,set,18,18.00,yes
+Shaft and brake,"Shaft 12 h6, 360 mm, stainless",1,piece,12,12.00,
+Shaft and brake,Ball bearing 6001-2RS,4,piece,3,12.00,
+Shaft and brake,"Shaft collar 12 mm, DIN 705",2,piece,2,4.00,
+Shaft and brake,V-ring VA12 and shim rings 12 x 18 x 1,1,set,7,7.00,
+Shaft and brake,"Aluminum disc 200 x 4 mm, EN AW-6082",1,piece,18,18.00,
+Shaft and brake,"Magnets 25 x 7 mm, N42, as in version 1",12,piece,1.65,19.80,
+Shaft and brake,"Screws: M6 rod 4 x 100, M6 x 40 (4), x 55 (2), x 70 (1), x 35 (1), x 80 with cap nut (1)",1,set,8,8.00,
+Shaft and brake,"Screws: M5 rod 7 x 120, M5 x 60 (7), x 25 (6), x 20 (4)",1,set,8,8.00,
+Shaft and brake,Guard over disc and magnets: wire mesh 10 mm,1,piece,8,8.00,
+Printing,"PETG, 1 kg",4,spool,20,80.00,
+Printing,"Epoxy glue, sandpaper, varnish",1,set,20,20.00,
+Measuring,"Kitchen scale 5 kg, 1 g, glass or plastic top",1,piece,15,15.00,yes
+Measuring,"Person scale 150 kg, 0.1 kg",1,piece,20,20.00,yes
+Measuring,Optical tachometer with reflecting tape,1,piece,20,20.00,
+Measuring,"Spirit level 300 mm, tape measure 3 m, feeler strips",1,set,12,12.00,yes
+Measuring,"Residual current device 30 mA, for the socket",1,piece,18,18.00,
+Measuring,Desk fan for the disc,1,piece,15,15.00,yes
+Together,,,,,862.30,
+Together without what is often at hand,,,,,475.30,

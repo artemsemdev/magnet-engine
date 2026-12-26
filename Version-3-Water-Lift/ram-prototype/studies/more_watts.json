@@ -1,0 +1,1463 @@
+{
+ "evidence": "[CALC] and [SIM], nothing was built",
+ "checks": {
+  "version_1_at_100_w": {
+   "version_1_c": 56.6,
+   "here_c": 56.6
+  },
+  "whole_machine": {
+   "here": {
+    "rpm": 876,
+    "volts": 19.8,
+    "amps": 5.0,
+    "dc_w": 99.5,
+    "shaft_w": 117.1,
+    "coil_heat_w": 7.6,
+    "hottest_turn_c": 57.1,
+    "coil_mean_c": 57.1,
+    "magnet_c": 48.9,
+    "heat_to_water_w": 0.0
+   },
+   "version_1": {
+    "rpm": 865,
+    "volts": 19.8,
+    "dc_w": 100,
+    "coil_c": 57
+   }
+  },
+  "heat_in_minus_out_w": 0.0,
+  "cold_rim_only": {
+   "here_k": 21.95,
+   "exact_k": 21.95
+  },
+  "filled_rubber_16_percent_aluminum": {
+   "measured": 0.3288,
+   "formula": 0.339
+  },
+  "resin_with_140_parts_powder": 0.68,
+  "stellenbosch_generator_2001": {
+   "measured_w_m2k": 94,
+   "our_formula_w_m2k": 26,
+   "note": "ironless stator, 0.4 m, 1,260 rpm, fresh air through the machine, 383 W, 23.3 K; inner radius 0.11 m is an ESTIMATE"
+  },
+  "copper_tube_near_the_magnets": {
+   "field_mt": 4.3,
+   "tube_heat_w": 0.07
+  }
+ },
+ "cooling": [
+  {
+   "cooling": "as built",
+   "limit": {
+    "rpm": 860,
+    "volts": 19.7,
+    "amps": 5.3,
+    "dc_w": 104.8,
+    "shaft_w": 120.8,
+    "coil_heat_w": 8.2,
+    "hottest_turn_c": 58.6,
+    "coil_mean_c": 58.6,
+    "magnet_c": 49.7,
+    "heat_to_water_w": 0.0
+   },
+   "limit_without_misled_tracker_w": 122.7,
+   "cooling_air_40_percent_worse_w": 74.1
+  },
+  {
+   "cooling": "housing open to fresh air",
+   "limit": {
+    "rpm": 876,
+    "volts": 19.9,
+    "amps": 7.2,
+    "dc_w": 142.5,
+    "shaft_w": 165.9,
+    "coil_heat_w": 13.0,
+    "hottest_turn_c": 56.3,
+    "coil_mean_c": 56.3,
+    "magnet_c": 42.3,
+    "heat_to_water_w": 0.0
+   },
+   "limit_without_misled_tracker_w": 175.9,
+   "cooling_air_40_percent_worse_w": 109.3
+  },
+  {
+   "cooling": "water over the housing",
+   "limit": {
+    "rpm": 876,
+    "volts": 19.9,
+    "amps": 7.4,
+    "dc_w": 147.4,
+    "shaft_w": 171.7,
+    "coil_heat_w": 13.6,
+    "hottest_turn_c": 54.1,
+    "coil_mean_c": 54.1,
+    "magnet_c": 39.4,
+    "heat_to_water_w": 15.5
+   },
+   "limit_without_misled_tracker_w": 180.4,
+   "cooling_air_40_percent_worse_w": 118.0
+  },
+  {
+   "cooling": "round tube, plain resin",
+   "limit": {
+    "rpm": 893,
+    "volts": 20.0,
+    "amps": 8.0,
+    "dc_w": 159.9,
+    "shaft_w": 187.0,
+    "coil_heat_w": 15.5,
+    "hottest_turn_c": 55.7,
+    "coil_mean_c": 53.2,
+    "magnet_c": 46.6,
+    "heat_to_water_w": 9.3
+   },
+   "limit_without_misled_tracker_w": 188.5,
+   "cooling_air_40_percent_worse_w": 142.5
+  },
+  {
+   "cooling": "flat tube, plain resin",
+   "limit": {
+    "rpm": 909,
+    "volts": 19.8,
+    "amps": 10.5,
+    "dc_w": 208.0,
+    "shaft_w": 247.8,
+    "coil_heat_w": 24.4,
+    "hottest_turn_c": 54.9,
+    "coil_mean_c": 49.7,
+    "magnet_c": 44.5,
+    "heat_to_water_w": 19.5
+   },
+   "limit_without_misled_tracker_w": 246.4,
+   "cooling_air_40_percent_worse_w": 195.0
+  },
+  {
+   "cooling": "flat tube, filled resin",
+   "limit": {
+    "rpm": 941,
+    "volts": 20.2,
+    "amps": 12.5,
+    "dc_w": 252.5,
+    "shaft_w": 304.0,
+    "coil_heat_w": 32.9,
+    "hottest_turn_c": 53.2,
+    "coil_mean_c": 45.3,
+    "magnet_c": 41.9,
+    "heat_to_water_w": 29.6
+   },
+   "limit_without_misled_tracker_w": 297.1,
+   "cooling_air_40_percent_worse_w": 241.5
+  }
+ ],
+ "version_1_silicon": {
+  "limit_input_pulls_to_16_v": {
+   "rpm": 876,
+   "volts": 19.7,
+   "amps": 5.3,
+   "dc_w": 104.3,
+   "shaft_w": 123.0,
+   "coil_heat_w": 8.2,
+   "hottest_turn_c": 58.7,
+   "coil_mean_c": 58.7,
+   "magnet_c": 49.8,
+   "heat_to_water_w": 0.0
+  },
+  "limit_best_voltage": {
+   "rpm": 893,
+   "volts": 19.7,
+   "amps": 6.2,
+   "dc_w": 122.3,
+   "shaft_w": 144.9,
+   "coil_heat_w": 10.6,
+   "hottest_turn_c": 64.9,
+   "coil_mean_c": 64.9,
+   "magnet_c": 53.6,
+   "heat_to_water_w": 0.0
+  }
+ },
+ "poor_tube": {
+  "rpm": 893,
+  "volts": 20.1,
+  "amps": 7.5,
+  "dc_w": 151.4,
+  "shaft_w": 176.2,
+  "coil_heat_w": 13.9,
+  "hottest_turn_c": 55.2,
+  "coil_mean_c": 50.8,
+  "magnet_c": 45.8,
+  "heat_to_water_w": 10.9
+ },
+ "bench_test_k_above_water_at_2_w": {
+  "filled_resin": 27,
+  "as_bad_as_plain_resin": 42,
+  "poor_tube": 76
+ },
+ "wheels_measured": [
+  {
+   "wheel": "Printed Pelton, 100 mm, 10 m, two jets",
+   "eff": 0.68
+  },
+  {
+   "wheel": "Printed Turgo, same rig",
+   "eff": 0.71
+  },
+  {
+   "wheel": "Bought Harris Pelton, 100 mm, 13 to 28 m",
+   "eff": 0.69,
+   "usd": 383
+  },
+  {
+   "wheel": "Plastic Turgo, 131 mm",
+   "eff": 0.77,
+   "usd": 425
+  },
+  {
+   "wheel": "Plastic Turgo, 169 mm",
+   "eff": 0.8,
+   "usd": 425
+  }
+ ],
+ "wheel_efficiency_means": [
+  {
+   "wheel_eff": 0.6,
+   "dc_w_from_16_l_s": 103.8,
+   "stream_l_s_for_100_w": 15.3
+  },
+  {
+   "wheel_eff": 0.65,
+   "dc_w_from_16_l_s": 112.3,
+   "stream_l_s_for_100_w": 14.1
+  },
+  {
+   "wheel_eff": 0.68,
+   "dc_w_from_16_l_s": 117.3,
+   "stream_l_s_for_100_w": 13.4
+  },
+  {
+   "wheel_eff": 0.7,
+   "dc_w_from_16_l_s": 120.7,
+   "stream_l_s_for_100_w": 13.0
+  },
+  {
+   "wheel_eff": 0.75,
+   "dc_w_from_16_l_s": 129.0,
+   "stream_l_s_for_100_w": 12.1
+  },
+  {
+   "wheel_eff": 0.8,
+   "dc_w_from_16_l_s": 137.2,
+   "stream_l_s_for_100_w": 11.3
+  }
+ ],
+ "bought_wheel_080": {
+  "price_eur_estimate": 500,
+  "extra_kwh": 117,
+  "eur_per_extra_kwh": 4.3
+ },
+ "pressure": [
+  {
+   "ram_eff_low": 0.68,
+   "ram_eff_high": 0.74,
+   "useful_share_at_the_nozzles": 0.482,
+   "jets_mm": 16.3,
+   "delivery_m": 6.0,
+   "ram_eff": 0.719,
+   "to_the_nozzles_l_s": 3.6,
+   "nozzle_head_m": 4.0,
+   "free_rpm": 1098,
+   "worst_open_v": 33.5,
+   "turns": 24,
+   "rpm": 703,
+   "volts": 16.0,
+   "amps": 4.5,
+   "dc_w": 72.8,
+   "shaft_w": 85.3,
+   "coil_heat_w": 5.9,
+   "hottest_turn_c": 53.1,
+   "coil_mean_c": 53.1,
+   "magnet_c": 46.0,
+   "heat_to_water_w": 0.0
+  },
+  {
+   "ram_eff_low": 0.7,
+   "ram_eff_high": 0.76,
+   "useful_share_at_the_nozzles": 0.61,
+   "jets_mm": 12.6,
+   "delivery_m": 8.0,
+   "ram_eff": 0.736,
+   "to_the_nozzles_l_s": 2.77,
+   "nozzle_head_m": 6.6,
+   "free_rpm": 1409,
+   "worst_open_v": 43.0,
+   "turns": 24,
+   "rpm": 761,
+   "volts": 17.0,
+   "amps": 5.8,
+   "dc_w": 99.0,
+   "shaft_w": 116.2,
+   "coil_heat_w": 9.0,
+   "hottest_turn_c": 61.3,
+   "coil_mean_c": 61.3,
+   "magnet_c": 51.0,
+   "heat_to_water_w": 0.0
+  },
+  {
+   "ram_eff_low": 0.7,
+   "ram_eff_high": 0.76,
+   "useful_share_at_the_nozzles": 0.644,
+   "jets_mm": 10.5,
+   "delivery_m": 9.8,
+   "ram_eff": 0.722,
+   "to_the_nozzles_l_s": 2.22,
+   "nozzle_head_m": 8.7,
+   "free_rpm": 1618,
+   "worst_open_v": 49.3,
+   "turns": 24,
+   "rpm": 873,
+   "volts": 20.1,
+   "amps": 5.3,
+   "dc_w": 106.7,
+   "shaft_w": 122.8,
+   "coil_heat_w": 8.2,
+   "hottest_turn_c": 58.7,
+   "coil_mean_c": 58.7,
+   "magnet_c": 49.8,
+   "heat_to_water_w": 0.0
+  },
+  {
+   "ram_eff_low": 0.7,
+   "ram_eff_high": 0.76,
+   "useful_share_at_the_nozzles": 0.672,
+   "jets_mm": 9.3,
+   "delivery_m": 11.5,
+   "ram_eff": 0.73,
+   "to_the_nozzles_l_s": 1.91,
+   "nozzle_head_m": 10.6,
+   "free_rpm": 1780,
+   "worst_open_v": 54.3,
+   "turns": 24,
+   "rpm": 943,
+   "volts": 21.9,
+   "amps": 5.1,
+   "dc_w": 112.5,
+   "shaft_w": 128.4,
+   "coil_heat_w": 8.2,
+   "hottest_turn_c": 58.3,
+   "coil_mean_c": 58.3,
+   "magnet_c": 49.8,
+   "heat_to_water_w": 0.0
+  },
+  {
+   "ram_eff_low": 0.7,
+   "ram_eff_high": 0.74,
+   "useful_share_at_the_nozzles": 0.672,
+   "jets_mm": 8.4,
+   "delivery_m": 13.0,
+   "ram_eff": 0.717,
+   "to_the_nozzles_l_s": 1.66,
+   "nozzle_head_m": 12.2,
+   "free_rpm": 1910,
+   "worst_open_v": 58.2,
+   "turns": 24,
+   "rpm": 993,
+   "volts": 23.3,
+   "amps": 4.9,
+   "dc_w": 113.4,
+   "shaft_w": 128.7,
+   "coil_heat_w": 7.9,
+   "hottest_turn_c": 57.3,
+   "coil_mean_c": 57.3,
+   "magnet_c": 49.3,
+   "heat_to_water_w": 0.0
+  },
+  {
+   "ram_eff_low": 0.68,
+   "ram_eff_high": 0.71,
+   "useful_share_at_the_nozzles": 0.661,
+   "jets_mm": 7.4,
+   "delivery_m": 15.0,
+   "ram_eff": 0.695,
+   "to_the_nozzles_l_s": 1.39,
+   "nozzle_head_m": 14.3,
+   "free_rpm": 2067,
+   "worst_open_v": 63.0,
+   "turns": 24,
+   "rpm": 1075,
+   "volts": 25.5,
+   "amps": 4.4,
+   "dc_w": 112.3,
+   "shaft_w": 126.6,
+   "coil_heat_w": 7.3,
+   "hottest_turn_c": 55.8,
+   "coil_mean_c": 55.8,
+   "magnet_c": 48.5,
+   "heat_to_water_w": 0.0
+  },
+  {
+   "ram_eff_low": 0.68,
+   "ram_eff_high": 0.73,
+   "useful_share_at_the_nozzles": 0.68,
+   "jets_mm": 6.0,
+   "delivery_m": 20.0,
+   "ram_eff": 0.702,
+   "to_the_nozzles_l_s": 1.06,
+   "nozzle_head_m": 19.4,
+   "free_rpm": 2408,
+   "worst_open_v": 73.4,
+   "turns": 24,
+   "rpm": 1228,
+   "volts": 29.6,
+   "amps": 3.9,
+   "dc_w": 116.4,
+   "shaft_w": 130.5,
+   "coil_heat_w": 7.3,
+   "hottest_turn_c": 55.6,
+   "coil_mean_c": 55.6,
+   "magnet_c": 48.8,
+   "heat_to_water_w": 0.0
+  }
+ ],
+ "ram_efficiency": {
+  "2.0 m drop, 6.0 m delivery": [
+   0.743,
+   0.724,
+   0.737,
+   0.708,
+   0.681
+  ],
+  "2.0 m drop, 8.0 m delivery": [
+   0.748,
+   0.749,
+   0.761,
+   0.725,
+   0.696
+  ],
+  "2.0 m drop, 9.8 m delivery": [
+   0.762,
+   0.736,
+   0.7,
+   0.699,
+   0.715
+  ],
+  "2.0 m drop, 11.5 m delivery": [
+   0.759,
+   0.735,
+   0.723,
+   0.699,
+   0.732
+  ],
+  "2.0 m drop, 13.0 m delivery": [
+   0.736,
+   0.728,
+   0.712,
+   0.705,
+   0.704
+  ],
+  "2.0 m drop, 15.0 m delivery": [
+   0.699,
+   0.686,
+   0.683,
+   0.712,
+   0.693
+  ],
+  "2.0 m drop, 20.0 m delivery": [
+   0.722,
+   0.702,
+   0.734,
+   0.676,
+   0.677
+  ],
+  "3.0 m drop, 11.5 m delivery": [
+   0.81,
+   0.789,
+   0.752,
+   0.758,
+   0.728
+  ],
+  "4.0 m drop, 11.5 m delivery": [
+   0.781,
+   0.791,
+   0.782,
+   0.774,
+   0.767
+  ],
+  "3.0 m drop, 9.8 m delivery": [
+   0.764,
+   0.803,
+   0.767,
+   0.756,
+   0.783
+  ],
+  "4.0 m drop, 9.8 m delivery": [
+   0.813,
+   0.814,
+   0.786,
+   0.789,
+   0.791
+  ]
+ },
+ "delivery_curve": [
+  {
+   "pressure_m": 4.0,
+   "l_s": 5.36
+  },
+  {
+   "pressure_m": 6.0,
+   "l_s": 3.75
+  },
+  {
+   "pressure_m": 8.0,
+   "l_s": 2.85
+  },
+  {
+   "pressure_m": 9.0,
+   "l_s": 2.5
+  },
+  {
+   "pressure_m": 10.0,
+   "l_s": 2.15
+  },
+  {
+   "pressure_m": 11.0,
+   "l_s": 2.0
+  },
+  {
+   "pressure_m": 12.0,
+   "l_s": 1.79
+  },
+  {
+   "pressure_m": 13.0,
+   "l_s": 1.54
+  },
+  {
+   "pressure_m": 14.0,
+   "l_s": 1.4
+  },
+  {
+   "pressure_m": 15.0,
+   "l_s": 1.2
+  },
+  {
+   "pressure_m": 17.0,
+   "l_s": 1.06
+  },
+  {
+   "pressure_m": 20.0,
+   "l_s": 0.88
+  },
+  {
+   "pressure_m": 23.0,
+   "l_s": 0.69
+  },
+  {
+   "pressure_m": 26.0,
+   "l_s": 0.7
+  },
+  {
+   "pressure_m": 30.0,
+   "l_s": 0.43
+  },
+  {
+   "pressure_m": 35.0,
+   "l_s": 0.17
+  },
+  {
+   "pressure_m": 40.0,
+   "l_s": 0.04
+  },
+  {
+   "pressure_m": 45.0,
+   "l_s": 0.0
+  },
+  {
+   "pressure_m": 50.0,
+   "l_s": 0.0
+  },
+  {
+   "pressure_m": 60.0,
+   "l_s": 0.0
+  }
+ ],
+ "blocked": {
+  "old_24_turns": [
+   {
+    "open_share_of_the_nozzles": 1.0,
+    "pressure_m": 10.1,
+    "free_rpm": 1695,
+    "worst_open_v": 51.7
+   },
+   {
+    "open_share_of_the_nozzles": 0.75,
+    "pressure_m": 12.0,
+    "free_rpm": 1859,
+    "worst_open_v": 56.7
+   },
+   {
+    "open_share_of_the_nozzles": 0.5,
+    "pressure_m": 14.4,
+    "free_rpm": 2042,
+    "worst_open_v": 62.3
+   },
+   {
+    "open_share_of_the_nozzles": 0.25,
+    "pressure_m": 21.2,
+    "free_rpm": 2489,
+    "worst_open_v": 75.9
+   },
+   {
+    "open_share_of_the_nozzles": 0.0,
+    "pressure_m": 45.0,
+    "free_rpm": 3649,
+    "worst_open_v": 111.3
+   }
+  ],
+  "new_24_turns": [
+   {
+    "open_share_of_the_nozzles": 1.0,
+    "pressure_m": 11.5,
+    "free_rpm": 1811,
+    "worst_open_v": 55.2
+   },
+   {
+    "open_share_of_the_nozzles": 0.75,
+    "pressure_m": 13.0,
+    "free_rpm": 1935,
+    "worst_open_v": 59.0
+   },
+   {
+    "open_share_of_the_nozzles": 0.5,
+    "pressure_m": 15.8,
+    "free_rpm": 2141,
+    "worst_open_v": 65.3
+   },
+   {
+    "open_share_of_the_nozzles": 0.25,
+    "pressure_m": 23.0,
+    "free_rpm": 2594,
+    "worst_open_v": 79.1
+   },
+   {
+    "open_share_of_the_nozzles": 0.0,
+    "pressure_m": 45.0,
+    "free_rpm": 3649,
+    "worst_open_v": 111.3
+   }
+  ],
+  "new_22_turns": [
+   {
+    "open_share_of_the_nozzles": 1.0,
+    "pressure_m": 11.5,
+    "free_rpm": 1811,
+    "worst_open_v": 50.6
+   },
+   {
+    "open_share_of_the_nozzles": 0.75,
+    "pressure_m": 13.0,
+    "free_rpm": 1935,
+    "worst_open_v": 54.1
+   },
+   {
+    "open_share_of_the_nozzles": 0.5,
+    "pressure_m": 15.8,
+    "free_rpm": 2141,
+    "worst_open_v": 59.9
+   },
+   {
+    "open_share_of_the_nozzles": 0.25,
+    "pressure_m": 23.0,
+    "free_rpm": 2594,
+    "worst_open_v": 72.5
+   },
+   {
+    "open_share_of_the_nozzles": 0.0,
+    "pressure_m": 45.0,
+    "free_rpm": 3649,
+    "worst_open_v": 102.0
+   }
+  ],
+  "new_22_turns_with_relief_valve": [
+   {
+    "open_share_of_the_nozzles": 1.0,
+    "pressure_m": 11.5,
+    "free_rpm": 1811,
+    "worst_open_v": 50.6
+   },
+   {
+    "open_share_of_the_nozzles": 0.75,
+    "pressure_m": 13.0,
+    "free_rpm": 1934,
+    "worst_open_v": 54.1
+   },
+   {
+    "open_share_of_the_nozzles": 0.5,
+    "pressure_m": 13.0,
+    "free_rpm": 1934,
+    "worst_open_v": 54.1
+   },
+   {
+    "open_share_of_the_nozzles": 0.25,
+    "pressure_m": 13.0,
+    "free_rpm": 1934,
+    "worst_open_v": 54.1
+   },
+   {
+    "open_share_of_the_nozzles": 0.0,
+    "pressure_m": 13.0,
+    "free_rpm": 1934,
+    "worst_open_v": 54.1
+   }
+  ]
+ },
+ "stopping": [
+  {
+   "discs_held_open": 0,
+   "delivered_l_s": 2.16,
+   "water_through_the_ram_l_s": 15.4,
+   "highest_pressure_m": 11.7
+  },
+  {
+   "discs_held_open": 1,
+   "delivered_l_s": 0.0,
+   "water_through_the_ram_l_s": 17.0,
+   "highest_pressure_m": 1.8
+  },
+  {
+   "discs_held_open": 2,
+   "delivered_l_s": 0.0,
+   "water_through_the_ram_l_s": 32.6,
+   "highest_pressure_m": 1.7
+  }
+ ],
+ "arm": {
+  "push_of_the_water_on_one_disc_n": 81,
+  "spring_n": 120,
+  "relief_valve_bore_mm": 16.3
+ },
+ "deflector": {
+  "jet_push_n": 13.4,
+  "push_when_turned_by_90_deg_n": 18.9
+ },
+ "cooling_water_stops": {
+  "power_w": 226.7,
+  "coil_c_if_the_water_stops": 103,
+  "minutes_from_41_to_60_c_at_least": 3.9,
+  "note": "half of the winding is copper, ESTIMATE; resin and copper at higher resistance left out"
+ },
+ "box": [
+  {
+   "part": "Rectifier: six Schottky diodes MBR20L100CT",
+   "eur_version_1": 11.5,
+   "eur_lean": 11.8,
+   "note": "from the rectifier study"
+  },
+  {
+   "part": "Four capacitors, damper",
+   "eur_version_1": 13.15,
+   "eur_lean": 13.15,
+   "note": "keep"
+  },
+  {
+   "part": "Trip board 57.5 V: thyristor, 1 ohm, small parts",
+   "eur_version_1": 24.46,
+   "eur_lean": 24.46,
+   "note": "keep: second barrier for the battery"
+  },
+  {
+   "part": "Fuse and holder",
+   "eur_version_1": 38.3,
+   "eur_lean": 23.35,
+   "note": "keep, no spare fuse"
+  },
+  {
+   "part": "DC isolator",
+   "eur_version_1": 53.07,
+   "eur_lean": 0.0,
+   "note": "stop the ram, then pull the solar plug"
+  },
+  {
+   "part": "Surge arrester",
+   "eur_version_1": 40.0,
+   "eur_lean": 40.0,
+   "note": "keep"
+  },
+  {
+   "part": "Controller",
+   "eur_version_1": 150.95,
+   "eur_lean": 25.0,
+   "note": "small board with relays, ESTIMATE; no longer a barrier"
+  },
+  {
+   "part": "Three heat switches, wired in series",
+   "eur_version_1": 0.0,
+   "eur_lean": 10.5,
+   "note": "new, 3.49 EUR each, search result only"
+  },
+  {
+   "part": "Holding magnet and spring at the arm of the ram",
+   "eur_version_1": 0.0,
+   "eur_lean": 25.0,
+   "note": "new, ESTIMATE: no current = ram stops"
+  },
+  {
+   "part": "24 V supply in the house, two batteries",
+   "eur_version_1": 81.65,
+   "eur_lean": 30.0,
+   "note": "one 12 V battery charged by the generator, ESTIMATE"
+  },
+  {
+   "part": "Two motor valves with fittings",
+   "eur_version_1": 153.4,
+   "eur_lean": 0.0,
+   "note": "wrong behind a ram"
+  },
+  {
+   "part": "Relief valve",
+   "eur_version_1": 0.0,
+   "eur_lean": 20.0,
+   "note": "new and necessary, ESTIMATE"
+  },
+  {
+   "part": "Steel cabinet, IP66",
+   "eur_version_1": 90.75,
+   "eur_lean": 45.0,
+   "note": "300 x 200 x 120 mm, search result only"
+  },
+  {
+   "part": "Metal sheet, glands, lamp",
+   "eur_version_1": 25.0,
+   "eur_lean": 25.0,
+   "note": "keep"
+  },
+  {
+   "part": "Small box, short cable ends, Y cable",
+   "eur_version_1": 69.0,
+   "eur_lean": 69.0,
+   "note": "keep"
+  },
+  {
+   "part": "Cable, 25 m",
+   "eur_version_1": 150.0,
+   "eur_lean": 150.0,
+   "note": "2 x 10 mm2 at 2.99 EUR per meter, no signal cable"
+  },
+  {
+   "part": "Small roof, earth rod",
+   "eur_version_1": 95.0,
+   "eur_lean": 95.0,
+   "note": "keep"
+  }
+ ],
+ "box_sum": {
+  "version_1": 996.23,
+  "lean": 607.26
+ },
+ "cooling_eur": {
+  "copper tube 6 x 1 mm, 1 m (search result only)": 7.0,
+  "aluminum powder, 250 g": 11.09,
+  "strainer, hose, fittings (ESTIMATE)": 15.0
+ },
+ "systems": [
+  {
+   "name": "1 ram, 2 m, today",
+   "drop_m": 2.0,
+   "stream_l_s": 16.0,
+   "delivery_m": 9.8,
+   "ram_eff": 0.722,
+   "to_the_nozzles_l_s": 2.22,
+   "nozzle_head_m": 8.7,
+   "free_rpm": 1618,
+   "worst_open_v": 49.3,
+   "turns": 24,
+   "rpm": 874,
+   "volts": 19.6,
+   "amps": 5.3,
+   "dc_w": 103.7,
+   "shaft_w": 122.4,
+   "coil_heat_w": 8.2,
+   "hottest_turn_c": 58.6,
+   "coil_mean_c": 58.6,
+   "magnet_c": 49.8,
+   "heat_to_water_w": 0.0,
+   "limit_w": 103.7,
+   "limited": true,
+   "money": {
+    "eur": 3323,
+    "watts": 104,
+    "kwh_a": 526,
+    "eur_per_yearly_kwh": 6.3,
+    "payback_y": 29
+   }
+  },
+  {
+   "name": "1 ram, 2 m, lean box, 11.5 m, no cooling",
+   "drop_m": 2.0,
+   "stream_l_s": 16.0,
+   "delivery_m": 11.5,
+   "ram_eff": 0.73,
+   "to_the_nozzles_l_s": 1.91,
+   "nozzle_head_m": 10.6,
+   "free_rpm": 1780,
+   "worst_open_v": 49.8,
+   "turns": 22,
+   "rpm": 943,
+   "volts": 19.9,
+   "amps": 5.5,
+   "dc_w": 108.7,
+   "shaft_w": 125.3,
+   "coil_heat_w": 8.4,
+   "hottest_turn_c": 58.9,
+   "coil_mean_c": 58.9,
+   "magnet_c": 50.1,
+   "heat_to_water_w": 0.0,
+   "limit_w": 108.7,
+   "limited": true,
+   "money": {
+    "eur": 2934,
+    "watts": 109,
+    "kwh_a": 550,
+    "eur_per_yearly_kwh": 5.3,
+    "payback_y": 24
+   }
+  },
+  {
+   "name": "1 ram, 2 m, the same with cooling",
+   "drop_m": 2.0,
+   "stream_l_s": 16.0,
+   "delivery_m": 11.5,
+   "ram_eff": 0.73,
+   "to_the_nozzles_l_s": 1.91,
+   "nozzle_head_m": 10.6,
+   "free_rpm": 1780,
+   "worst_open_v": 49.8,
+   "turns": 22,
+   "rpm": 943,
+   "volts": 20.5,
+   "amps": 5.5,
+   "dc_w": 112.3,
+   "shaft_w": 128.4,
+   "coil_heat_w": 7.9,
+   "hottest_turn_c": 33.0,
+   "coil_mean_c": 30.2,
+   "magnet_c": 32.9,
+   "heat_to_water_w": 10.4,
+   "limit_w": 263.4,
+   "limited": false,
+   "money": {
+    "eur": 2967,
+    "watts": 112,
+    "kwh_a": 564,
+    "eur_per_yearly_kwh": 5.3,
+    "payback_y": 24
+   }
+  },
+  {
+   "name": "1 ram, 3 m, today",
+   "drop_m": 3.0,
+   "stream_l_s": 16.0,
+   "delivery_m": 9.8,
+   "ram_eff": 0.775,
+   "to_the_nozzles_l_s": 3.57,
+   "nozzle_head_m": 7.9,
+   "free_rpm": 1534,
+   "worst_open_v": 46.8,
+   "turns": 24,
+   "rpm": 828,
+   "volts": 18.3,
+   "amps": 5.6,
+   "dc_w": 102.2,
+   "shaft_w": 121.7,
+   "coil_heat_w": 8.7,
+   "hottest_turn_c": 60.1,
+   "coil_mean_c": 60.1,
+   "magnet_c": 50.5,
+   "heat_to_water_w": 0.0,
+   "limit_w": 102.2,
+   "limited": true,
+   "money": {
+    "eur": 3323,
+    "watts": 102,
+    "kwh_a": 516,
+    "eur_per_yearly_kwh": 6.4,
+    "payback_y": 30
+   }
+  },
+  {
+   "name": "1 ram, 3 m, cooled",
+   "drop_m": 3.0,
+   "stream_l_s": 16.0,
+   "delivery_m": 11.5,
+   "ram_eff": 0.768,
+   "to_the_nozzles_l_s": 3.01,
+   "nozzle_head_m": 10.5,
+   "free_rpm": 1773,
+   "worst_open_v": 49.6,
+   "turns": 22,
+   "rpm": 975,
+   "volts": 20.4,
+   "amps": 8.4,
+   "dc_w": 172.0,
+   "shaft_w": 199.6,
+   "coil_heat_w": 15.2,
+   "hottest_turn_c": 39.0,
+   "coil_mean_c": 34.7,
+   "magnet_c": 35.6,
+   "heat_to_water_w": 16.1,
+   "limit_w": 263.1,
+   "limited": false,
+   "money": {
+    "eur": 2992,
+    "watts": 170,
+    "kwh_a": 826,
+    "eur_per_yearly_kwh": 3.6,
+    "payback_y": 14
+   }
+  },
+  {
+   "name": "1 ram, 4 m, cooled",
+   "drop_m": 4.0,
+   "stream_l_s": 16.0,
+   "delivery_m": 11.5,
+   "ram_eff": 0.779,
+   "to_the_nozzles_l_s": 4.08,
+   "nozzle_head_m": 10.5,
+   "free_rpm": 1773,
+   "worst_open_v": 49.6,
+   "turns": 22,
+   "rpm": 993,
+   "volts": 20.0,
+   "amps": 11.3,
+   "dc_w": 226.7,
+   "shaft_w": 269.0,
+   "coil_heat_w": 25.5,
+   "hottest_turn_c": 47.3,
+   "coil_mean_c": 40.9,
+   "magnet_c": 39.3,
+   "heat_to_water_w": 24.0,
+   "limit_w": 263.1,
+   "limited": false,
+   "money": {
+    "eur": 2992,
+    "watts": 221,
+    "kwh_a": 1023,
+    "eur_per_yearly_kwh": 2.9,
+    "payback_y": 11
+   }
+  },
+  {
+   "name": "2 rams, 2 m, one cooled generator",
+   "drop_m": 2.0,
+   "stream_l_s": 32.0,
+   "delivery_m": 11.5,
+   "ram_eff": 0.73,
+   "to_the_nozzles_l_s": 3.82,
+   "nozzle_head_m": 10.5,
+   "free_rpm": 1773,
+   "worst_open_v": 49.6,
+   "turns": 22,
+   "rpm": 993,
+   "volts": 20.3,
+   "amps": 10.6,
+   "dc_w": 213.8,
+   "shaft_w": 251.9,
+   "coil_heat_w": 22.5,
+   "hottest_turn_c": 44.8,
+   "coil_mean_c": 39.1,
+   "magnet_c": 38.2,
+   "heat_to_water_w": 21.7,
+   "limit_w": 263.1,
+   "limited": false,
+   "money": {
+    "eur": 4136,
+    "watts": 209,
+    "kwh_a": 980,
+    "eur_per_yearly_kwh": 4.2,
+    "payback_y": 18
+   }
+  },
+  {
+   "name": "Wheel of step 7, 2 m, 18.9 L/s, today",
+   "drop_m": 2.0,
+   "stream_l_s": 18.9,
+   "rpm": 876,
+   "volts": 19.8,
+   "amps": 5.0,
+   "dc_w": 99.1,
+   "shaft_w": 116.6,
+   "coil_heat_w": 7.6,
+   "hottest_turn_c": 57.0,
+   "coil_mean_c": 57.0,
+   "magnet_c": 48.8,
+   "heat_to_water_w": 0.0,
+   "limit_w": 104.3,
+   "limited": false,
+   "money": {
+    "eur": 2205,
+    "watts": 99,
+    "kwh_a": 501,
+    "eur_per_yearly_kwh": 4.4,
+    "payback_y": 18
+   }
+  },
+  {
+   "name": "Wheel of step 7, 2 m, 18.9 L/s, lean box",
+   "drop_m": 2.0,
+   "stream_l_s": 18.9,
+   "rpm": 860,
+   "volts": 19.8,
+   "amps": 5.1,
+   "dc_w": 101.7,
+   "shaft_w": 117.0,
+   "coil_heat_w": 7.8,
+   "hottest_turn_c": 57.5,
+   "coil_mean_c": 57.5,
+   "magnet_c": 49.1,
+   "heat_to_water_w": 0.0,
+   "limit_w": 104.8,
+   "limited": false,
+   "money": {
+    "eur": 1924,
+    "watts": 102,
+    "kwh_a": 516,
+    "eur_per_yearly_kwh": 3.7,
+    "payback_y": 15
+   }
+  },
+  {
+   "name": "Wheel of step 7, 2 m, 38 L/s, cooled",
+   "drop_m": 2.0,
+   "stream_l_s": 37.8,
+   "rpm": 909,
+   "volts": 20.3,
+   "amps": 9.7,
+   "dc_w": 196.8,
+   "shaft_w": 231.4,
+   "coil_heat_w": 20.5,
+   "hottest_turn_c": 43.2,
+   "coil_mean_c": 37.8,
+   "magnet_c": 37.4,
+   "heat_to_water_w": 20.1,
+   "limit_w": 252.5,
+   "limited": false,
+   "money": {
+    "eur": 2383,
+    "watts": 193,
+    "kwh_a": 919,
+    "eur_per_yearly_kwh": 2.6,
+    "payback_y": 9
+   }
+  },
+  {
+   "name": "Wheel of step 7, 3 m, 16 L/s, cooled",
+   "drop_m": 3.0,
+   "stream_l_s": 16.0,
+   "rpm": 876,
+   "volts": 20.3,
+   "amps": 6.6,
+   "dc_w": 134.1,
+   "shaft_w": 154.2,
+   "coil_heat_w": 10.6,
+   "hottest_turn_c": 35.1,
+   "coil_mean_c": 31.8,
+   "magnet_c": 33.8,
+   "heat_to_water_w": 12.4,
+   "limit_w": 252.5,
+   "limited": false,
+   "money": {
+    "eur": 1958,
+    "watts": 133,
+    "kwh_a": 663,
+    "eur_per_yearly_kwh": 3.0,
+    "payback_y": 11
+   }
+  },
+  {
+   "name": "Turgo wheel with belt, 2 m, 18.9 L/s, cooled",
+   "drop_m": 2.0,
+   "stream_l_s": 18.9,
+   "rpm": 893,
+   "volts": 20.3,
+   "amps": 8.2,
+   "dc_w": 167.1,
+   "shaft_w": 194.4,
+   "coil_heat_w": 15.3,
+   "hottest_turn_c": 39.0,
+   "coil_mean_c": 34.7,
+   "magnet_c": 35.5,
+   "heat_to_water_w": 16.1,
+   "limit_w": 252.5,
+   "limited": false,
+   "money": {
+    "eur": 1983,
+    "watts": 165,
+    "kwh_a": 805,
+    "eur_per_yearly_kwh": 2.5,
+    "payback_y": 9
+   }
+  }
+ ],
+ "two_rams_two_generators_of_version_1": {
+  "eur": 6226,
+  "watts": 208,
+  "kwh_a": 976,
+  "eur_per_yearly_kwh": 6.4,
+  "payback_y": 27
+ },
+ "ranges": {
+  "1 ram, 2 m": [
+   {
+    "name": "1 ram, 2 m, everything bad",
+    "drop_m": 2.0,
+    "stream_l_s": 16.0,
+    "delivery_m": 11.5,
+    "ram_eff": 0.62,
+    "to_the_nozzles_l_s": 1.62,
+    "nozzle_head_m": 10.7,
+    "free_rpm": 1790,
+    "worst_open_v": 50.0,
+    "turns": 22,
+    "rpm": 931,
+    "volts": 20.3,
+    "amps": 4.4,
+    "dc_w": 89.2,
+    "shaft_w": 102.0,
+    "coil_heat_w": 6.1,
+    "hottest_turn_c": 40.5,
+    "coil_mean_c": 38.1,
+    "magnet_c": 38.1,
+    "heat_to_water_w": 6.1,
+    "limit_w": 157.3,
+    "limited": false,
+    "money": {
+     "eur": 3412,
+     "watts": 89,
+     "kwh_a": 451,
+     "eur_per_yearly_kwh": 7.6,
+     "payback_y": 38
+    }
+   },
+   {
+    "name": "1 ram, 2 m, everything good",
+    "drop_m": 2.0,
+    "stream_l_s": 16.0,
+    "delivery_m": 11.5,
+    "ram_eff": 0.788,
+    "to_the_nozzles_l_s": 2.06,
+    "nozzle_head_m": 10.5,
+    "free_rpm": 1774,
+    "worst_open_v": 49.6,
+    "turns": 22,
+    "rpm": 940,
+    "volts": 20.1,
+    "amps": 6.4,
+    "dc_w": 129.1,
+    "shaft_w": 148.3,
+    "coil_heat_w": 9.8,
+    "hottest_turn_c": 34.6,
+    "coil_mean_c": 31.4,
+    "magnet_c": 33.6,
+    "heat_to_water_w": 11.9,
+    "limit_w": 263.1,
+    "limited": false,
+    "money": {
+     "eur": 2670,
+     "watts": 128,
+     "kwh_a": 640,
+     "eur_per_yearly_kwh": 4.2,
+     "payback_y": 18
+    }
+   }
+  ],
+  "1 ram, 3 m": [
+   {
+    "name": "1 ram, 3 m, everything bad",
+    "drop_m": 3.0,
+    "stream_l_s": 16.0,
+    "delivery_m": 11.5,
+    "ram_eff": 0.652,
+    "to_the_nozzles_l_s": 2.56,
+    "nozzle_head_m": 10.5,
+    "free_rpm": 1773,
+    "worst_open_v": 49.6,
+    "turns": 22,
+    "rpm": 957,
+    "volts": 20.2,
+    "amps": 6.8,
+    "dc_w": 136.1,
+    "shaft_w": 157.2,
+    "coil_heat_w": 11.1,
+    "hottest_turn_c": 50.0,
+    "coil_mean_c": 46.3,
+    "magnet_c": 43.2,
+    "heat_to_water_w": 9.2,
+    "limit_w": 157.1,
+    "limited": false,
+    "money": {
+     "eur": 3441,
+     "watts": 135,
+     "kwh_a": 672,
+     "eur_per_yearly_kwh": 5.1,
+     "payback_y": 21
+    }
+   },
+   {
+    "name": "1 ram, 3 m, everything good",
+    "drop_m": 3.0,
+    "stream_l_s": 16.0,
+    "delivery_m": 11.5,
+    "ram_eff": 0.829,
+    "to_the_nozzles_l_s": 3.25,
+    "nozzle_head_m": 10.5,
+    "free_rpm": 1773,
+    "worst_open_v": 49.6,
+    "turns": 22,
+    "rpm": 975,
+    "volts": 20.0,
+    "amps": 9.9,
+    "dc_w": 197.7,
+    "shaft_w": 232.2,
+    "coil_heat_w": 19.9,
+    "hottest_turn_c": 42.8,
+    "coil_mean_c": 37.5,
+    "magnet_c": 37.3,
+    "heat_to_water_w": 19.7,
+    "limit_w": 263.1,
+    "limited": false,
+    "money": {
+     "eur": 2693,
+     "watts": 194,
+     "kwh_a": 923,
+     "eur_per_yearly_kwh": 2.9,
+     "payback_y": 11
+    }
+   }
+  ],
+  "1 ram, 4 m": [
+   {
+    "name": "1 ram, 4 m, everything bad",
+    "drop_m": 4.0,
+    "stream_l_s": 16.0,
+    "delivery_m": 11.5,
+    "ram_eff": 0.662,
+    "to_the_nozzles_l_s": 3.46,
+    "nozzle_head_m": 10.5,
+    "free_rpm": 1773,
+    "worst_open_v": 49.6,
+    "turns": 22,
+    "rpm": 957,
+    "volts": 19.8,
+    "amps": 8.0,
+    "dc_w": 157.1,
+    "shaft_w": 183.2,
+    "coil_heat_w": 14.5,
+    "hottest_turn_c": 56.4,
+    "coil_mean_c": 51.9,
+    "magnet_c": 46.6,
+    "heat_to_water_w": 11.3,
+    "limit_w": 157.1,
+    "limited": true,
+    "money": {
+     "eur": 3441,
+     "watts": 155,
+     "kwh_a": 762,
+     "eur_per_yearly_kwh": 4.5,
+     "payback_y": 18
+    }
+   },
+   {
+    "name": "1 ram, 4 m, everything good",
+    "drop_m": 4.0,
+    "stream_l_s": 16.0,
+    "delivery_m": 11.5,
+    "ram_eff": 0.841,
+    "to_the_nozzles_l_s": 4.4,
+    "nozzle_head_m": 10.5,
+    "free_rpm": 1773,
+    "worst_open_v": 49.6,
+    "turns": 22,
+    "rpm": 1010,
+    "volts": 20.0,
+    "amps": 13.0,
+    "dc_w": 258.8,
+    "shaft_w": 311.2,
+    "coil_heat_w": 32.9,
+    "hottest_turn_c": 53.2,
+    "coil_mean_c": 45.3,
+    "magnet_c": 42.1,
+    "heat_to_water_w": 29.7,
+    "limit_w": 263.1,
+    "limited": false,
+    "money": {
+     "eur": 2693,
+     "watts": 250,
+     "kwh_a": 1121,
+     "eur_per_yearly_kwh": 2.4,
+     "payback_y": 9
+    }
+   }
+  ],
+  "2 rams, 2 m": [
+   {
+    "name": "2 rams, 2 m, everything bad",
+    "drop_m": 2.0,
+    "stream_l_s": 32.0,
+    "delivery_m": 11.5,
+    "ram_eff": 0.62,
+    "to_the_nozzles_l_s": 3.24,
+    "nozzle_head_m": 10.5,
+    "free_rpm": 1773,
+    "worst_open_v": 49.6,
+    "turns": 22,
+    "rpm": 957,
+    "volts": 19.8,
+    "amps": 8.0,
+    "dc_w": 157.1,
+    "shaft_w": 183.2,
+    "coil_heat_w": 14.5,
+    "hottest_turn_c": 56.4,
+    "coil_mean_c": 51.9,
+    "magnet_c": 46.6,
+    "heat_to_water_w": 11.3,
+    "limit_w": 157.1,
+    "limited": true,
+    "money": {
+     "eur": 4757,
+     "watts": 155,
+     "kwh_a": 762,
+     "eur_per_yearly_kwh": 6.2,
+     "payback_y": 29
+    }
+   },
+   {
+    "name": "2 rams, 2 m, everything good",
+    "drop_m": 2.0,
+    "stream_l_s": 32.0,
+    "delivery_m": 11.5,
+    "ram_eff": 0.788,
+    "to_the_nozzles_l_s": 4.12,
+    "nozzle_head_m": 10.5,
+    "free_rpm": 1773,
+    "worst_open_v": 49.6,
+    "turns": 22,
+    "rpm": 1010,
+    "volts": 20.2,
+    "amps": 12.1,
+    "dc_w": 244.5,
+    "shaft_w": 291.4,
+    "coil_heat_w": 28.9,
+    "hottest_turn_c": 50.0,
+    "coil_mean_c": 42.9,
+    "magnet_c": 40.6,
+    "heat_to_water_w": 26.6,
+    "limit_w": 263.1,
+    "limited": false,
+    "money": {
+     "eur": 3723,
+     "watts": 237,
+     "kwh_a": 1079,
+     "eur_per_yearly_kwh": 3.5,
+     "payback_y": 14
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,963 @@
+{
+ "evidence": "[CALC] from the single studies",
+ "schottky_extra_w": [
+  0,
+  1.09,
+  1.87,
+  2.55
+ ],
+ "water_for_100_w": {
+  "now, measured, 1.5 m": 25.6,
+  "new nozzle, cautious, 1.5 m": 20.3,
+  "new nozzle, hopeful, 1.5 m": 16.1,
+  "now, measured, 2.0 m": 18.4,
+  "new nozzle, cautious, 2.0 m": 14.6,
+  "new nozzle, hopeful, 2.0 m": 11.6,
+  "now, measured, 3.0 m": 11.8,
+  "new nozzle, cautious, 3.0 m": 9.4,
+  "new nozzle, hopeful, 3.0 m": 7.4,
+  "now, measured, 4.0 m": 8.7,
+  "new nozzle, cautious, 4.0 m": 6.9,
+  "new nozzle, hopeful, 4.0 m": 5.5,
+  "Turgo, cautious, 1.5 m": 16.2,
+  "Turgo, cautious, 2.0 m": 11.0,
+  "Turgo, cautious, 3.0 m": 7.0,
+  "Turgo, cautious, 4.0 m": 5.2,
+  "Turgo, hopeful, 1.5 m": 13.4,
+  "Turgo, hopeful, 2.0 m": 9.4,
+  "Turgo, hopeful, 3.0 m": 5.9,
+  "Turgo, hopeful, 4.0 m": 4.5,
+  "propeller, cautious, 0.8 m": 34.4,
+  "propeller, cautious, 1.0 m": 26.3,
+  "propeller, cautious, 1.5 m": 17.7,
+  "propeller, hopeful, 0.8 m": 22.6,
+  "propeller, hopeful, 1.0 m": 17.7,
+  "propeller, cautious, 2.0 m": 14.6,
+  "propeller, hopeful, 1.5 m": 13.4,
+  "propeller, hopeful, 2.0 m": 10.7,
+  "now, measured, 0.8 m": 56.2,
+  "now, measured, 1.0 m": 41.9
+ },
+ "by_water": [
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 1.0,
+   "water_l_s": 15,
+   "dc_w": 57,
+   "kwh_a": 287,
+   "eur_per_yearly_kwh": 8.3,
+   "payback_y": 43
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 1.0,
+   "water_l_s": 15,
+   "dc_w": 85,
+   "kwh_a": 431,
+   "eur_per_yearly_kwh": 5.5,
+   "payback_y": 23
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 1.0,
+   "water_l_s": 15,
+   "dc_w": 35,
+   "kwh_a": 170,
+   "eur_per_yearly_kwh": 13.0,
+   "payback_y": 138
+  },
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 1.0,
+   "water_l_s": 20,
+   "dc_w": 76,
+   "kwh_a": 385,
+   "eur_per_yearly_kwh": 6.1,
+   "payback_y": 27
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 1.0,
+   "water_l_s": 20,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.5,
+   "payback_y": 18
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 1.0,
+   "water_l_s": 20,
+   "dc_w": 47,
+   "kwh_a": 234,
+   "eur_per_yearly_kwh": 9.4,
+   "payback_y": 59
+  },
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 1.0,
+   "water_l_s": 27,
+   "dc_w": 103,
+   "kwh_a": 521,
+   "eur_per_yearly_kwh": 4.6,
+   "payback_y": 18
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 1.0,
+   "water_l_s": 27,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.5,
+   "payback_y": 18
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 1.0,
+   "water_l_s": 27,
+   "dc_w": 65,
+   "kwh_a": 329,
+   "eur_per_yearly_kwh": 6.7,
+   "payback_y": 32
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 1.5,
+   "water_l_s": 10,
+   "dc_w": 39,
+   "kwh_a": 191,
+   "eur_per_yearly_kwh": 11.5,
+   "payback_y": 96
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 1.5,
+   "water_l_s": 10,
+   "dc_w": 49,
+   "kwh_a": 245,
+   "eur_per_yearly_kwh": 8.9,
+   "payback_y": 53
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 1.5,
+   "water_l_s": 10,
+   "dc_w": 62,
+   "kwh_a": 313,
+   "eur_per_yearly_kwh": 6.9,
+   "payback_y": 34
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 1.5,
+   "water_l_s": 10,
+   "dc_w": 62,
+   "kwh_a": 313,
+   "eur_per_yearly_kwh": 7.0,
+   "payback_y": 35
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 1.5,
+   "water_l_s": 10,
+   "dc_w": 75,
+   "kwh_a": 380,
+   "eur_per_yearly_kwh": 5.8,
+   "payback_y": 26
+  },
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 1.5,
+   "water_l_s": 10,
+   "dc_w": 57,
+   "kwh_a": 287,
+   "eur_per_yearly_kwh": 8.3,
+   "payback_y": 43
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 1.5,
+   "water_l_s": 10,
+   "dc_w": 75,
+   "kwh_a": 380,
+   "eur_per_yearly_kwh": 6.2,
+   "payback_y": 28
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 1.5,
+   "water_l_s": 15,
+   "dc_w": 58,
+   "kwh_a": 292,
+   "eur_per_yearly_kwh": 7.5,
+   "payback_y": 39
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 1.5,
+   "water_l_s": 15,
+   "dc_w": 74,
+   "kwh_a": 375,
+   "eur_per_yearly_kwh": 5.8,
+   "payback_y": 26
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 1.5,
+   "water_l_s": 15,
+   "dc_w": 93,
+   "kwh_a": 471,
+   "eur_per_yearly_kwh": 4.6,
+   "payback_y": 19
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 1.5,
+   "water_l_s": 15,
+   "dc_w": 93,
+   "kwh_a": 471,
+   "eur_per_yearly_kwh": 4.7,
+   "payback_y": 19
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 1.5,
+   "water_l_s": 15,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 1.5,
+   "water_l_s": 15,
+   "dc_w": 85,
+   "kwh_a": 431,
+   "eur_per_yearly_kwh": 5.5,
+   "payback_y": 23
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 1.5,
+   "water_l_s": 15,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.5,
+   "payback_y": 18
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 1.5,
+   "water_l_s": 20,
+   "dc_w": 78,
+   "kwh_a": 396,
+   "eur_per_yearly_kwh": 5.6,
+   "payback_y": 24
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 1.5,
+   "water_l_s": 20,
+   "dc_w": 99,
+   "kwh_a": 501,
+   "eur_per_yearly_kwh": 4.3,
+   "payback_y": 17
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 1.5,
+   "water_l_s": 20,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.1,
+   "payback_y": 16
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 1.5,
+   "water_l_s": 20,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 1.5,
+   "water_l_s": 20,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 1.5,
+   "water_l_s": 20,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.5,
+   "payback_y": 18
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 1.5,
+   "water_l_s": 20,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.5,
+   "payback_y": 18
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 2.0,
+   "water_l_s": 6,
+   "dc_w": 32,
+   "kwh_a": 153,
+   "eur_per_yearly_kwh": 14.4,
+   "payback_y": 208
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 6,
+   "dc_w": 41,
+   "kwh_a": 202,
+   "eur_per_yearly_kwh": 10.7,
+   "payback_y": 81
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 6,
+   "dc_w": 52,
+   "kwh_a": 261,
+   "eur_per_yearly_kwh": 8.3,
+   "payback_y": 47
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 6,
+   "dc_w": 54,
+   "kwh_a": 271,
+   "eur_per_yearly_kwh": 8.1,
+   "payback_y": 45
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 6,
+   "dc_w": 64,
+   "kwh_a": 324,
+   "eur_per_yearly_kwh": 6.8,
+   "payback_y": 33
+  },
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 6,
+   "dc_w": 41,
+   "kwh_a": 202,
+   "eur_per_yearly_kwh": 11.7,
+   "payback_y": 89
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 6,
+   "dc_w": 56,
+   "kwh_a": 282,
+   "eur_per_yearly_kwh": 8.4,
+   "payback_y": 45
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 2.0,
+   "water_l_s": 8,
+   "dc_w": 43,
+   "kwh_a": 213,
+   "eur_per_yearly_kwh": 10.4,
+   "payback_y": 73
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 8,
+   "dc_w": 55,
+   "kwh_a": 276,
+   "eur_per_yearly_kwh": 7.9,
+   "payback_y": 42
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 8,
+   "dc_w": 69,
+   "kwh_a": 349,
+   "eur_per_yearly_kwh": 6.2,
+   "payback_y": 29
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 8,
+   "dc_w": 73,
+   "kwh_a": 370,
+   "eur_per_yearly_kwh": 6.0,
+   "payback_y": 27
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 8,
+   "dc_w": 86,
+   "kwh_a": 436,
+   "eur_per_yearly_kwh": 5.1,
+   "payback_y": 21
+  },
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 8,
+   "dc_w": 55,
+   "kwh_a": 276,
+   "eur_per_yearly_kwh": 8.6,
+   "payback_y": 46
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 8,
+   "dc_w": 75,
+   "kwh_a": 380,
+   "eur_per_yearly_kwh": 6.2,
+   "payback_y": 28
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 2.0,
+   "water_l_s": 10,
+   "dc_w": 54,
+   "kwh_a": 271,
+   "eur_per_yearly_kwh": 8.1,
+   "payback_y": 45
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 10,
+   "dc_w": 69,
+   "kwh_a": 349,
+   "eur_per_yearly_kwh": 6.2,
+   "payback_y": 29
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 10,
+   "dc_w": 86,
+   "kwh_a": 436,
+   "eur_per_yearly_kwh": 5.0,
+   "payback_y": 21
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 10,
+   "dc_w": 91,
+   "kwh_a": 461,
+   "eur_per_yearly_kwh": 4.8,
+   "payback_y": 20
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 10,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 10,
+   "dc_w": 69,
+   "kwh_a": 349,
+   "eur_per_yearly_kwh": 6.8,
+   "payback_y": 31
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 10,
+   "dc_w": 93,
+   "kwh_a": 471,
+   "eur_per_yearly_kwh": 5.0,
+   "payback_y": 21
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 2.0,
+   "water_l_s": 12,
+   "dc_w": 65,
+   "kwh_a": 329,
+   "eur_per_yearly_kwh": 6.7,
+   "payback_y": 32
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 12,
+   "dc_w": 82,
+   "kwh_a": 416,
+   "eur_per_yearly_kwh": 5.2,
+   "payback_y": 22
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 12,
+   "dc_w": 103,
+   "kwh_a": 521,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 16
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 12,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 12,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 12,
+   "dc_w": 82,
+   "kwh_a": 416,
+   "eur_per_yearly_kwh": 5.7,
+   "payback_y": 24
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 12,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.5,
+   "payback_y": 18
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 2.0,
+   "water_l_s": 15,
+   "dc_w": 82,
+   "kwh_a": 416,
+   "eur_per_yearly_kwh": 5.3,
+   "payback_y": 23
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 15,
+   "dc_w": 103,
+   "kwh_a": 521,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 16
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 15,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.1,
+   "payback_y": 16
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 15,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 15,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 15,
+   "dc_w": 103,
+   "kwh_a": 521,
+   "eur_per_yearly_kwh": 4.6,
+   "payback_y": 18
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 15,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.5,
+   "payback_y": 18
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 2.0,
+   "water_l_s": 19,
+   "dc_w": 103,
+   "kwh_a": 521,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 19,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.1,
+   "payback_y": 16
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 19,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.1,
+   "payback_y": 16
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 19,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 19,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "propeller",
+   "case": "cautious",
+   "drop_m": 2.0,
+   "water_l_s": 19,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.5,
+   "payback_y": 18
+  },
+  {
+   "machine": "propeller",
+   "case": "hopeful",
+   "drop_m": 2.0,
+   "water_l_s": 19,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.5,
+   "payback_y": 18
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 3.0,
+   "water_l_s": 5,
+   "dc_w": 42,
+   "kwh_a": 207,
+   "eur_per_yearly_kwh": 10.6,
+   "payback_y": 78
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 3.0,
+   "water_l_s": 5,
+   "dc_w": 53,
+   "kwh_a": 266,
+   "eur_per_yearly_kwh": 8.2,
+   "payback_y": 45
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 3.0,
+   "water_l_s": 5,
+   "dc_w": 68,
+   "kwh_a": 344,
+   "eur_per_yearly_kwh": 6.3,
+   "payback_y": 29
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 3.0,
+   "water_l_s": 5,
+   "dc_w": 72,
+   "kwh_a": 365,
+   "eur_per_yearly_kwh": 6.0,
+   "payback_y": 27
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 3.0,
+   "water_l_s": 5,
+   "dc_w": 84,
+   "kwh_a": 426,
+   "eur_per_yearly_kwh": 5.2,
+   "payback_y": 22
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 3.0,
+   "water_l_s": 7,
+   "dc_w": 59,
+   "kwh_a": 297,
+   "eur_per_yearly_kwh": 7.4,
+   "payback_y": 38
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 3.0,
+   "water_l_s": 7,
+   "dc_w": 75,
+   "kwh_a": 380,
+   "eur_per_yearly_kwh": 5.7,
+   "payback_y": 25
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 3.0,
+   "water_l_s": 7,
+   "dc_w": 95,
+   "kwh_a": 481,
+   "eur_per_yearly_kwh": 4.5,
+   "payback_y": 18
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 3.0,
+   "water_l_s": 7,
+   "dc_w": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.4,
+   "payback_y": 17
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 3.0,
+   "water_l_s": 7,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 3.0,
+   "water_l_s": 10,
+   "dc_w": 85,
+   "kwh_a": 431,
+   "eur_per_yearly_kwh": 5.1,
+   "payback_y": 22
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 3.0,
+   "water_l_s": 10,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.1,
+   "payback_y": 16
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 3.0,
+   "water_l_s": 10,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.1,
+   "payback_y": 16
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 3.0,
+   "water_l_s": 10,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 3.0,
+   "water_l_s": 10,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "now",
+   "case": "measured",
+   "drop_m": 3.0,
+   "water_l_s": 12,
+   "dc_w": 102,
+   "kwh_a": 516,
+   "eur_per_yearly_kwh": 4.3,
+   "payback_y": 17
+  },
+  {
+   "machine": "new nozzle",
+   "case": "cautious",
+   "drop_m": 3.0,
+   "water_l_s": 12,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.1,
+   "payback_y": 16
+  },
+  {
+   "machine": "new nozzle",
+   "case": "hopeful",
+   "drop_m": 3.0,
+   "water_l_s": 12,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.1,
+   "payback_y": 16
+  },
+  {
+   "machine": "Turgo",
+   "case": "cautious",
+   "drop_m": 3.0,
+   "water_l_s": 12,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  },
+  {
+   "machine": "Turgo",
+   "case": "hopeful",
+   "drop_m": 3.0,
+   "water_l_s": 12,
+   "dc_w": 104,
+   "kwh_a": 526,
+   "eur_per_yearly_kwh": 4.2,
+   "payback_y": 17
+  }
+ ]
+}

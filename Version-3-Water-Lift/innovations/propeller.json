@@ -1,0 +1,1691 @@
+{
+ "limiting_cases": {
+  "flat_plate_lift_ratio": 0.986,
+  "dense_row_follows_blade": 0.93,
+  "dense_row_forgets_inlet": 0.0,
+  "no_losses_efficiency": 1.0,
+  "energy_balance_error": 5.551115123125783e-17
+ },
+ "check_shinshu": {
+  "flow_derived_l_s": 27.5,
+  "at_best_point": {
+   "drop_m": 0.48,
+   "rpm": 568,
+   "shaft_w_measured": 95
+  },
+  "best_measured": 0.785,
+  "best_model": 0.746,
+  "best_speed_measured": "77 to 100, flat top",
+  "best_speed_model": 88,
+  "efficiency_error_points_working_range": -3.3,
+  "efficiency_error_points_fast": -4.9,
+  "efficiency_error_points_stalled": 17.8,
+  "torque_error_fast_pct": [
+   -4,
+   -8,
+   -12
+  ],
+  "free_running_measured_carried_on": 203,
+  "free_running_model": 212,
+  "free_over_best_measured": 2.39,
+  "specific_speed_nq": 163,
+  "loss_m": {
+   "H": 0.48,
+   "euler": 0.374,
+   "vanes": 0.016,
+   "blades": 0.046,
+   "shock": 0.027,
+   "swirl": 0.0,
+   "draft": 0.017,
+   "tip": 0.01
+  }
+ },
+ "check_nepal": {
+  "implied_drop_from_chart_m": {
+   "25.3": 0.745,
+   "20.6": 0.739,
+   "9.2": 0.736
+  },
+  "implied_drop_from_text_m": {
+   "25.3": 0.745,
+   "20.6": 0.762,
+   "9.2": 0.585
+  },
+  "reference_power_w": 185.0,
+  "against_full_1_m": {
+   "25.3": 0.43,
+   "20.6": 0.41,
+   "9.2": 0.199
+  },
+  "least_drop_for_the_power_m": {
+   "25.3": 0.43,
+   "20.6": 0.41,
+   "9.2": 0.199
+  },
+  "vane_angle_rebuilt": {
+   "prototype": 71.1,
+   "prototype_table": 71,
+   "model": 71.0,
+   "model_table": 77
+  },
+  "draft_tube": {
+   "half_angle_from_table": 3.1,
+   "stated": 4,
+   "outlet_by_scale_mm": 330
+  },
+  "model_at_measured_flow_and_speed": {
+   "torque_ratio": 2.28,
+   "drop_needed_m": 1.53
+  },
+  "free_running": {
+   "model_at_measured_flow": 1135,
+   "measured": 1058,
+   "error_pct": 7,
+   "drop_needed_at_that_flow_m": 0.59,
+   "model_at_full_1_m": 1492
+  },
+  "scaled_to_117_w_shaft": {
+   "1.0": {
+    "tube_mm": 156,
+    "water_l_s": 29.6,
+    "free_rpm_from_measured": 933,
+    "free_rpm_at_fixed_drop": 1316
+   },
+   "1.5": {
+    "tube_mm": 115,
+    "water_l_s": 19.8,
+    "free_rpm_from_measured": 1549,
+    "free_rpm_at_fixed_drop": 2184
+   },
+   "2.0": {
+    "tube_mm": 93,
+    "water_l_s": 14.8,
+    "free_rpm_from_measured": 2219,
+    "free_rpm_at_fixed_drop": 3130
+   }
+  },
+  "model_at_1.0_m": {
+   "best_shaft_w": 145,
+   "rpm": 781,
+   "water_l_s": 23.2,
+   "efficiency": 0.638
+  },
+  "model_at_0.745_m": {
+   "best_shaft_w": 92,
+   "rpm": 668,
+   "water_l_s": 19.9,
+   "efficiency": 0.633
+  },
+  "build_factor": 0.67
+ },
+ "check_indonesia": {
+  "runner_1": {
+   "drop_used_by_authors_m": [
+    1.71,
+    1.7
+   ],
+   "rpm_per_l_s": [
+    52.2,
+    54.2
+   ],
+   "power_grew": 4.03,
+   "power_should_grow": 5.62,
+   "best_electric_efficiency": 0.45
+  },
+  "runner_2": {
+   "drop_used_by_authors_m": [
+    1.73,
+    1.7
+   ],
+   "rpm_per_l_s": [
+    56.4,
+    52.1
+   ],
+   "power_grew": 1.39,
+   "power_should_grow": 3.69,
+   "best_electric_efficiency": 0.49
+  },
+  "runner_3": {
+   "drop_used_by_authors_m": [
+    1.73,
+    1.67
+   ],
+   "rpm_per_l_s": [
+    79.1,
+    81.8
+   ],
+   "power_grew": 1.55,
+   "power_should_grow": 3.61,
+   "best_electric_efficiency": 0.72
+  },
+  "runner_4": {
+   "drop_used_by_authors_m": [
+    1.83,
+    1.71
+   ],
+   "rpm_per_l_s": [
+    74.9,
+    67.5
+   ],
+   "power_grew": 1.6,
+   "power_should_grow": 5.36,
+   "best_electric_efficiency": 0.63
+  },
+  "runner_3_lowest_flow": {
+   "drop_by_similarity_m": 0.71,
+   "water_power_w": 104,
+   "electric_w_reported": 174
+  },
+  "runner_3_best_case": {
+   "blade_friction_share": 0.077,
+   "other_losses_share": 0.07,
+   "shaft_efficiency_at_most": 0.85,
+   "electric_at_most_with_80_pct_generator": 0.68,
+   "turbine_efficiency_needed_for_72_pct": 0.9
+  }
+ },
+ "designs": [
+  {
+   "drop_m": 0.8,
+   "build_factor": 0.67,
+   "direct": true,
+   "possible": true,
+   "intake_pipe_mm": 315,
+   "rpm_of_most_power": 705,
+   "most_power_over_design": 1.0,
+   "tube_mm": 160,
+   "hub_mm": 64,
+   "rpm": 760,
+   "generator_rpm": 760,
+   "belt_ratio": 1.0,
+   "water_l_s": 35.3,
+   "turbine_eff": 0.463,
+   "water_to_dc": 0.361,
+   "free_over_working": 1.8,
+   "generator_free_rpm": 1365,
+   "open_v_worst": 41.6,
+   "volts": 16.4,
+   "coil_35c": 63,
+   "specific_speed_nq": 177,
+   "blade_in_hub_mid_tip": [
+    3,
+    44,
+    60
+   ],
+   "blade_out_hub_mid_tip": [
+    58,
+    77,
+    80
+   ],
+   "vane_out_hub_mid_tip": [
+    53,
+    39,
+    32
+   ],
+   "chord_hub_tip_mm": [
+    92,
+    62
+   ],
+   "narrowest_opening_mm": 19.4,
+   "draft_tube_mm": [
+    600,
+    244
+   ],
+   "loss_share": {
+    "vanes": 0.026,
+    "blades": 0.154,
+    "tip": 0.025,
+    "draft": 0.089
+   },
+   "thrust_n": 109,
+   "thrust_max_n": 148,
+   "suction_at_runner_m": 0.4,
+   "pressure_left_m": 8.4,
+   "water_over_vanes_m": 0.54,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 1.0,
+   "build_factor": 0.67,
+   "direct": true,
+   "possible": true,
+   "intake_pipe_mm": 250,
+   "rpm_of_most_power": 910,
+   "most_power_over_design": 1.01,
+   "tube_mm": 140,
+   "hub_mm": 56,
+   "rpm": 1000,
+   "generator_rpm": 1000,
+   "belt_ratio": 1.0,
+   "water_l_s": 27.0,
+   "turbine_eff": 0.463,
+   "water_to_dc": 0.377,
+   "free_over_working": 1.76,
+   "generator_free_rpm": 1760,
+   "open_v_worst": 53.7,
+   "volts": 23.2,
+   "coil_35c": 54,
+   "specific_speed_nq": 172,
+   "blade_in_hub_mid_tip": [
+    7,
+    47,
+    63
+   ],
+   "blade_out_hub_mid_tip": [
+    62,
+    80,
+    82
+   ],
+   "vane_out_hub_mid_tip": [
+    56,
+    41,
+    34
+   ],
+   "chord_hub_tip_mm": [
+    83,
+    54
+   ],
+   "narrowest_opening_mm": 14.7,
+   "draft_tube_mm": [
+    800,
+    252
+   ],
+   "loss_share": {
+    "vanes": 0.024,
+    "blades": 0.176,
+    "tip": 0.029,
+    "draft": 0.06
+   },
+   "thrust_n": 108,
+   "thrust_max_n": 142,
+   "suction_at_runner_m": 0.61,
+   "pressure_left_m": 7.8,
+   "water_over_vanes_m": 0.49,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 1.5,
+   "build_factor": 0.67,
+   "direct": true,
+   "possible": true,
+   "intake_pipe_mm": 200,
+   "rpm_of_most_power": 874,
+   "most_power_over_design": 1.0,
+   "tube_mm": 130,
+   "hub_mm": 78,
+   "rpm": 930,
+   "generator_rpm": 930,
+   "belt_ratio": 1.0,
+   "water_l_s": 18.1,
+   "turbine_eff": 0.464,
+   "water_to_dc": 0.375,
+   "free_over_working": 1.82,
+   "generator_free_rpm": 1692,
+   "open_v_worst": 51.6,
+   "volts": 21.2,
+   "coil_35c": 56,
+   "specific_speed_nq": 97,
+   "blade_in_hub_mid_tip": [
+    18,
+    44,
+    52
+   ],
+   "blade_out_hub_mid_tip": [
+    68,
+    76,
+    83
+   ],
+   "vane_out_hub_mid_tip": [
+    61,
+    52,
+    46
+   ],
+   "chord_hub_tip_mm": [
+    117,
+    65
+   ],
+   "narrowest_opening_mm": 18.1,
+   "draft_tube_mm": [
+    1000,
+    270
+   ],
+   "loss_share": {
+    "vanes": 0.036,
+    "blades": 0.163,
+    "tip": 0.048,
+    "draft": 0.041
+   },
+   "thrust_n": 122,
+   "thrust_max_n": 184,
+   "suction_at_runner_m": 1.12,
+   "pressure_left_m": 7.7,
+   "water_over_vanes_m": 0.4,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 2.0,
+   "build_factor": 0.67,
+   "direct": true,
+   "possible": false,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 3.0,
+   "build_factor": 0.67,
+   "direct": true,
+   "possible": false,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 4.0,
+   "build_factor": 0.67,
+   "direct": true,
+   "possible": false,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 0.8,
+   "build_factor": 1.0,
+   "direct": true,
+   "possible": true,
+   "intake_pipe_mm": 250,
+   "rpm_of_most_power": 859,
+   "most_power_over_design": 1.0,
+   "tube_mm": 130,
+   "hub_mm": 52,
+   "rpm": 930,
+   "generator_rpm": 930,
+   "belt_ratio": 1.0,
+   "water_l_s": 23.2,
+   "turbine_eff": 0.68,
+   "water_to_dc": 0.549,
+   "free_over_working": 1.79,
+   "generator_free_rpm": 1663,
+   "open_v_worst": 50.7,
+   "volts": 21.2,
+   "coil_35c": 56,
+   "specific_speed_nq": 175,
+   "blade_in_hub_mid_tip": [
+    1,
+    43,
+    59
+   ],
+   "blade_out_hub_mid_tip": [
+    58,
+    77,
+    80
+   ],
+   "vane_out_hub_mid_tip": [
+    53,
+    39,
+    32
+   ],
+   "chord_hub_tip_mm": [
+    77,
+    50
+   ],
+   "narrowest_opening_mm": 14.5,
+   "draft_tube_mm": [
+    600,
+    214
+   ],
+   "loss_share": {
+    "vanes": 0.027,
+    "blades": 0.154,
+    "tip": 0.031,
+    "draft": 0.081
+   },
+   "thrust_n": 72,
+   "thrust_max_n": 98,
+   "suction_at_runner_m": 0.4,
+   "pressure_left_m": 8.4,
+   "water_over_vanes_m": 0.46,
+   "case": "hopeful"
+  },
+  {
+   "drop_m": 1.0,
+   "build_factor": 1.0,
+   "direct": true,
+   "possible": true,
+   "intake_pipe_mm": 200,
+   "rpm_of_most_power": 907,
+   "most_power_over_design": 1.0,
+   "tube_mm": 120,
+   "hub_mm": 60,
+   "rpm": 930,
+   "generator_rpm": 930,
+   "belt_ratio": 1.0,
+   "water_l_s": 18.1,
+   "turbine_eff": 0.698,
+   "water_to_dc": 0.564,
+   "free_over_working": 1.83,
+   "generator_free_rpm": 1701,
+   "open_v_worst": 51.9,
+   "volts": 21.2,
+   "coil_35c": 56,
+   "specific_speed_nq": 131,
+   "blade_in_hub_mid_tip": [
+    4,
+    41,
+    50
+   ],
+   "blade_out_hub_mid_tip": [
+    61,
+    74,
+    83
+   ],
+   "vane_out_hub_mid_tip": [
+    57,
+    45,
+    39
+   ],
+   "chord_hub_tip_mm": [
+    93,
+    46
+   ],
+   "narrowest_opening_mm": 15.7,
+   "draft_tube_mm": [
+    800,
+    232
+   ],
+   "loss_share": {
+    "vanes": 0.034,
+    "blades": 0.139,
+    "tip": 0.042,
+    "draft": 0.057
+   },
+   "thrust_n": 72,
+   "thrust_max_n": 104,
+   "suction_at_runner_m": 0.62,
+   "pressure_left_m": 8.3,
+   "water_over_vanes_m": 0.41,
+   "case": "hopeful"
+  },
+  {
+   "drop_m": 1.5,
+   "build_factor": 1.0,
+   "direct": true,
+   "possible": false,
+   "case": "hopeful"
+  },
+  {
+   "drop_m": 2.0,
+   "build_factor": 1.0,
+   "direct": true,
+   "possible": false,
+   "case": "hopeful"
+  },
+  {
+   "drop_m": 3.0,
+   "build_factor": 1.0,
+   "direct": true,
+   "possible": false,
+   "case": "hopeful"
+  },
+  {
+   "drop_m": 4.0,
+   "build_factor": 1.0,
+   "direct": true,
+   "possible": false,
+   "case": "hopeful"
+  },
+  {
+   "drop_m": 0.8,
+   "build_factor": 0.67,
+   "direct": false,
+   "possible": true,
+   "intake_pipe_mm": 315,
+   "rpm_of_most_power": 557,
+   "most_power_over_design": 1.0,
+   "tube_mm": 180,
+   "hub_mm": 90,
+   "rpm": 600,
+   "generator_rpm": 865,
+   "belt_ratio": 1.44,
+   "water_l_s": 35.9,
+   "turbine_eff": 0.474,
+   "water_to_dc": 0.355,
+   "free_over_working": 1.8,
+   "generator_free_rpm": 1555,
+   "open_v_worst": 47.4,
+   "volts": 19.4,
+   "coil_35c": 58,
+   "specific_speed_nq": 141,
+   "blade_in_hub_mid_tip": [
+    16,
+    45,
+    56
+   ],
+   "blade_out_hub_mid_tip": [
+    64,
+    77,
+    82
+   ],
+   "vane_out_hub_mid_tip": [
+    53,
+    43,
+    37
+   ],
+   "chord_hub_tip_mm": [
+    116,
+    70
+   ],
+   "narrowest_opening_mm": 26.1,
+   "draft_tube_mm": [
+    600,
+    264
+   ],
+   "loss_share": {
+    "vanes": 0.029,
+    "blades": 0.154,
+    "tip": 0.027,
+    "draft": 0.071
+   },
+   "thrust_n": 133,
+   "thrust_max_n": 188,
+   "suction_at_runner_m": 0.37,
+   "pressure_left_m": 8.6,
+   "water_over_vanes_m": 0.52,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 1.0,
+   "build_factor": 0.67,
+   "direct": false,
+   "possible": true,
+   "intake_pipe_mm": 250,
+   "rpm_of_most_power": 469,
+   "most_power_over_design": 1.04,
+   "tube_mm": 200,
+   "hub_mm": 120,
+   "rpm": 500,
+   "generator_rpm": 865,
+   "belt_ratio": 1.73,
+   "water_l_s": 28.5,
+   "turbine_eff": 0.477,
+   "water_to_dc": 0.357,
+   "free_over_working": 1.82,
+   "generator_free_rpm": 1572,
+   "open_v_worst": 47.9,
+   "volts": 19.4,
+   "coil_35c": 58,
+   "specific_speed_nq": 88,
+   "blade_in_hub_mid_tip": [
+    26,
+    51,
+    56
+   ],
+   "blade_out_hub_mid_tip": [
+    73,
+    80,
+    83
+   ],
+   "vane_out_hub_mid_tip": [
+    67,
+    58,
+    51
+   ],
+   "chord_hub_tip_mm": [
+    186,
+    98
+   ],
+   "narrowest_opening_mm": 23.3,
+   "draft_tube_mm": [
+    800,
+    312
+   ],
+   "loss_share": {
+    "vanes": 0.029,
+    "blades": 0.188,
+    "tip": 0.031,
+    "draft": 0.031
+   },
+   "thrust_n": 198,
+   "thrust_max_n": 290,
+   "suction_at_runner_m": 0.52,
+   "pressure_left_m": 8.6,
+   "water_over_vanes_m": 0.46,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 1.5,
+   "build_factor": 0.67,
+   "direct": false,
+   "possible": true,
+   "intake_pipe_mm": 200,
+   "rpm_of_most_power": 881,
+   "most_power_over_design": 1.0,
+   "tube_mm": 130,
+   "hub_mm": 78,
+   "rpm": 900,
+   "generator_rpm": 865,
+   "belt_ratio": 0.96,
+   "water_l_s": 19.4,
+   "turbine_eff": 0.467,
+   "water_to_dc": 0.35,
+   "free_over_working": 1.84,
+   "generator_free_rpm": 1588,
+   "open_v_worst": 48.4,
+   "volts": 19.4,
+   "coil_35c": 58,
+   "specific_speed_nq": 97,
+   "blade_in_hub_mid_tip": [
+    11,
+    40,
+    49
+   ],
+   "blade_out_hub_mid_tip": [
+    65,
+    73,
+    81
+   ],
+   "vane_out_hub_mid_tip": [
+    60,
+    51,
+    45
+   ],
+   "chord_hub_tip_mm": [
+    122,
+    69
+   ],
+   "narrowest_opening_mm": 19.6,
+   "draft_tube_mm": [
+    1000,
+    270
+   ],
+   "loss_share": {
+    "vanes": 0.04,
+    "blades": 0.151,
+    "tip": 0.048,
+    "draft": 0.047
+   },
+   "thrust_n": 120,
+   "thrust_max_n": 184,
+   "suction_at_runner_m": 1.15,
+   "pressure_left_m": 7.7,
+   "water_over_vanes_m": 0.42,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 2.0,
+   "build_factor": 0.67,
+   "direct": false,
+   "possible": true,
+   "intake_pipe_mm": 200,
+   "rpm_of_most_power": 1213,
+   "most_power_over_design": 1.01,
+   "tube_mm": 110,
+   "hub_mm": 66,
+   "rpm": 1300,
+   "generator_rpm": 865,
+   "belt_ratio": 0.67,
+   "water_l_s": 15.0,
+   "turbine_eff": 0.452,
+   "water_to_dc": 0.339,
+   "free_over_working": 1.81,
+   "generator_free_rpm": 1562,
+   "open_v_worst": 47.6,
+   "volts": 19.4,
+   "coil_35c": 58,
+   "specific_speed_nq": 99,
+   "blade_in_hub_mid_tip": [
+    21,
+    45,
+    52
+   ],
+   "blade_out_hub_mid_tip": [
+    68,
+    76,
+    83
+   ],
+   "vane_out_hub_mid_tip": [
+    60,
+    51,
+    45
+   ],
+   "chord_hub_tip_mm": [
+    93,
+    52
+   ],
+   "narrowest_opening_mm": 14.1,
+   "draft_tube_mm": [
+    1000,
+    250
+   ],
+   "loss_share": {
+    "vanes": 0.035,
+    "blades": 0.168,
+    "tip": 0.057,
+    "draft": 0.04
+   },
+   "thrust_n": 118,
+   "thrust_max_n": 175,
+   "suction_at_runner_m": 1.68,
+   "pressure_left_m": 6.7,
+   "water_over_vanes_m": 0.39,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 3.0,
+   "build_factor": 0.67,
+   "direct": false,
+   "possible": false,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 4.0,
+   "build_factor": 0.67,
+   "direct": false,
+   "possible": false,
+   "case": "cautious"
+  },
+  {
+   "drop_m": 0.8,
+   "build_factor": 1.0,
+   "direct": false,
+   "possible": true,
+   "intake_pipe_mm": 250,
+   "rpm_of_most_power": 653,
+   "most_power_over_design": 1.0,
+   "tube_mm": 150,
+   "hub_mm": 75,
+   "rpm": 700,
+   "generator_rpm": 865,
+   "belt_ratio": 1.24,
+   "water_l_s": 24.2,
+   "turbine_eff": 0.702,
+   "water_to_dc": 0.526,
+   "free_over_working": 1.81,
+   "generator_free_rpm": 1562,
+   "open_v_worst": 47.6,
+   "volts": 19.4,
+   "coil_35c": 58,
+   "specific_speed_nq": 135,
+   "blade_in_hub_mid_tip": [
+    13,
+    45,
+    55
+   ],
+   "blade_out_hub_mid_tip": [
+    64,
+    77,
+    83
+   ],
+   "vane_out_hub_mid_tip": [
+    56,
+    45,
+    38
+   ],
+   "chord_hub_tip_mm": [
+    105,
+    58
+   ],
+   "narrowest_opening_mm": 21.0,
+   "draft_tube_mm": [
+    600,
+    234
+   ],
+   "loss_share": {
+    "vanes": 0.03,
+    "blades": 0.152,
+    "tip": 0.033,
+    "draft": 0.062
+   },
+   "thrust_n": 92,
+   "thrust_max_n": 130,
+   "suction_at_runner_m": 0.37,
+   "pressure_left_m": 8.7,
+   "water_over_vanes_m": 0.45,
+   "case": "hopeful"
+  },
+  {
+   "drop_m": 1.0,
+   "build_factor": 1.0,
+   "direct": false,
+   "possible": true,
+   "intake_pipe_mm": 200,
+   "rpm_of_most_power": 841,
+   "most_power_over_design": 1.01,
+   "tube_mm": 130,
+   "hub_mm": 65,
+   "rpm": 900,
+   "generator_rpm": 865,
+   "belt_ratio": 0.96,
+   "water_l_s": 19.4,
+   "turbine_eff": 0.7,
+   "water_to_dc": 0.524,
+   "free_over_working": 1.81,
+   "generator_free_rpm": 1564,
+   "open_v_worst": 47.7,
+   "volts": 19.4,
+   "coil_35c": 58,
+   "specific_speed_nq": 131,
+   "blade_in_hub_mid_tip": [
+    13,
+    46,
+    55
+   ],
+   "blade_out_hub_mid_tip": [
+    65,
+    77,
+    83
+   ],
+   "vane_out_hub_mid_tip": [
+    58,
+    46,
+    39
+   ],
+   "chord_hub_tip_mm": [
+    96,
+    50
+   ],
+   "narrowest_opening_mm": 16.7,
+   "draft_tube_mm": [
+    800,
+    242
+   ],
+   "loss_share": {
+    "vanes": 0.03,
+    "blades": 0.156,
+    "tip": 0.039,
+    "draft": 0.049
+   },
+   "thrust_n": 87,
+   "thrust_max_n": 122,
+   "suction_at_runner_m": 0.59,
+   "pressure_left_m": 8.3,
+   "water_over_vanes_m": 0.42,
+   "case": "hopeful"
+  },
+  {
+   "drop_m": 1.5,
+   "build_factor": 1.0,
+   "direct": false,
+   "possible": true,
+   "intake_pipe_mm": 200,
+   "rpm_of_most_power": 1063,
+   "most_power_over_design": 1.01,
+   "tube_mm": 110,
+   "hub_mm": 66,
+   "rpm": 1150,
+   "generator_rpm": 865,
+   "belt_ratio": 0.75,
+   "water_l_s": 13.7,
+   "turbine_eff": 0.663,
+   "water_to_dc": 0.497,
+   "free_over_working": 1.79,
+   "generator_free_rpm": 1547,
+   "open_v_worst": 47.2,
+   "volts": 19.4,
+   "coil_35c": 58,
+   "specific_speed_nq": 104,
+   "blade_in_hub_mid_tip": [
+    23,
+    45,
+    51
+   ],
+   "blade_out_hub_mid_tip": [
+    68,
+    76,
+    83
+   ],
+   "vane_out_hub_mid_tip": [
+    57,
+    49,
+    43
+   ],
+   "chord_hub_tip_mm": [
+    87,
+    49
+   ],
+   "narrowest_opening_mm": 14.5,
+   "draft_tube_mm": [
+    1000,
+    250
+   ],
+   "loss_share": {
+    "vanes": 0.036,
+    "blades": 0.168,
+    "tip": 0.057,
+    "draft": 0.044
+   },
+   "thrust_n": 89,
+   "thrust_max_n": 131,
+   "suction_at_runner_m": 1.14,
+   "pressure_left_m": 7.5,
+   "water_over_vanes_m": 0.37,
+   "case": "hopeful"
+  },
+  {
+   "drop_m": 2.0,
+   "build_factor": 1.0,
+   "direct": false,
+   "possible": true,
+   "intake_pipe_mm": 200,
+   "rpm_of_most_power": 1624,
+   "most_power_over_design": 1.0,
+   "tube_mm": 80,
+   "hub_mm": 48,
+   "rpm": 1700,
+   "generator_rpm": 865,
+   "belt_ratio": 0.51,
+   "water_l_s": 11.0,
+   "turbine_eff": 0.618,
+   "water_to_dc": 0.463,
+   "free_over_working": 1.79,
+   "generator_free_rpm": 1549,
+   "open_v_worst": 47.2,
+   "volts": 19.4,
+   "coil_35c": 58,
+   "specific_speed_nq": 111,
+   "blade_in_hub_mid_tip": [
+    8,
+    33,
+    43
+   ],
+   "blade_out_hub_mid_tip": [
+    59,
+    68,
+    76
+   ],
+   "vane_out_hub_mid_tip": [
+    51,
+    44,
+    39
+   ],
+   "chord_hub_tip_mm": [
+    62,
+    39
+   ],
+   "narrowest_opening_mm": 14.4,
+   "draft_tube_mm": [
+    1000,
+    220
+   ],
+   "loss_share": {
+    "vanes": 0.048,
+    "blades": 0.137,
+    "tip": 0.078,
+    "draft": 0.075
+   },
+   "thrust_n": 59,
+   "thrust_max_n": 93,
+   "suction_at_runner_m": 1.89,
+   "pressure_left_m": 6.5,
+   "water_over_vanes_m": 0.39,
+   "case": "hopeful"
+  },
+  {
+   "drop_m": 3.0,
+   "build_factor": 1.0,
+   "direct": false,
+   "possible": false,
+   "case": "hopeful"
+  },
+  {
+   "drop_m": 4.0,
+   "build_factor": 1.0,
+   "direct": false,
+   "possible": false,
+   "case": "hopeful"
+  }
+ ],
+ "variants_2m_belt": {
+  "cautious": {
+   "points_of_efficiency_against": {
+    "base": 0.695,
+    "gap 0.5 mm": 2.2,
+    "gap 1.5 mm": -5.1,
+    "gap 3 mm": -16.1,
+    "no draft tube cone": -3.2,
+    "draft tube recovers 50 %": -1.1,
+    "plain sheet blades, blunt edge": -0.7,
+    "vanes turn the water 20 % less": -2.1
+   },
+   "half_water": {
+    "ten_percent_less_water_dc_w": 89,
+    "same_parts_level_falls": {
+     "drop_left_m": 0.54,
+     "dc_w": 9
+    },
+    "other_vanes_same_runner": {
+     "swirl_factor": 3.2,
+     "water_l_s": 8.8,
+     "dc_w": 60
+    },
+    "second_runner_and_vanes_same_tube": null
+   }
+  },
+  "hopeful": {
+   "points_of_efficiency_against": {
+    "base": 0.635,
+    "gap 0.5 mm": 3.0,
+    "gap 1.5 mm": -6.9,
+    "gap 3 mm": -21.8,
+    "no draft tube cone": -5.5,
+    "draft tube recovers 50 %": -1.9,
+    "plain sheet blades, blunt edge": -0.6,
+    "vanes turn the water 20 % less": -2.1
+   },
+   "half_water": {
+    "ten_percent_less_water_dc_w": 90,
+    "same_parts_level_falls": {
+     "drop_left_m": 0.57,
+     "dc_w": 8
+    },
+    "other_vanes_same_runner": {
+     "swirl_factor": 3.2,
+     "water_l_s": 6.3,
+     "dc_w": 57
+    },
+    "second_runner_and_vanes_same_tube": {
+     "water_l_s": 6.0,
+     "dc_w": 51
+    }
+   }
+  }
+ },
+ "variants_1m_direct": {
+  "cautious": {
+   "points_of_efficiency_against": {
+    "base": 0.721,
+    "gap 0.5 mm": 1.1,
+    "gap 1.5 mm": -2.6,
+    "gap 3 mm": -8.2,
+    "no draft tube cone": -7.0,
+    "draft tube recovers 50 %": -2.5,
+    "plain sheet blades, blunt edge": -0.9,
+    "vanes turn the water 20 % less": -1.5
+   },
+   "half_water": {
+    "ten_percent_less_water_dc_w": 84,
+    "same_parts_level_falls": {
+     "drop_left_m": 0.27,
+     "dc_w": 9
+    },
+    "other_vanes_same_runner": {
+     "swirl_factor": 3.2,
+     "water_l_s": 17.7,
+     "dc_w": 62
+    },
+    "second_runner_and_vanes_same_tube": {
+     "water_l_s": 14.5,
+     "dc_w": 51
+    }
+   }
+  },
+  "hopeful": {
+   "points_of_efficiency_against": {
+    "base": 0.714,
+    "gap 0.5 mm": 1.6,
+    "gap 1.5 mm": -3.8,
+    "gap 3 mm": -11.8,
+    "no draft tube cone": -6.1,
+    "draft tube recovers 50 %": -2.1,
+    "plain sheet blades, blunt edge": -0.7,
+    "vanes turn the water 20 % less": -1.9
+   },
+   "half_water": {
+    "ten_percent_less_water_dc_w": 82,
+    "same_parts_level_falls": {
+     "drop_left_m": 0.28,
+     "dc_w": 8
+    },
+    "other_vanes_same_runner": {
+     "swirl_factor": 3.2,
+     "water_l_s": 10.7,
+     "dc_w": 54
+    },
+    "second_runner_and_vanes_same_tube": {
+     "water_l_s": 10.1,
+     "dc_w": 51
+    }
+   }
+  }
+ },
+ "direct_at_2m_without_the_12_mm_rule": {
+  "drop_m": 2.0,
+  "build_factor": 0.67,
+  "direct": true,
+  "possible": false
+ },
+ "new_winding": [
+  {
+   "rpm": 500,
+   "turns": 48,
+   "dc_w": 67,
+   "volts": 21.2,
+   "open_v_worst": 54.9
+  },
+  {
+   "rpm": 600,
+   "turns": 40,
+   "dc_w": 82,
+   "volts": 21.6,
+   "open_v_worst": 54.9
+  },
+  {
+   "rpm": 700,
+   "turns": 30,
+   "dc_w": 96,
+   "volts": 19.0,
+   "open_v_worst": 48.0
+  },
+  {
+   "rpm": 760,
+   "turns": 30,
+   "dc_w": 105,
+   "volts": 20.9,
+   "open_v_worst": 52.1
+  }
+ ],
+ "random_draws_2m": {
+  "propeller_needs_less_water_pct": 94,
+  "median_water_ratio": 0.69
+ },
+ "test_rig": {
+  "tube_mm": 100,
+  "drop_m": 0.5,
+  "water_l_s": 13.5,
+  "shaft_w": 49,
+  "rpm": 835
+ },
+ "end_plate_sag_mm": {
+  "100": 0.63,
+  "200": 1.26,
+  "300": 1.9
+ },
+ "money": [
+  {
+   "case": "reference, enough water",
+   "eur": 2205,
+   "dc_w": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.4,
+   "payback_y": 17
+  },
+  {
+   "case": "propeller cautious, 0.8 m, direct, enough water",
+   "water_l_s": 35.3,
+   "eur": 2455,
+   "dc_w": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.9,
+   "payback_y": 20
+  },
+  {
+   "case": "propeller hopeful, 0.8 m, direct, enough water",
+   "water_l_s": 23.2,
+   "eur": 2375,
+   "dc_w": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.7,
+   "payback_y": 19
+  },
+  {
+   "case": "propeller cautious, 1.0 m, direct, enough water",
+   "water_l_s": 27.0,
+   "eur": 2375,
+   "dc_w": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.7,
+   "payback_y": 19
+  },
+  {
+   "case": "propeller hopeful, 1.0 m, direct, enough water",
+   "water_l_s": 18.1,
+   "eur": 2315,
+   "dc_w": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.6,
+   "payback_y": 19
+  },
+  {
+   "case": "propeller cautious, 1.5 m, direct, enough water",
+   "water_l_s": 18.1,
+   "eur": 2315,
+   "dc_w": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.6,
+   "payback_y": 19
+  },
+  {
+   "case": "propeller hopeful, 1.5 m, belt, enough water",
+   "water_l_s": 13.7,
+   "eur": 2370,
+   "dc_w": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.7,
+   "payback_y": 19
+  },
+  {
+   "case": "propeller cautious, 2.0 m, belt, enough water",
+   "water_l_s": 15.0,
+   "eur": 2370,
+   "dc_w": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.7,
+   "payback_y": 19
+  },
+  {
+   "case": "propeller hopeful, 2.0 m, belt, enough water",
+   "water_l_s": 11.0,
+   "eur": 2370,
+   "dc_w": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.7,
+   "payback_y": 19
+  },
+  {
+   "drop_m": 0.8,
+   "water_l_s": 20,
+   "reference": "too wide",
+   "cautious": {
+    "eur": 2455,
+    "dc_w": 58,
+    "kwh_a": 293,
+    "eur_per_yearly_kwh": 8.4,
+    "payback_y": 48
+   },
+   "hopeful": {
+    "eur": 2375,
+    "dc_w": 86,
+    "kwh_a": 434,
+    "eur_per_yearly_kwh": 5.5,
+    "payback_y": 24
+   }
+  },
+  {
+   "drop_m": 0.8,
+   "water_l_s": 30,
+   "reference": "too wide",
+   "cautious": {
+    "eur": 2455,
+    "dc_w": 87,
+    "kwh_a": 443,
+    "eur_per_yearly_kwh": 5.5,
+    "payback_y": 24
+   },
+   "hopeful": {
+    "eur": 2375,
+    "dc_w": 100,
+    "kwh_a": 506,
+    "eur_per_yearly_kwh": 4.7,
+    "payback_y": 19
+   }
+  },
+  {
+   "drop_m": 1.0,
+   "water_l_s": 10,
+   "reference": "too wide",
+   "cautious": {
+    "eur": 2375,
+    "dc_w": 35,
+    "kwh_a": 171,
+    "eur_per_yearly_kwh": 13.9,
+    "payback_y": 210
+   },
+   "hopeful": {
+    "eur": 2315,
+    "dc_w": 55,
+    "kwh_a": 275,
+    "eur_per_yearly_kwh": 8.4,
+    "payback_y": 51
+   }
+  },
+  {
+   "drop_m": 1.0,
+   "water_l_s": 15,
+   "reference": "too wide",
+   "cautious": {
+    "eur": 2375,
+    "dc_w": 54,
+    "kwh_a": 273,
+    "eur_per_yearly_kwh": 8.7,
+    "payback_y": 53
+   },
+   "hopeful": {
+    "eur": 2315,
+    "dc_w": 82,
+    "kwh_a": 418,
+    "eur_per_yearly_kwh": 5.5,
+    "payback_y": 25
+   }
+  },
+  {
+   "drop_m": 1.0,
+   "water_l_s": 20,
+   "reference": "too wide",
+   "cautious": {
+    "eur": 2375,
+    "dc_w": 73,
+    "kwh_a": 370,
+    "eur_per_yearly_kwh": 6.4,
+    "payback_y": 31
+   },
+   "hopeful": {
+    "eur": 2315,
+    "dc_w": 100,
+    "kwh_a": 506,
+    "eur_per_yearly_kwh": 4.6,
+    "payback_y": 19
+   }
+  },
+  {
+   "drop_m": 1.0,
+   "water_l_s": 25,
+   "reference": "too wide",
+   "cautious": {
+    "eur": 2375,
+    "dc_w": 91,
+    "kwh_a": 461,
+    "eur_per_yearly_kwh": 5.1,
+    "payback_y": 22
+   },
+   "hopeful": {
+    "eur": 2315,
+    "dc_w": 100,
+    "kwh_a": 506,
+    "eur_per_yearly_kwh": 4.6,
+    "payback_y": 19
+   }
+  },
+  {
+   "drop_m": 1.5,
+   "water_l_s": 10,
+   "reference": {
+    "eur": 2205,
+    "dc_w": 37,
+    "kwh_a": 181,
+    "eur_per_yearly_kwh": 12.2,
+    "payback_y": 111
+   },
+   "cautious": {
+    "eur": 2315,
+    "dc_w": 55,
+    "kwh_a": 274,
+    "eur_per_yearly_kwh": 8.4,
+    "payback_y": 51
+   },
+   "hopeful": {
+    "eur": 2370,
+    "dc_w": 74,
+    "kwh_a": 377,
+    "eur_per_yearly_kwh": 6.3,
+    "payback_y": 30
+   }
+  },
+  {
+   "drop_m": 1.5,
+   "water_l_s": 15,
+   "reference": {
+    "eur": 2205,
+    "dc_w": 57,
+    "kwh_a": 287,
+    "eur_per_yearly_kwh": 7.7,
+    "payback_y": 40
+   },
+   "cautious": {
+    "eur": 2315,
+    "dc_w": 82,
+    "kwh_a": 417,
+    "eur_per_yearly_kwh": 5.6,
+    "payback_y": 25
+   },
+   "hopeful": {
+    "eur": 2370,
+    "dc_w": 100,
+    "kwh_a": 506,
+    "eur_per_yearly_kwh": 4.7,
+    "payback_y": 19
+   }
+  },
+  {
+   "drop_m": 1.5,
+   "water_l_s": 20,
+   "reference": {
+    "eur": 2205,
+    "dc_w": 76,
+    "kwh_a": 387,
+    "eur_per_yearly_kwh": 5.7,
+    "payback_y": 25
+   },
+   "cautious": {
+    "eur": 2315,
+    "dc_w": 100,
+    "kwh_a": 506,
+    "eur_per_yearly_kwh": 4.6,
+    "payback_y": 19
+   },
+   "hopeful": {
+    "eur": 2370,
+    "dc_w": 100,
+    "kwh_a": 506,
+    "eur_per_yearly_kwh": 4.7,
+    "payback_y": 19
+   }
+  },
+  {
+   "drop_m": 2.0,
+   "water_l_s": 8,
+   "reference": {
+    "eur": 2205,
+    "dc_w": 42,
+    "kwh_a": 206,
+    "eur_per_yearly_kwh": 10.7,
+    "payback_y": 78
+   },
+   "cautious": {
+    "eur": 2370,
+    "dc_w": 54,
+    "kwh_a": 270,
+    "eur_per_yearly_kwh": 8.8,
+    "payback_y": 54
+   },
+   "hopeful": {
+    "eur": 2370,
+    "dc_w": 74,
+    "kwh_a": 375,
+    "eur_per_yearly_kwh": 6.3,
+    "payback_y": 30
+   }
+  },
+  {
+   "drop_m": 2.0,
+   "water_l_s": 10,
+   "reference": {
+    "eur": 2205,
+    "dc_w": 53,
+    "kwh_a": 264,
+    "eur_per_yearly_kwh": 8.4,
+    "payback_y": 47
+   },
+   "cautious": {
+    "eur": 2370,
+    "dc_w": 68,
+    "kwh_a": 342,
+    "eur_per_yearly_kwh": 6.9,
+    "payback_y": 35
+   },
+   "hopeful": {
+    "eur": 2370,
+    "dc_w": 92,
+    "kwh_a": 468,
+    "eur_per_yearly_kwh": 5.1,
+    "payback_y": 22
+   }
+  },
+  {
+   "drop_m": 2.0,
+   "water_l_s": 12,
+   "reference": {
+    "eur": 2205,
+    "dc_w": 63,
+    "kwh_a": 321,
+    "eur_per_yearly_kwh": 6.9,
+    "payback_y": 33
+   },
+   "cautious": {
+    "eur": 2370,
+    "dc_w": 81,
+    "kwh_a": 411,
+    "eur_per_yearly_kwh": 5.8,
+    "payback_y": 26
+   },
+   "hopeful": {
+    "eur": 2370,
+    "dc_w": 100,
+    "kwh_a": 506,
+    "eur_per_yearly_kwh": 4.7,
+    "payback_y": 19
+   }
+  },
+  {
+   "drop_m": 2.0,
+   "water_l_s": 15,
+   "reference": {
+    "eur": 2205,
+    "dc_w": 79,
+    "kwh_a": 403,
+    "eur_per_yearly_kwh": 5.5,
+    "payback_y": 24
+   },
+   "cautious": {
+    "eur": 2370,
+    "dc_w": 100,
+    "kwh_a": 506,
+    "eur_per_yearly_kwh": 4.7,
+    "payback_y": 19
+   },
+   "hopeful": {
+    "eur": 2370,
+    "dc_w": 100,
+    "kwh_a": 506,
+    "eur_per_yearly_kwh": 4.7,
+    "payback_y": 19
+   }
+  },
+  {
+   "drop_m": 3.0,
+   "water_l_s": 6,
+   "reference": {
+    "eur": 2205,
+    "dc_w": 49,
+    "kwh_a": 246,
+    "eur_per_yearly_kwh": 9.0,
+    "payback_y": 54
+   }
+  },
+  {
+   "drop_m": 3.0,
+   "water_l_s": 8,
+   "reference": {
+    "eur": 2205,
+    "dc_w": 66,
+    "kwh_a": 334,
+    "eur_per_yearly_kwh": 6.6,
+    "payback_y": 31
+   }
+  },
+  {
+   "drop_m": 3.0,
+   "water_l_s": 10,
+   "reference": {
+    "eur": 2205,
+    "dc_w": 83,
+    "kwh_a": 419,
+    "eur_per_yearly_kwh": 5.3,
+    "payback_y": 22
+   }
+  }
+ ],
+ "cost": {
+  "reference": 2205,
+  "belt": {
+   "inlet_box_and_fine_screen": 180,
+   "plastic_pipe": 110,
+   "printed_runner_vanes_draft_tube_ASA_5kg": 125,
+   "smooth_tube_for_the_runner": 25,
+   "open_flume_box": 90,
+   "shaft_20mm_thrust_bearing_water_bush": 110,
+   "toothed_belt_and_pulleys": 80,
+   "flap_that_closes_without_power": 90,
+   "bolts_paint_sealing": 45
+  },
+  "direct": {
+   "inlet_box_and_fine_screen": 180,
+   "plastic_pipe": 110,
+   "printed_runner_vanes_draft_tube_ASA_5kg": 125,
+   "smooth_tube_for_the_runner": 25,
+   "open_flume_box": 90,
+   "shaft_20mm_thrust_bearing_water_bush": 110,
+   "flap_that_closes_without_power": 90,
+   "bolts_paint_sealing": 45,
+   "claw_coupling": 25
+  },
+  "belt_total": 2370,
+  "direct_total": 2315
+ },
+ "reference_at_low_drops": [
+  {
+   "drop_m": 0.8,
+   "water_l_s": 57.6,
+   "wheel_width_mm": 1290,
+   "wheel_rpm": 121,
+   "belt_ratio": 7.1
+  },
+  {
+   "drop_m": 1.0,
+   "water_l_s": 43.0,
+   "wheel_width_mm": 831,
+   "wheel_rpm": 140,
+   "belt_ratio": 6.2
+  },
+  {
+   "drop_m": 1.5,
+   "water_l_s": 26.3,
+   "wheel_width_mm": 397,
+   "wheel_rpm": 180,
+   "belt_ratio": 4.8
+  },
+  {
+   "drop_m": 2.0,
+   "water_l_s": 18.9,
+   "wheel_width_mm": 243,
+   "wheel_rpm": 212,
+   "belt_ratio": 4.1
+  },
+  {
+   "drop_m": 3.0,
+   "water_l_s": 12.1,
+   "wheel_width_mm": 125,
+   "wheel_rpm": 264,
+   "belt_ratio": 3.3
+  },
+  {
+   "drop_m": 4.0,
+   "water_l_s": 8.9,
+   "wheel_width_mm": 79,
+   "wheel_rpm": 308,
+   "belt_ratio": 2.8
+  }
+ ],
+ "turbine_efficiency_at_equal_water": {
+  "1.5": {
+   "direct": 0.323,
+   "belt": 0.34
+  },
+  "2.0": {
+   "direct": 0.337,
+   "belt": 0.355
+  },
+  "3.0": {
+   "direct": 0.351,
+   "belt": 0.369
+  },
+  "4.0": {
+   "direct": 0.358,
+   "belt": 0.376
+  }
+ }
+}

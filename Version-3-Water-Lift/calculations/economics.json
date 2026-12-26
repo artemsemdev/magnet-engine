@@ -1,0 +1,159 @@
+{
+ "price_eur_kwh": 0.33,
+ "ways": [
+  {
+   "key": "modules",
+   "name": "4 more solar modules, straight into the battery",
+   "eur": 760,
+   "kwh_a": 624,
+   "eur_per_yearly_kwh": 1.2,
+   "payback_y": 4,
+   "mostly_estimate": false,
+   "note": "parts list of version 1"
+  },
+  {
+   "key": "v1",
+   "name": "Version 1: stream with 11 m of drop",
+   "eur": 2004,
+   "kwh_a": 505.9,
+   "eur_per_yearly_kwh": 4.0,
+   "payback_y": 14,
+   "mostly_estimate": false,
+   "note": "for comparison"
+  },
+  {
+   "key": "wheel",
+   "name": "Our generator, printed wheel and belt, 2 m and 19 L/s or 3 m and 12 L/s",
+   "eur": 2205,
+   "kwh_a": 505.9,
+   "eur_per_yearly_kwh": 4.4,
+   "payback_y": 17,
+   "mostly_estimate": true,
+   "note": "100 W, generator unchanged"
+  },
+  {
+   "key": "bought",
+   "name": "Bought turbine for low drops, 2 m and 20 L/s (PowerSpout LH mini)",
+   "eur": 4027,
+   "kwh_a": 868.6,
+   "eur_per_yearly_kwh": 4.6,
+   "payback_y": 16,
+   "mostly_estimate": true,
+   "note": "maker's calculator: 196 W at 113 V, 227 V without load; the Anker takes 60 V, so a converter with overvoltage protection is needed: 300 and 8 % loss; 22 % tax and duty, 250 freight, 260 inlet, 700 box, all E"
+  },
+  {
+   "key": "ram_made",
+   "name": "5 home-made 4-inch rams and the generator of version 1, 2 m and 14 L/s",
+   "eur": 4769,
+   "kwh_a": 505.9,
+   "eur_per_yearly_kwh": 9.4,
+   "payback_y": 45,
+   "mostly_estimate": true,
+   "note": "ram 250 each, 12 m of steel pipe each at 25 per m, inlet 260, all E"
+  },
+  {
+   "key": "wind",
+   "name": "Version 2: wind, 4 m/s",
+   "eur": 4640,
+   "kwh_a": 369,
+   "eur_per_yearly_kwh": 12.6,
+   "payback_y": 51,
+   "mostly_estimate": true,
+   "note": "for comparison"
+  },
+  {
+   "key": "ram_bought",
+   "name": "The same with bought 4-inch rams",
+   "eur": 8306,
+   "kwh_a": 505.9,
+   "eur_per_yearly_kwh": 16.4,
+   "payback_y": 78,
+   "mostly_estimate": true,
+   "note": "840 USD each, seen in a search result only"
+  },
+  {
+   "key": "loop",
+   "name": "Sun, pump and 1 m\u00b3 tank at 11 m",
+   "eur": 6149,
+   "kwh_a": 134.0,
+   "eur_per_yearly_kwh": 45.9,
+   "payback_y": 1457,
+   "mostly_estimate": true,
+   "note": "cheapest pump 359 USD, tank 200, tower 3,000 E, pipes 100 E"
+  },
+  {
+   "key": "ram_big",
+   "name": "The same with one bought 8-inch ram",
+   "eur": 72866,
+   "kwh_a": 461.3,
+   "eur_per_yearly_kwh": 158.0,
+   "payback_y": 790,
+   "mostly_estimate": true,
+   "note": "48,884 GBP plus VAT at the maker Green & Carter; drive pipe 1,500 E"
+  },
+  {
+   "key": "hole_co2_100",
+   "name": "Borehole of 100 m, CO2, turbine at the bottom",
+   "eur": 12259,
+   "kwh_a": 22.2,
+   "eur_per_yearly_kwh": 551.0,
+   "payback_y": null,
+   "mostly_estimate": true,
+   "note": "best borehole for the money"
+  },
+  {
+   "key": "hole_100",
+   "name": "Vapor pipe on a borehole of 100 m, best case CO2",
+   "eur": 12259,
+   "kwh_a": 2.5,
+   "eur_per_yearly_kwh": 5003.7,
+   "payback_y": null,
+   "mostly_estimate": true,
+   "note": "75 EUR per m, turbine and pressure vessel 3,000 E"
+  },
+  {
+   "key": "hole_best",
+   "name": "Vapor pipe on a borehole of 2,786 m, best fluid",
+   "eur": 6133959,
+   "kwh_a": 362.4,
+   "eur_per_yearly_kwh": 16927.3,
+   "payback_y": 77077,
+   "mostly_estimate": true,
+   "note": ""
+  },
+  {
+   "key": "hole_deep",
+   "name": "Vapor pipe on a borehole of 2,786 m, water",
+   "eur": 6133959,
+   "kwh_a": 18.8,
+   "eur_per_yearly_kwh": 326970.1,
+   "payback_y": null,
+   "mostly_estimate": true,
+   "note": "2,200 EUR per m from a trend line of 34 projects, 2012"
+  }
+ ],
+ "low_drop_drive_estimate": {
+  "inlet_box_and_screen": 150,
+  "plastic_pipe_200mm_6m": 110,
+  "printed_wheel_nozzle_housing_ASA_5kg": 125,
+  "shaft_bearings_seals": 90,
+  "toothed_belt_and_pulleys": 80,
+  "flap_that_closes_without_power": 90,
+  "bolts_paint_sealing": 45
+ },
+ "wheel_machine_eur": 2205,
+ "dice": {
+  "ram_gives_more_power_pct": 59,
+  "ram_cheaper_per_watt_pct": 0.4,
+  "median_w": [
+   89,
+   84
+  ],
+  "median_eur_per_w": [
+   80.8,
+   29.7
+  ]
+ },
+ "tank_worth_eur_per_m3": 12,
+ "any_tank_at_most_kwh": 307
+}

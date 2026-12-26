@@ -1,0 +1,111 @@
+{
+ "evidence": "[CALC] in the model; nothing has been printed or tested",
+ "failed": [],
+ "A: overlapping parts, mm3": "none",
+ "A: smallest gap between wheel and nozzle or housing, mm": 0.98,
+ "A: air between magnet holder and brake disc, mm": 2.0,
+ "B: overlapping parts, mm3": "none",
+ "B: smallest gap between wheel and nozzle or housing, mm": 0.47,
+ "B: air between magnet holder and brake disc, mm": 2.0,
+ "C: overlapping parts, mm3": "none",
+ "C: smallest gap between wheel and nozzle or housing, mm": 4.42,
+ "C: air between magnet holder and brake disc, mm": 2.0,
+ "magnets pulled out 47 mm: distance of their edge from the shaft, mm": 104.2,
+ "walls: thickness that 98 % of the surface exceeds, mm": {
+  "bearing_block": 8.0,
+  "brake_arm": 4.67,
+  "caliper_inner": 1.4,
+  "caliper_outer": 1.4,
+  "caliper_spacer": 6.93,
+  "brake_hub": 4.26,
+  "disc_spacer": 2.35,
+  "A_nozzle": 2.99,
+  "A_body": 4.25,
+  "A_cover": 6.0,
+  "A_wheel": 0.46,
+  "A_front_disc": 2.28,
+  "A_standoff": 4.7,
+  "B_body": 3.51,
+  "B_cover": 4.25,
+  "B_adapter": 2.03,
+  "B_wheel": 0.56,
+  "B_front_disc": 2.06,
+  "B_standoff": 4.7,
+  "C_blade": 1.33,
+  "C_hub": 1.58,
+  "C_ring": 3.5,
+  "C_nozzle": 3.0,
+  "C_aim_gauge": 1.44
+ },
+ "print files with walls thinner than two lines (blade edges at the rim: one line)": "none",
+ "A: height x width of the nozzle along the pipe axis, mm2": [
+  [
+   33,
+   851
+  ],
+  [
+   42,
+   972
+  ],
+  [
+   51,
+   1055
+  ],
+  [
+   60,
+   1109
+  ],
+  [
+   69,
+   1145
+  ],
+  [
+   78,
+   1223
+  ],
+  [
+   87,
+   1309
+  ],
+  [
+   96,
+   1373
+  ],
+  [
+   105,
+   1417
+  ],
+  [
+   114,
+   1391
+  ]
+ ],
+ "B: area of the channel from the wheel to the adapter, mm2": [
+  584,
+  679,
+  826,
+  1003,
+  1183,
+  1342,
+  1456,
+  1500
+ ],
+ "B: channel narrows without a step toward the wheel": [
+  1500,
+  1456,
+  1342,
+  1183,
+  1003,
+  826,
+  679,
+  584
+ ],
+ "B: throat at the edge of the lip, mm": 23.4,
+ "C: blade radius, entry angle, exit angle": [
+  27.2,
+  37.9,
+  12.0
+ ],
+ "C: spacing of the blades on the pitch circle, mm": 51.4,
+ "seconds": "not stored"
+}

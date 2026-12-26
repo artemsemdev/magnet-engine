@@ -1,0 +1,158 @@
+{
+ "evidence": "[CALC]",
+ "usual_peak_bar": 1.85,
+ "worst_peak_bar": 2.0,
+ "first_tests_worst_peak_bar": 2.3,
+ "magnets_alike_bar": 1.95,
+ "first_plan_four_equal_valves_bar": 3.2,
+ "outlet_shut_with_safety_valve_bar": 3.14,
+ "outlet_shut_with_a_valve_of_2_5_bar_bar": 4.39,
+ "outlet_shut_without_safety_valve_bar": 5.65,
+ "million_beats_a_year": 38,
+ "most_million_beats_a_year": 44,
+ "hit_of_one_disc_j": 4.169,
+ "note_hit": "About half of it is water. So the life of the rubber is unknown: test it",
+ "friction_alone_n": 1238,
+ "checks": {
+  "Lid 15 mm, every beat at its worst": {
+   "value": 22.37,
+   "unit": "MPa",
+   "limit": 50.0,
+   "times_safe": 2.2,
+   "where_the_limit_comes_from": "Steel with cut edges, class 125, endless life at 50 MPa (Eurocode 3), which asks for 1.35 x or more. Only without rust: keep the paint whole"
+  },
+  "Lid 15 mm, at the bolts": {
+   "value": 47.34,
+   "unit": "MPa",
+   "limit": 100.0,
+   "times_safe": 2.1,
+   "where_the_limit_comes_from": "Pressed zone under the washers, ESTIMATE"
+  },
+  "Lid 15 mm, outlet shut, safety valve stuck": {
+   "value": 63.29,
+   "unit": "MPa",
+   "limit": 235.0,
+   "times_safe": 3.7,
+   "where_the_limit_comes_from": "Yield strength of S235"
+  },
+  "Rod M16 of the lid, swing of every beat": {
+   "value": 8.31,
+   "unit": "MPa",
+   "limit": 20.2,
+   "times_safe": 2.4,
+   "where_the_limit_comes_from": "Endless life of a bolt in tension (Eurocode 3, class 50), which asks for 1.35 x or more. The rubber under the lid is soft, so the rod feels the whole swing"
+  },
+  "Drive pipe, swing from 3 m of suction to the worst peak": {
+   "value": 1.8,
+   "unit": "MPa",
+   "limit": 4.76,
+   "times_safe": 2.6,
+   "where_the_limit_comes_from": "PIPA POP101: 0.38 x PN 16, published up to 10 million beats. Why it should hold for more: studies/long_life.md"
+  },
+  "Drive pipe, outlet shut, safety valve stuck": {
+   "value": 4.43,
+   "unit": "MPa",
+   "limit": 12.53,
+   "times_safe": 2.8,
+   "where_the_limit_comes_from": "Nominal pressure 16 bar"
+  },
+  "Air vessel, steel 193.7 x 6.3, safety valve stuck": {
+   "value": 8.4,
+   "unit": "MPa",
+   "limit": 156.67,
+   "times_safe": 18.6,
+   "where_the_limit_comes_from": "Yield strength of S235 / 1.5"
+  },
+  "Rod M12 of the vessel, safety valve open": {
+   "value": 29.23,
+   "unit": "MPa",
+   "limit": 210.0,
+   "times_safe": 7.2,
+   "where_the_limit_comes_from": "Yield strength of A2-70 is 450 MPa, 0.47 of it used"
+  },
+  "Rod M12 of the vessel, swing if its nuts come loose": {
+   "value": 8.73,
+   "unit": "MPa",
+   "limit": 20.2,
+   "times_safe": 2.3,
+   "where_the_limit_comes_from": "Class 50 as for M16. The push from the riser lifts the delivery plate. With tight nuts the wide rubber below takes most of it"
+  },
+  "Valve disc, POM 12 mm": {
+   "value": 2.07,
+   "unit": "MPa",
+   "limit": 20.0,
+   "times_safe": 9.6,
+   "where_the_limit_comes_from": "Bending of POM without end, ESTIMATE. The hit itself: studies/long_life.md, 13 to 18 of 27 MPa"
+  },
+  "Valve disc, printed in PETG": {
+   "value": 2.07,
+   "unit": "MPa",
+   "limit": 6.0,
+   "times_safe": 2.9,
+   "where_the_limit_comes_from": "Printed PETG, ESTIMATE: only for the test"
+  },
+  "Rubber on the edge of the hole": {
+   "value": 0.53,
+   "unit": "MPa",
+   "limit": 2.0,
+   "times_safe": 3.8,
+   "where_the_limit_comes_from": "Usual limit for rubber seals, ESTIMATE"
+  },
+  "Concrete, highest tension, usual peak": {
+   "value": 1.11,
+   "unit": "MPa",
+   "limit": 1.28,
+   "times_safe": 1.2,
+   "where_the_limit_comes_from": "40 % of the tensile strength 3.2 MPa of C35/45, ESTIMATE: no test of concrete in tension has gone as far as our number of beats"
+  },
+  "Concrete, highest tension, worst peak": {
+   "value": 1.19,
+   "unit": "MPa",
+   "limit": 1.28,
+   "times_safe": 1.1,
+   "where_the_limit_comes_from": "40 % of the tensile strength 3.2 MPa of C35/45, ESTIMATE: no test of concrete in tension has gone as far as our number of beats"
+  },
+  "Concrete, first tests, worst setting of the knobs": {
+   "value": 1.38,
+   "unit": "MPa",
+   "limit": 1.28,
+   "times_safe": 0.9,
+   "where_the_limit_comes_from": "40 % of the tensile strength 3.2 MPa of C35/45, ESTIMATE: no test of concrete in tension has gone as far as our number of beats. Below 1 is allowed for hours, not for years"
+  },
+  "Concrete, outlet shut, safety valve open": {
+   "value": 1.88,
+   "unit": "MPa",
+   "limit": 2.2,
+   "times_safe": 1.2,
+   "where_the_limit_comes_from": "Strength that 95 of 100 samples of C35/45 reach (Eurocode 2, 0.7 x 3.2 MPa): for a short time, not for years"
+  },
+  "Concrete, outlet shut, safety valve stuck": {
+   "value": 3.38,
+   "unit": "MPa",
+   "limit": 2.2,
+   "times_safe": 0.7,
+   "where_the_limit_comes_from": "As above. Below 1: it cracks, then the steel carries"
+  },
+  "Reinforcing steel if the concrete is cracked right through": {
+   "value": 39.78,
+   "unit": "MPa",
+   "limit": 72.0,
+   "times_safe": 1.8,
+   "where_the_limit_comes_from": "Steel B500, swing at 430 million beats: 162.5 MPa x (1 / 430)^(1/9) / 1.15 (Eurocode 2)"
+  },
+  "Reinforcing steel, concrete cracked, safety valve stuck": {
+   "value": 112.55,
+   "unit": "MPa",
+   "limit": 435.0,
+   "times_safe": 3.9,
+   "where_the_limit_comes_from": "Yield strength of B500 / 1.15"
+  },
+  "Push along the pipe against friction and stakes": {
+   "value": 1469.97,
+   "unit": "N",
+   "limit": 3738.02,
+   "times_safe": 2.5,
+   "where_the_limit_comes_from": "Friction 0.5 x weight, plus 2,500 N from stakes or firm soil, ESTIMATE"
+  }
+ }
+}

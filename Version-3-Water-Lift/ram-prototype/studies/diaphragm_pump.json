@@ -1,0 +1,964 @@
+{
+ "evidence": "[SIM], prices mostly ESTIMATE, nothing was built",
+ "checks": {
+  "energy_gap_pct": -0.04,
+  "eff": 0.7982,
+  "eff_with_step_4_times_finer": -1e-05,
+  "almost_no_losses": {
+   "sim": 0.91,
+   "most_that_the_areas_allow": 0.931
+  },
+  "piston_pump": {
+   "fitted_on_falls_ft": [
+    25,
+    100
+   ],
+   "friction_m": 1.49,
+   "friction_share": 0.046,
+   "lift_error_ft": [
+    -26,
+    19
+   ],
+   "water_error_pct": {
+    "mean": 7,
+    "lowest": -42,
+    "highest": 28,
+    "points": 38
+   },
+   "best_eff_at_100ft": 0.87,
+   "curves": [
+    {
+     "fall_ft": 140,
+     "lift_m": 307.6,
+     "maker": 0.625,
+     "sim": 0.513
+    },
+    {
+     "fall_ft": 140,
+     "lift_m": 298.6,
+     "maker": 0.999,
+     "sim": 0.925
+    },
+    {
+     "fall_ft": 140,
+     "lift_m": 271.7,
+     "maker": 1.755,
+     "sim": 1.937
+    },
+    {
+     "fall_ft": 140,
+     "lift_m": 253.7,
+     "maker": 2.128,
+     "sim": 2.468
+    },
+    {
+     "fall_ft": 140,
+     "lift_m": 234.6,
+     "maker": 2.502,
+     "sim": 2.955
+    },
+    {
+     "fall_ft": 140,
+     "lift_m": 211.1,
+     "maker": 2.884,
+     "sim": 3.481
+    },
+    {
+     "fall_ft": 140,
+     "lift_m": 189.2,
+     "maker": 3.192,
+     "sim": 3.917
+    },
+    {
+     "fall_ft": 120,
+     "lift_m": 260.5,
+     "maker": 0.625,
+     "sim": 0.563
+    },
+    {
+     "fall_ft": 120,
+     "lift_m": 252.6,
+     "maker": 0.999,
+     "sim": 0.943
+    },
+    {
+     "fall_ft": 120,
+     "lift_m": 242.5,
+     "maker": 1.381,
+     "sim": 1.377
+    },
+    {
+     "fall_ft": 120,
+     "lift_m": 226.8,
+     "maker": 1.755,
+     "sim": 1.947
+    },
+    {
+     "fall_ft": 120,
+     "lift_m": 211.1,
+     "maker": 2.128,
+     "sim": 2.427
+    },
+    {
+     "fall_ft": 120,
+     "lift_m": 190.9,
+     "maker": 2.502,
+     "sim": 2.957
+    },
+    {
+     "fall_ft": 120,
+     "lift_m": 167.3,
+     "maker": 2.884,
+     "sim": 3.491
+    },
+    {
+     "fall_ft": 120,
+     "lift_m": 146.5,
+     "maker": 3.192,
+     "sim": 3.911
+    },
+    {
+     "fall_ft": 100,
+     "lift_m": 215.0,
+     "maker": 0.625,
+     "sim": 0.533
+    },
+    {
+     "fall_ft": 100,
+     "lift_m": 207.7,
+     "maker": 0.999,
+     "sim": 0.913
+    },
+    {
+     "fall_ft": 100,
+     "lift_m": 197.6,
+     "maker": 1.381,
+     "sim": 1.372
+    },
+    {
+     "fall_ft": 100,
+     "lift_m": 183.0,
+     "maker": 1.755,
+     "sim": 1.926
+    },
+    {
+     "fall_ft": 100,
+     "lift_m": 166.2,
+     "maker": 2.128,
+     "sim": 2.454
+    },
+    {
+     "fall_ft": 100,
+     "lift_m": 145.9,
+     "maker": 2.502,
+     "sim": 2.991
+    },
+    {
+     "fall_ft": 100,
+     "lift_m": 121.8,
+     "maker": 2.884,
+     "sim": 3.542
+    },
+    {
+     "fall_ft": 100,
+     "lift_m": 99.9,
+     "maker": 3.192,
+     "sim": 3.985
+    },
+    {
+     "fall_ft": 80,
+     "lift_m": 169.5,
+     "maker": 0.625,
+     "sim": 0.502
+    },
+    {
+     "fall_ft": 80,
+     "lift_m": 162.2,
+     "maker": 0.999,
+     "sim": 0.913
+    },
+    {
+     "fall_ft": 80,
+     "lift_m": 139.2,
+     "maker": 1.755,
+     "sim": 1.909
+    },
+    {
+     "fall_ft": 80,
+     "lift_m": 122.4,
+     "maker": 2.128,
+     "sim": 2.456
+    },
+    {
+     "fall_ft": 80,
+     "lift_m": 102.2,
+     "maker": 2.502,
+     "sim": 3.004
+    },
+    {
+     "fall_ft": 80,
+     "lift_m": 78.6,
+     "maker": 2.884,
+     "sim": 3.551
+    },
+    {
+     "fall_ft": 80,
+     "lift_m": 57.8,
+     "maker": 3.192,
+     "sim": 3.977
+    },
+    {
+     "fall_ft": 60,
+     "lift_m": 125.7,
+     "maker": 0.625,
+     "sim": 0.369
+    },
+    {
+     "fall_ft": 60,
+     "lift_m": 117.9,
+     "maker": 0.999,
+     "sim": 0.858
+    },
+    {
+     "fall_ft": 60,
+     "lift_m": 107.8,
+     "maker": 1.381,
+     "sim": 1.386
+    },
+    {
+     "fall_ft": 60,
+     "lift_m": 94.3,
+     "maker": 1.755,
+     "sim": 1.942
+    },
+    {
+     "fall_ft": 60,
+     "lift_m": 77.5,
+     "maker": 2.128,
+     "sim": 2.5
+    },
+    {
+     "fall_ft": 60,
+     "lift_m": 58.4,
+     "maker": 2.502,
+     "sim": 3.025
+    },
+    {
+     "fall_ft": 60,
+     "lift_m": 33.7,
+     "maker": 2.884,
+     "sim": 3.603
+    },
+    {
+     "fall_ft": 60,
+     "lift_m": 13.5,
+     "maker": 3.192,
+     "sim": 4.02
+    },
+    {
+     "fall_ft": 40,
+     "lift_m": 79.7,
+     "maker": 0.625,
+     "sim": 0.363
+    },
+    {
+     "fall_ft": 40,
+     "lift_m": 73.0,
+     "maker": 0.999,
+     "sim": 0.841
+    },
+    {
+     "fall_ft": 40,
+     "lift_m": 61.2,
+     "maker": 1.381,
+     "sim": 1.496
+    },
+    {
+     "fall_ft": 40,
+     "lift_m": 48.3,
+     "maker": 1.755,
+     "sim": 2.033
+    },
+    {
+     "fall_ft": 40,
+     "lift_m": 29.8,
+     "maker": 2.128,
+     "sim": 2.64
+    },
+    {
+     "fall_ft": 40,
+     "lift_m": 9.0,
+     "maker": 2.502,
+     "sim": 3.197
+    },
+    {
+     "fall_ft": 25,
+     "lift_m": 43.2,
+     "maker": 0.625,
+     "sim": 0.531
+    },
+    {
+     "fall_ft": 25,
+     "lift_m": 34.2,
+     "maker": 0.999,
+     "sim": 1.179
+    },
+    {
+     "fall_ft": 25,
+     "lift_m": 21.3,
+     "maker": 1.381,
+     "sim": 1.82
+    },
+    {
+     "fall_ft": 25,
+     "lift_m": 5.6,
+     "maker": 1.755,
+     "sim": 2.4
+    },
+    {
+     "fall_ft": 14,
+     "lift_m": 18.0,
+     "maker": 0.625,
+     "sim": 0.573
+    },
+    {
+     "fall_ft": 14,
+     "lift_m": 9.0,
+     "maker": 0.999,
+     "sim": 1.258
+    }
+   ]
+  },
+  "bunyip_field": [
+   {
+    "drop_m": 1.2,
+    "lift_m": 22,
+    "period_s": 2.06,
+    "per_cycle_l": [
+     0.205,
+     10.3
+    ],
+    "eff_pct": 36,
+    "liters_the_tire_needs": 5.3
+   },
+   {
+    "drop_m": 2.0,
+    "lift_m": 50,
+    "period_s": 2.51,
+    "per_cycle_l": [
+     0.251,
+     12.55
+    ],
+    "eff_pct": 50,
+    "liters_the_tire_needs": 6.5
+   },
+   {
+    "drop_m": 2.0,
+    "lift_m": 60,
+    "period_s": 2.74,
+    "per_cycle_l": [
+     0.184,
+     13.7
+    ],
+    "eff_pct": 40,
+    "liters_the_tire_needs": 4.8
+   },
+   {
+    "drop_m": 2.2,
+    "lift_m": 36,
+    "period_s": 1.39,
+    "per_cycle_l": [
+     0.232,
+     12.51
+    ],
+    "eff_pct": 30,
+    "liters_the_tire_needs": 6.0
+   }
+  ]
+ },
+ "design": {
+  "drive_l_s": 13.942,
+  "pumped_l_s": 2.112,
+  "eff": 0.798,
+  "eff_shaft": 0.0,
+  "shaft_w": 0.0,
+  "strokes_min": 34.897,
+  "stroke_mm": 87.475,
+  "v_max": 0.119,
+  "switch_s": 0.063,
+  "hit_j": 5.709,
+  "peak_head_m": 2.651,
+  "lowest_head_m": -0.978,
+  "losses_pct": {
+   "supply_pipe": 1.7,
+   "valve": 8.1,
+   "tire_ports": 2.5,
+   "check_valves": 2.3,
+   "rubber_friction": 4.0,
+   "moving_the_valve": 1.7
+  },
+  "energy_gap_pct": -0.036,
+  "head_m": 9.904,
+  "share": 1.0,
+  "smallest_tire_area_that_still_moves": 0.216
+ },
+ "changes": {
+  "valve holes 150 mm": {
+   "eff": 0.781,
+   "A1": 0.222,
+   "pumped_l_s": 2.105,
+   "strokes_min": 34.516,
+   "peak_head_m": 2.633
+  },
+  "valve holes 200 mm": {
+   "eff": 0.801,
+   "A1": 0.216,
+   "pumped_l_s": 2.454,
+   "strokes_min": 40.474,
+   "peak_head_m": 2.829
+  },
+  "stroke 60 mm": {
+   "eff": 0.773,
+   "A1": 0.212,
+   "pumped_l_s": 2.413,
+   "strokes_min": 59.824,
+   "peak_head_m": 2.831
+  },
+  "stroke 120 mm": {
+   "eff": 0.809,
+   "A1": 0.221,
+   "pumped_l_s": 2.245,
+   "strokes_min": 27.357,
+   "peak_head_m": 2.661
+  },
+  "one third of the size, wheelbarrow tire": {
+   "eff": 0.774,
+   "A1": 0.074,
+   "pumped_l_s": 0.726,
+   "strokes_min": 38.538,
+   "peak_head_m": 3.193
+  },
+  "no snap: weak magnets, 40 N": {
+   "eff": 0.659,
+   "A1": 0.209,
+   "pumped_l_s": 2.235,
+   "strokes_min": 40.312,
+   "peak_head_m": 3.493
+  },
+  "worn seats, 1 cm\u00b2 open": {
+   "eff": 0.743,
+   "A1": 0.217,
+   "pumped_l_s": 2.125,
+   "strokes_min": 35.278,
+   "peak_head_m": 2.708
+  },
+  "soft tire, three times": {
+   "eff": 0.774,
+   "A1": 0.216,
+   "pumped_l_s": 2.154,
+   "strokes_min": 35.842,
+   "peak_head_m": 2.822
+  },
+  "friction twice": {
+   "eff": 0.768,
+   "A1": 0.227,
+   "pumped_l_s": 2.11,
+   "strokes_min": 34.851,
+   "peak_head_m": 2.678
+  }
+ },
+ "less_water": [
+  {
+   "share": 1.0,
+   "head_m": 9.9,
+   "pumped_l_s": 2.11,
+   "drive_l_s": 13.94,
+   "eff": 0.8,
+   "strokes_min": 34.9,
+   "peak_head_m": 2.65
+  },
+  {
+   "share": 0.7,
+   "head_m": 9.92,
+   "pumped_l_s": 1.48,
+   "drive_l_s": 9.74,
+   "eff": 0.8,
+   "strokes_min": 24.58,
+   "peak_head_m": 2.72
+  },
+  {
+   "share": 0.4,
+   "head_m": 10.1,
+   "pumped_l_s": 0.85,
+   "drive_l_s": 5.69,
+   "eff": 0.81,
+   "strokes_min": 14.15,
+   "peak_head_m": 2.63
+  },
+  {
+   "share": 0.25,
+   "head_m": 10.17,
+   "pumped_l_s": 0.54,
+   "drive_l_s": 3.59,
+   "eff": 0.81,
+   "strokes_min": 9.0,
+   "peak_head_m": 2.63
+  }
+ ],
+ "restart": {
+  "starts_tried": 28,
+  "started": 28,
+  "smallest_push_during_the_snap_n": 39,
+  "friction_n": 15.0,
+  "spring_energy_j": 8.3,
+  "broken_pressure_pipe": {
+   "strokes_min": 87,
+   "drive_l_s": 46.5,
+   "v_max": 0.2,
+   "peak_head_m": 5.6
+  }
+ },
+ "crank": {
+  "drive_l_s": 9.341,
+  "pumped_l_s": 0.0,
+  "eff": 0.0,
+  "eff_shaft": 0.78,
+  "shaft_w": 134.413,
+  "strokes_min": 27.125,
+  "stroke_mm": 90.0,
+  "v_max": 0.064,
+  "switch_s": 0.062,
+  "hit_j": 5.643,
+  "peak_head_m": 6.372,
+  "lowest_head_m": -2.347,
+  "losses_pct": {
+   "supply_pipe": 2.3,
+   "valve": 10.1,
+   "tire_ports": 2.8,
+   "check_valves": 0.0,
+   "rubber_friction": 4.7,
+   "moving_the_valve": 2.1
+  },
+  "energy_gap_pct": -0.001,
+  "rpm": 13.562,
+  "needs_w": 134.1,
+  "gear": 64,
+  "mean_torque_nm": 95,
+  "peak_torque_nm": 183,
+  "runs_free_times": 3.8,
+  "allowed_times": 2.1,
+  "fixed_throttle_that_makes_it_safe": {
+   "eff": 0.65,
+   "water_l_s": 11.2
+  }
+ },
+ "efficiency": {
+  "pump": [
+   0.59,
+   0.66,
+   0.74
+  ],
+  "crank": [
+   0.56,
+   0.64,
+   0.74
+  ],
+  "failed": [
+   0,
+   0
+  ]
+ },
+ "water_for_100_w": {
+  "Wheel of step 7": [
+   18.9,
+   18.9,
+   24.1
+  ],
+  "New ram": [
+   14.0,
+   16.0,
+   20.3
+  ],
+  "Tire pump": [
+   14.8,
+   16.5,
+   18.6
+  ],
+  "Turgo wheel": [
+   9.6,
+   11.3,
+   11.3
+  ],
+  "Tires and crank": [
+   9.8,
+   11.4,
+   12.9
+  ]
+ },
+ "strength": {
+  "push_of_a_tire_n": 4057,
+  "peak_n": 5721,
+  "stress_in_30mm_plywood_mpa": 4.7,
+  "each_of_4_rods_m16_mpa": 9.1,
+  "million_cycles_a_year": 9.2,
+  "million_turns_of_a_car_tire_in_40000_km": 20.1,
+  "valve_discs_push_n": 469,
+  "flat_epdm_sheet_3mm_90mm_wide": {
+   "sag_mm": 14.7,
+   "stretch_by_pressure_pct": 7.1,
+   "stretch_by_stroke_45mm_pct": 11.8,
+   "water_lost_per_stroke_l": 1.5
+  }
+ },
+ "odd_ideas": {
+  "beam_with_two_buckets": {
+   "fall_used_m": 1.43,
+   "eff": 0.7,
+   "water_l_s": 15.6,
+   "strokes_a_minute_with_40_l": 23
+  },
+  "bag_1_2_m_square": {
+   "push_n": 26558,
+   "liters_per_stroke": 144,
+   "strokes_a_minute": 5.5,
+   "small_side_m2": 0.29
+  },
+  "overshot_wheel_85_pct_same_gear_l_s": 8.6,
+  "sliding_seals_in_place_of_rubber_walls_lose_m": 0.28
+ },
+ "parts_eur": {
+  "pump": {
+   "plywood_30mm_5_plates": 180,
+   "threaded_rods_and_nuts": 60,
+   "two_scrap_tires": 20,
+   "four_clamp_rings_of_steel": 120,
+   "two_air_springs_at_63": 126,
+   "two_printed_pistons_for_them": 60,
+   "valve_box_plywood": 100,
+   "valve_rod_discs_rubber": 60,
+   "four_pot_magnets_at_14": 56,
+   "trigger_springs": 20,
+   "four_check_valves": 60,
+   "membrane_vessel_50l": 60,
+   "pipes_to_the_tires": 80,
+   "straps_bolts_sealing_paint": 80,
+   "inlet_and_screen": 260,
+   "pipe_200mm_6m": 110,
+   "standpipe": 30,
+   "base_slab": 40,
+   "pipe_50mm_to_the_generator": 40
+  },
+  "crank": {
+   "plywood_30mm_5_plates": 180,
+   "threaded_rods_and_nuts": 60,
+   "two_scrap_tires": 20,
+   "four_clamp_rings_of_steel": 120,
+   "valve_box_plywood": 100,
+   "valve_rod_discs_rubber": 60,
+   "four_pot_magnets_at_14": 56,
+   "trigger_springs": 20,
+   "pipes_to_the_tires": 80,
+   "straps_bolts_sealing_paint": 80,
+   "inlet_and_screen": 260,
+   "pipe_200mm_6m": 110,
+   "standpipe": 30,
+   "base_slab": 40,
+   "crank_rod_bearings": 130,
+   "large_pulley_and_two_belt_stages": 220,
+   "flap_that_closes_without_power": 90
+  }
+ },
+ "money_100_w": {
+  "tire pump": {
+   "eur": 3321,
+   "watts": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 6.6,
+   "payback_y": 43
+  },
+  "tires and crank": {
+   "eur": 3171,
+   "watts": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 6.3,
+   "payback_y": 30
+  },
+  "new ram": {
+   "eur": 3323,
+   "watts": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 6.6,
+   "payback_y": 31
+  },
+  "wheel": {
+   "eur": 2205,
+   "watts": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.4,
+   "payback_y": 17
+  },
+  "Turgo, cautious": {
+   "eur": 2205,
+   "watts": 100,
+   "kwh_a": 506,
+   "eur_per_yearly_kwh": 4.4,
+   "payback_y": 17
+  }
+ },
+ "by_water": {
+  "8": {
+   "tire pump": {
+    "eur": 3321,
+    "watts": 48,
+    "kwh_a": 239,
+    "eur_per_yearly_kwh": 13.9,
+    "payback_y": null
+   },
+   "tires and crank": {
+    "eur": 3171,
+    "watts": 70,
+    "kwh_a": 355,
+    "eur_per_yearly_kwh": 8.9,
+    "payback_y": 56
+   },
+   "new ram": {
+    "eur": 3323,
+    "watts": 50,
+    "kwh_a": 250,
+    "eur_per_yearly_kwh": 13.3,
+    "payback_y": 148
+   },
+   "wheel": {
+    "eur": 2205,
+    "watts": 42,
+    "kwh_a": 207,
+    "eur_per_yearly_kwh": 10.6,
+    "payback_y": 78
+   },
+   "Turgo, cautious": {
+    "eur": 2205,
+    "watts": 71,
+    "kwh_a": 360,
+    "eur_per_yearly_kwh": 6.1,
+    "payback_y": 28
+   }
+  },
+  "10": {
+   "tire pump": {
+    "eur": 3321,
+    "watts": 61,
+    "kwh_a": 308,
+    "eur_per_yearly_kwh": 10.8,
+    "payback_y": 286
+   },
+   "tires and crank": {
+    "eur": 3171,
+    "watts": 88,
+    "kwh_a": 446,
+    "eur_per_yearly_kwh": 7.1,
+    "payback_y": 36
+   },
+   "new ram": {
+    "eur": 3323,
+    "watts": 63,
+    "kwh_a": 318,
+    "eur_per_yearly_kwh": 10.4,
+    "payback_y": 74
+   },
+   "wheel": {
+    "eur": 2205,
+    "watts": 53,
+    "kwh_a": 266,
+    "eur_per_yearly_kwh": 8.3,
+    "payback_y": 46
+   },
+   "Turgo, cautious": {
+    "eur": 2205,
+    "watts": 89,
+    "kwh_a": 451,
+    "eur_per_yearly_kwh": 4.9,
+    "payback_y": 20
+   }
+  },
+  "12": {
+   "tire pump": {
+    "eur": 3321,
+    "watts": 73,
+    "kwh_a": 370,
+    "eur_per_yearly_kwh": 9.0,
+    "payback_y": 103
+   },
+   "tires and crank": {
+    "eur": 3171,
+    "watts": 104,
+    "kwh_a": 526,
+    "eur_per_yearly_kwh": 6.0,
+    "payback_y": 28
+   },
+   "new ram": {
+    "eur": 3323,
+    "watts": 75,
+    "kwh_a": 380,
+    "eur_per_yearly_kwh": 8.7,
+    "payback_y": 51
+   },
+   "wheel": {
+    "eur": 2205,
+    "watts": 64,
+    "kwh_a": 324,
+    "eur_per_yearly_kwh": 6.8,
+    "payback_y": 33
+   },
+   "Turgo, cautious": {
+    "eur": 2205,
+    "watts": 104,
+    "kwh_a": 526,
+    "eur_per_yearly_kwh": 4.2,
+    "payback_y": 17
+   }
+  },
+  "15": {
+   "tire pump": {
+    "eur": 3321,
+    "watts": 91,
+    "kwh_a": 461,
+    "eur_per_yearly_kwh": 7.2,
+    "payback_y": 53
+   },
+   "tires and crank": {
+    "eur": 3171,
+    "watts": 104,
+    "kwh_a": 526,
+    "eur_per_yearly_kwh": 6.0,
+    "payback_y": 28
+   },
+   "new ram": {
+    "eur": 3323,
+    "watts": 94,
+    "kwh_a": 476,
+    "eur_per_yearly_kwh": 7.0,
+    "payback_y": 34
+   },
+   "wheel": {
+    "eur": 2205,
+    "watts": 80,
+    "kwh_a": 406,
+    "eur_per_yearly_kwh": 5.4,
+    "payback_y": 23
+   },
+   "Turgo, cautious": {
+    "eur": 2205,
+    "watts": 104,
+    "kwh_a": 526,
+    "eur_per_yearly_kwh": 4.2,
+    "payback_y": 17
+   }
+  },
+  "19": {
+   "tire pump": {
+    "eur": 3321,
+    "watts": 104,
+    "kwh_a": 526,
+    "eur_per_yearly_kwh": 6.3,
+    "payback_y": 40
+   },
+   "tires and crank": {
+    "eur": 3171,
+    "watts": 104,
+    "kwh_a": 526,
+    "eur_per_yearly_kwh": 6.0,
+    "payback_y": 28
+   },
+   "new ram": {
+    "eur": 3323,
+    "watts": 104,
+    "kwh_a": 526,
+    "eur_per_yearly_kwh": 6.3,
+    "payback_y": 29
+   },
+   "wheel": {
+    "eur": 2205,
+    "watts": 101,
+    "kwh_a": 511,
+    "eur_per_yearly_kwh": 4.3,
+    "payback_y": 17
+   },
+   "Turgo, cautious": {
+    "eur": 2205,
+    "watts": 104,
+    "kwh_a": 526,
+    "eur_per_yearly_kwh": 4.2,
+    "payback_y": 17
+   }
+  }
+ },
+ "dice": {
+  "10 L/s": {
+   "pump_more_power_than_ram_pct": 50,
+   "pump_cheaper_per_watt_than_ram_pct": 50,
+   "pump_cheaper_per_watt_than_wheel_pct": 16,
+   "crank_cheaper_per_watt_than_wheel_pct": 74
+  },
+  "15 L/s": {
+   "pump_more_power_than_ram_pct": 50,
+   "pump_cheaper_per_watt_than_ram_pct": 50,
+   "pump_cheaper_per_watt_than_wheel_pct": 16,
+   "crank_cheaper_per_watt_than_wheel_pct": 40
+  }
+ },
+ "test_piece": {
+  "drive_l_s": 5.081,
+  "pumped_l_s": 0.799,
+  "eff": 0.771,
+  "eff_shaft": 0.0,
+  "shaft_w": 0.0,
+  "strokes_min": 42.215,
+  "stroke_mm": 82.717,
+  "v_max": 0.133,
+  "switch_s": 0.046,
+  "hit_j": 1.354,
+  "peak_head_m": 3.404,
+  "lowest_head_m": -1.039,
+  "losses_pct": {
+   "supply_pipe": 1.2,
+   "valve": 10.3,
+   "tire_ports": 2.6,
+   "check_valves": 2.6,
+   "rubber_friction": 4.0,
+   "moving_the_valve": 1.9
+  },
+  "energy_gap_pct": 0.384,
+  "A1": 0.068,
+  "at_4_l_s_pumped": 0.63,
+  "stop_below_58_pct": 0.47
+ },
+ "build_mm": {
+  "note": "ESTIMATE, a starting point for a drawing. Axis x lies flat at the height of the lower water, 0 = middle of the machine",
+  "tire": "205/65 R15, clamped at 440",
+  "tire_bead_distance": [
+   85,
+   130,
+   175
+  ],
+  "air_spring": "truck trailer type, working area 0.044 m2, bead plate 229",
+  "air_spring_height": [
+   285,
+   330,
+   375
+  ],
+  "stroke": 90,
+  "middle_box": "700 x 700 x 140, two plates of 30, in the gap one chamber and two flaps of 60 for each air spring",
+  "moving_plates": "2 round plates 560 x 30, inner faces at x = -400 and 400",
+  "end_plates": "2 plates 700 x 700 x 30, inner faces at x = -560 and 560, port 180 in the middle",
+  "fixed_rods": "4 x M16, square of 600",
+  "moving_rods": "4 x M12 on radius 210, through 40 mm sleeves in the middle box",
+  "hangers": "4 straps, 500 long, no sliding guides",
+  "valve_box": "inside 300 x 300, five chambers in a row 120 / 200 / 200 / 200 / 120: outlet, left tire, inlet, right tire, outlet",
+  "valve_seats": "4 pipe ends 200 x 4.9, faces of a pair 70 apart",
+  "valve_discs": "2 discs 205 x 20 with 4 mm rubber on both faces, 370 apart on one rod of 16, travel 50",
+  "magnets": "pot magnet 48 at both ends of the rod, 3 mm gap, 300 N",
+  "trigger_springs": "2 x 6 N/mm, touched 7.5 before the middle, 315 N at the end of the stroke",
+  "standpipe": "open pipe 110, 1.5 m in front of the valve box",
+  "vessel": "50 L with rubber membrane, 0.8 bar"
+ }
+}

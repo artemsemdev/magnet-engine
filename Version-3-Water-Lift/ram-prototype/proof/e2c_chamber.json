@@ -1,0 +1,21 @@
+{
+ "evidence": "[SIM]",
+ "cells": 439423,
+ "flow_l_s": 12.0,
+ "opening_mm": 15.0,
+ "iterations": 600,
+ "pressure_in_the_pipe_m": 0.229,
+ "scatter_m": 0.002,
+ "pressure_in_speed_heads_of_the_pipe": 1.69,
+ "of_it_valves_from_e2": 2.08,
+ "left_for_box_and_bend_k0": -0.39,
+ "force_front_disc_n": [
+  4.43,
+  0.07
+ ],
+ "force_rear_disc_n": [
+  4.04,
+  0.1
+ ],
+ "share_of_pressure": 0.376
+}

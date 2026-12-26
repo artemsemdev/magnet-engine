@@ -1,0 +1,123 @@
+{
+ "evidence": "[SIM] hour by hour, 20 years, 14 station records",
+ "base_kwh": 1297,
+ "four_more_modules_kwh": 624,
+ "modules_dc_kwh": 1661,
+ "pump": 0.5,
+ "lift_m": 11.5,
+ "generator": 0.421,
+ "there_and_back": 0.201,
+ "cases": [
+  {
+   "name": "tank 0.5 m3",
+   "tank_m3": 0.5,
+   "generators": 1,
+   "night_only": false,
+   "gain_kwh": 132.7,
+   "water_m3_a": 18556,
+   "unused_sun_kwh": 498
+  },
+  {
+   "name": "tank 1 m3",
+   "tank_m3": 1.0,
+   "generators": 1,
+   "night_only": false,
+   "gain_kwh": 134.0,
+   "water_m3_a": 18688,
+   "unused_sun_kwh": 490
+  },
+  {
+   "name": "tank 5 m3",
+   "tank_m3": 5.0,
+   "generators": 1,
+   "night_only": false,
+   "gain_kwh": 142.7,
+   "water_m3_a": 19582,
+   "unused_sun_kwh": 434
+  },
+  {
+   "name": "tank 10 m3",
+   "tank_m3": 10.0,
+   "generators": 1,
+   "night_only": false,
+   "gain_kwh": 151.9,
+   "water_m3_a": 20536,
+   "unused_sun_kwh": 374
+  },
+  {
+   "name": "tank 50 m3",
+   "tank_m3": 50.0,
+   "generators": 1,
+   "night_only": false,
+   "gain_kwh": 190.9,
+   "water_m3_a": 25257,
+   "unused_sun_kwh": 78
+  },
+  {
+   "name": "tank 200 m3",
+   "tank_m3": 200.0,
+   "generators": 1,
+   "night_only": true,
+   "gain_kwh": 229.1,
+   "water_m3_a": 26001,
+   "unused_sun_kwh": 31
+  },
+  {
+   "name": "tank 1 m3, 4 generators",
+   "tank_m3": 1.0,
+   "generators": 4,
+   "night_only": true,
+   "gain_kwh": 133.6,
+   "water_m3_a": 26500,
+   "unused_sun_kwh": 0
+  },
+  {
+   "name": "tank 10 m3, 4 generators",
+   "tank_m3": 10.0,
+   "generators": 4,
+   "night_only": true,
+   "gain_kwh": 142.4,
+   "water_m3_a": 26500,
+   "unused_sun_kwh": 0
+  },
+  {
+   "name": "tank 200 m3, 4 generators",
+   "tank_m3": 200.0,
+   "generators": 4,
+   "night_only": true,
+   "gain_kwh": 197.8,
+   "water_m3_a": 26500,
+   "unused_sun_kwh": 0
+  },
+  {
+   "name": "no losses at all, tank 1 m3, 4 generators",
+   "tank_m3": 1.0,
+   "generators": 4,
+   "night_only": true,
+   "gain_kwh": 624.7,
+   "water_m3_a": 52168,
+   "unused_sun_kwh": 97
+  },
+  {
+   "name": "no losses at all, tank 200 m3, 4 generators",
+   "tank_m3": 200.0,
+   "generators": 4,
+   "night_only": true,
+   "gain_kwh": 766.5,
+   "water_m3_a": 55003,
+   "unused_sun_kwh": 12
+  }
+ ],
+ "mains": {
+  "bare exchange price": {
+   "days_with_gain_pct": 41.9,
+   "gain_eur_per_kwh_pumped": 0.0127
+  },
+  "what a house pays": {
+   "days_with_gain_pct": 0.4,
+   "gain_eur_per_kwh_pumped": 0.0007
+  }
+ },
+ "wh_per_m3": 30.0,
+ "electric_wh_per_m3": 12.6
+}

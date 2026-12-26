@@ -1,0 +1,440 @@
+{
+ "evidence": "[CALC] and [SIM], nothing was built, prices partly ESTIMATE",
+ "tank_m": 9.8,
+ "pond_m": 4.0,
+ "one_ram": {
+  "takes_l_s": 6.134,
+  "lifts_l_s": 1.736,
+  "runs_out_l_s": 4.4
+ },
+ "circle": [
+  {
+   "rams": 1,
+   "water_m3": 1.0,
+   "generators_stand": "at the bottom",
+   "runs_s": 163.1,
+   "into_battery_wh": 4.0,
+   "was_in_the_pond_wh": 10.9,
+   "water_book_error_m3": 0.0
+  },
+  {
+   "rams": 1,
+   "water_m3": 10.0,
+   "generators_stand": "at the bottom",
+   "runs_s": 1630.1,
+   "into_battery_wh": 39.98,
+   "was_in_the_pond_wh": 109.0,
+   "water_book_error_m3": 0.0
+  },
+  {
+   "rams": 3,
+   "water_m3": 10.0,
+   "generators_stand": "at the bottom",
+   "runs_s": 543.4,
+   "into_battery_wh": 39.99,
+   "was_in_the_pond_wh": 109.0,
+   "water_book_error_m3": -0.0
+  },
+  {
+   "rams": 10,
+   "water_m3": 10.0,
+   "generators_stand": "at the bottom",
+   "runs_s": 163.1,
+   "into_battery_wh": 39.99,
+   "was_in_the_pond_wh": 109.0,
+   "water_book_error_m3": 0.0
+  },
+  {
+   "rams": 10,
+   "water_m3": 100.0,
+   "generators_stand": "at the bottom",
+   "runs_s": 1630.1,
+   "into_battery_wh": 399.83,
+   "was_in_the_pond_wh": 1090.0,
+   "water_book_error_m3": -0.0
+  },
+  {
+   "rams": 1,
+   "water_m3": 1.0,
+   "generators_stand": "at the pond, water runs back",
+   "runs_s": 227.4,
+   "into_battery_wh": 3.12,
+   "was_in_the_pond_wh": 10.9,
+   "water_book_error_m3": 0.0
+  },
+  {
+   "rams": 1,
+   "water_m3": 10.0,
+   "generators_stand": "at the pond, water runs back",
+   "runs_s": 2273.5,
+   "into_battery_wh": 31.2,
+   "was_in_the_pond_wh": 109.0,
+   "water_book_error_m3": 0.0
+  },
+  {
+   "rams": 3,
+   "water_m3": 10.0,
+   "generators_stand": "at the pond, water runs back",
+   "runs_s": 757.8,
+   "into_battery_wh": 31.2,
+   "was_in_the_pond_wh": 109.0,
+   "water_book_error_m3": -0.0
+  },
+  {
+   "rams": 10,
+   "water_m3": 10.0,
+   "generators_stand": "at the pond, water runs back",
+   "runs_s": 227.4,
+   "into_battery_wh": 31.2,
+   "was_in_the_pond_wh": 109.0,
+   "water_book_error_m3": 0.0
+  },
+  {
+   "rams": 10,
+   "water_m3": 100.0,
+   "generators_stand": "at the pond, water runs back",
+   "runs_s": 2273.5,
+   "into_battery_wh": 311.98,
+   "was_in_the_pond_wh": 1090.0,
+   "water_book_error_m3": -0.0
+  }
+ ],
+ "rounds_l": [
+  100.0,
+  28.3,
+  8.0,
+  2.3,
+  0.6
+ ],
+ "perfect": {
+  "rams": 1,
+  "water_m3": 1.0,
+  "generators_stand": "at the bottom",
+  "runs_s": 163.1,
+  "into_battery_wh": 10.9,
+  "was_in_the_pond_wh": 10.9,
+  "water_book_error_m3": 0.0
+ },
+ "random_designs": {
+  "draws": 200000,
+  "parts_with_losses": "each 30 to 95 %",
+  "needed": "more than 1",
+  "best_made_by_needed": {
+   "any_losses": 0.7784,
+   "perfect_parts": 1.0
+  },
+  "our_parts_with_a_pump_of_45_pct": 0.165
+ },
+ "missing": [
+  {
+   "generators_stand": "at the bottom",
+   "generator_w": 88.3,
+   "water_to_bring_back_l_s": 6.134,
+   "w_perfect_pump": 241,
+   "w_real_pump": 535
+  },
+  {
+   "generators_stand": "at the pond",
+   "generator_w": 49.4,
+   "water_to_bring_back_l_s": 4.4,
+   "w_perfect_pump": 173,
+   "w_real_pump": 384
+  }
+ ],
+ "tank": {
+  "one_m3_at_tank_height_wh": 26.7,
+  "into_battery_wh": 14.1,
+  "m3_for_100_w_and_12_h": 85
+ },
+ "pipe_down": [
+  {
+   "pipe_mm": "40 x 3.7",
+   "angle_deg": 90,
+   "length_m": 9.8,
+   "lost_m": 1.4,
+   "left_m": 8.4
+  },
+  {
+   "pipe_mm": "40 x 3.7",
+   "angle_deg": 60,
+   "length_m": 11.3,
+   "lost_m": 1.62,
+   "left_m": 8.18
+  },
+  {
+   "pipe_mm": "40 x 3.7",
+   "angle_deg": 45,
+   "length_m": 13.9,
+   "lost_m": 1.98,
+   "left_m": 7.82
+  },
+  {
+   "pipe_mm": "40 x 3.7",
+   "angle_deg": 30,
+   "length_m": 19.6,
+   "lost_m": 2.8,
+   "left_m": 7.0
+  },
+  {
+   "pipe_mm": "40 x 3.7",
+   "angle_deg": 15,
+   "length_m": 37.9,
+   "lost_m": 5.41,
+   "left_m": 4.39
+  },
+  {
+   "pipe_mm": "40 x 3.7",
+   "angle_deg": 5,
+   "length_m": 112.4,
+   "lost_m": 16.07,
+   "left_m": -6.27
+  },
+  {
+   "pipe_mm": "50 x 4.6",
+   "angle_deg": 90,
+   "length_m": 9.8,
+   "lost_m": 0.47,
+   "left_m": 9.33
+  },
+  {
+   "pipe_mm": "50 x 4.6",
+   "angle_deg": 60,
+   "length_m": 11.3,
+   "lost_m": 0.54,
+   "left_m": 9.26
+  },
+  {
+   "pipe_mm": "50 x 4.6",
+   "angle_deg": 45,
+   "length_m": 13.9,
+   "lost_m": 0.66,
+   "left_m": 9.14
+  },
+  {
+   "pipe_mm": "50 x 4.6",
+   "angle_deg": 30,
+   "length_m": 19.6,
+   "lost_m": 0.94,
+   "left_m": 8.86
+  },
+  {
+   "pipe_mm": "50 x 4.6",
+   "angle_deg": 15,
+   "length_m": 37.9,
+   "lost_m": 1.82,
+   "left_m": 7.98
+  },
+  {
+   "pipe_mm": "50 x 4.6",
+   "angle_deg": 5,
+   "length_m": 112.4,
+   "lost_m": 5.4,
+   "left_m": 4.4
+  },
+  {
+   "pipe_mm": "63 x 5.8",
+   "angle_deg": 90,
+   "length_m": 9.8,
+   "lost_m": 0.15,
+   "left_m": 9.65
+  },
+  {
+   "pipe_mm": "63 x 5.8",
+   "angle_deg": 60,
+   "length_m": 11.3,
+   "lost_m": 0.18,
+   "left_m": 9.62
+  },
+  {
+   "pipe_mm": "63 x 5.8",
+   "angle_deg": 45,
+   "length_m": 13.9,
+   "lost_m": 0.22,
+   "left_m": 9.58
+  },
+  {
+   "pipe_mm": "63 x 5.8",
+   "angle_deg": 30,
+   "length_m": 19.6,
+   "lost_m": 0.31,
+   "left_m": 9.49
+  },
+  {
+   "pipe_mm": "63 x 5.8",
+   "angle_deg": 15,
+   "length_m": 37.9,
+   "lost_m": 0.59,
+   "left_m": 9.21
+  },
+  {
+   "pipe_mm": "63 x 5.8",
+   "angle_deg": 5,
+   "length_m": 112.4,
+   "lost_m": 1.77,
+   "left_m": 8.03
+  }
+ ],
+ "generators": [
+  {
+   "how": "one",
+   "w": 88.3
+  },
+  {
+   "how": "2 side by side, each gets 1/2 of the water",
+   "w": 87.8
+  },
+  {
+   "how": "3 side by side, each gets 1/3 of the water",
+   "w": 87.0
+  },
+  {
+   "how": "2 one below the other, each gets 1/2 of the height",
+   "w": 81.2
+  },
+  {
+   "how": "3 one below the other, each gets 1/3 of the height",
+   "w": 74.7
+  }
+ ],
+ "generators_note": "One below the other: every machine loses 0.5 m between nozzle and water below. This is most of the difference",
+ "with_a_stream": [
+  {
+   "drop_m": 2.0,
+   "rams": 1,
+   "stream_l_s": 5.7,
+   "lifted_l_s": 0.622,
+   "watts": 31.3,
+   "generators": 1,
+   "cooled": false,
+   "eur": 2158,
+   "kwh_a": 176,
+   "payback_y": 357,
+   "wheel_same_water": {
+    "watts": 30.2,
+    "eur": 1388,
+    "kwh_a": 170,
+    "payback_y": 86
+   }
+  },
+  {
+   "drop_m": 3.0,
+   "rams": 1,
+   "stream_l_s": 6.2,
+   "lifted_l_s": 1.144,
+   "watts": 58.7,
+   "generators": 1,
+   "cooled": false,
+   "eur": 2335,
+   "kwh_a": 313,
+   "payback_y": 46,
+   "wheel_same_water": {
+    "watts": 52.5,
+    "eur": 1415,
+    "kwh_a": 289,
+    "payback_y": 26
+   }
+  },
+  {
+   "drop_m": 4.0,
+   "rams": 1,
+   "stream_l_s": 6.1,
+   "lifted_l_s": 1.736,
+   "watts": 87.1,
+   "generators": 1,
+   "cooled": false,
+   "eur": 2401,
+   "kwh_a": 458,
+   "payback_y": 24,
+   "wheel_same_water": {
+    "watts": 70.9,
+    "eur": 1486,
+    "kwh_a": 376,
+    "payback_y": 18
+   }
+  },
+  {
+   "drop_m": 4.0,
+   "rams": 2,
+   "stream_l_s": 12.3,
+   "lifted_l_s": 3.472,
+   "watts": 160.6,
+   "generators": 1,
+   "cooled": true,
+   "eur": 3658,
+   "kwh_a": 800,
+   "payback_y": 18,
+   "wheel_same_water": {
+    "watts": 139.7,
+    "eur": 1624,
+    "kwh_a": 708,
+    "payback_y": 8
+   }
+  }
+ ],
+ "supply_pipe": [
+  {
+   "rams": 1,
+   "slope_pct": 2,
+   "pipe": "DN 160",
+   "length_m": 217,
+   "lost_m": 0.33,
+   "speed_m_s": 0.34
+  },
+  {
+   "rams": 1,
+   "slope_pct": 3,
+   "pipe": "DN 160",
+   "length_m": 142,
+   "lost_m": 0.25,
+   "speed_m_s": 0.34
+  },
+  {
+   "rams": 1,
+   "slope_pct": 5,
+   "pipe": "DN 125",
+   "length_m": 89,
+   "lost_m": 0.43,
+   "speed_m_s": 0.56
+  },
+  {
+   "rams": 1,
+   "slope_pct": 10,
+   "pipe": "DN 110",
+   "length_m": 44,
+   "lost_m": 0.42,
+   "speed_m_s": 0.73
+  },
+  {
+   "rams": 2,
+   "slope_pct": 2,
+   "pipe": "DN 200",
+   "length_m": 219,
+   "lost_m": 0.38,
+   "speed_m_s": 0.43
+  },
+  {
+   "rams": 2,
+   "slope_pct": 3,
+   "pipe": "DN 200",
+   "length_m": 143,
+   "lost_m": 0.28,
+   "speed_m_s": 0.43
+  },
+  {
+   "rams": 2,
+   "slope_pct": 5,
+   "pipe": "DN 160",
+   "length_m": 89,
+   "lost_m": 0.45,
+   "speed_m_s": 0.68
+  },
+  {
+   "rams": 2,
+   "slope_pct": 10,
+   "pipe": "DN 160",
+   "length_m": 43,
+   "lost_m": 0.27,
+   "speed_m_s": 0.68
+  }
+ ]
+}

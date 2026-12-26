@@ -1,0 +1,115 @@
+{
+ "evidence": "[CALC] in the model; nothing has been printed or tested",
+ "failed": [],
+ "all parts are one closed solid": "yes",
+ "overlaps, mm3: waste valves open, delivery shut": "none",
+ "gaps, mm: waste valves open, delivery shut": {
+  "waste_disc_to_chamber_wall": 12.6,
+  "delivery_disc_to_cage": 3.0,
+  "delivery_disc_to_vessel": 6.0
+ },
+ "overlaps, mm3: waste valves shut, delivery open": "none",
+ "gaps, mm: waste valves shut, delivery open": {
+  "waste_disc_to_chamber_wall": 12.6,
+  "delivery_disc_to_cage": 3.0,
+  "delivery_disc_to_vessel": 6.0
+ },
+ "overlaps, mm3: half way": "none",
+ "gaps, mm: half way": {
+  "waste_disc_to_chamber_wall": 12.6,
+  "delivery_disc_to_cage": 3.0,
+  "delivery_disc_to_vessel": 6.0
+ },
+ "air between the starter magnets, valve 1 shut / open, mm": [
+  4.5,
+  19.5
+ ],
+ "stroke waste / delivery, mm": [
+  15.0,
+  10.0
+ ],
+ "print file chamber_cap, mm": [
+  246.8,
+  246.9,
+  55.0
+ ],
+ "print file riser_floor_a, mm": [
+  185.9,
+  48.7,
+  26.0
+ ],
+ "print file riser_floor_b, mm": [
+  185.9,
+  48.7,
+  26.0
+ ],
+ "print file disc, mm": [
+  80.0,
+  80.0,
+  12.0
+ ],
+ "print file disc_delivery, mm": [
+  75.0,
+  75.0,
+  10.0
+ ],
+ "print file stroke_ring, mm": [
+  21.8,
+  21.8,
+  8.0
+ ],
+ "print file knob, mm": [
+  35.8,
+  35.8,
+  26.0
+ ],
+ "print file starter_cup, mm": [
+  46.0,
+  46.0,
+  23.4
+ ],
+ "print file starter_cup_high, mm": [
+  46.0,
+  46.0,
+  29.4
+ ],
+ "print file cage_waste, mm": [
+  226.0,
+  226.0,
+  105.0
+ ],
+ "print file cage_delivery, mm": [
+  151.0,
+  153.1,
+  65.0
+ ],
+ "print file rubber_template, mm": [
+  80.0,
+  80.0,
+  4.0
+ ],
+ "print file gap_gauges, mm": [
+  246.0,
+  48.0,
+  11.4
+ ],
+ "one waste valve, moving parts, g": 422,
+ "valve 1 with the starter magnet, moving parts, g": 463,
+ "the same with two layers of magnets, g": 517,
+ "its weight in water, N": 2.59,
+ "of it, g": {
+  "disc_and_rubber": 152.6,
+  "knob_with_magnet_and_nuts": 54.7,
+  "rod_tubes_washers_nuts": 214.3,
+  "valve_1_cup_with_magnets": 92.0,
+  "valve_1_cup_with_two_layers": 145.7,
+  "printed_knob": 24.7,
+  "printed_cup": 34.8,
+  "printed_cup_two_layers": 38.9,
+  "one_starter_ring": 37.8,
+  "one_starter_disc": 11.8,
+  "one_knob_magnet": 14.0
+ },
+ "one delivery valve, moving parts, g": 218,
+ "block, kg": 208
+}

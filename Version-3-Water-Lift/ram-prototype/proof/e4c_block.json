@@ -1,0 +1,53 @@
+{
+ "evidence": "[SIM]",
+ "check_thick_pipe_mpa": {
+  "simulated": 0.1598,
+  "exact": 0.1597
+ },
+ "shapes": [
+  {
+   "shape": "first shape",
+   "tets": 11212,
+   "concrete_l": 68.3,
+   "split_force_n_per_bar": 12237,
+   "push_n_per_bar": 1002,
+   "highest_mpa_per_bar": 1.373,
+   "at_mm": [
+    -423,
+    5,
+    -37
+   ],
+   "places_mpa_per_bar": {
+    "wall beside the riser, upstream": 1.014,
+    "strip above the pipe at the upstream face": 1.257,
+    "edge where the pipe enters the chamber": 0.83,
+    "between riser and chamber": 0.649,
+    "chamber wall, downstream": 0.769,
+    "bottom of the chamber": 0.788
+   },
+   "volume_above_0_4_mpa_per_bar_cm3": 229.4
+  },
+  {
+   "shape": "shape we build",
+   "tets": 13317,
+   "concrete_l": 89.9,
+   "split_force_n_per_bar": 13015,
+   "push_n_per_bar": 1011,
+   "highest_mpa_per_bar": 0.598,
+   "at_mm": [
+    -425,
+    4,
+    -61
+   ],
+   "places_mpa_per_bar": {
+    "wall beside the riser, upstream": 0.317,
+    "strip above the pipe at the upstream face": 0.414,
+    "edge where the pipe enters the chamber": 0.564,
+    "between riser and chamber": 0.544,
+    "chamber wall, downstream": 0.365,
+    "bottom of the chamber": 0.381
+   },
+   "volume_above_0_4_mpa_per_bar_cm3": 17.2
+  }
+ ]
+}

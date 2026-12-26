@@ -1,0 +1,1200 @@
+{
+ "evidence": "[CALC] and [SIM]. Nothing was built or measured",
+ "beats_10_years_million": [
+  426,
+  573
+ ],
+ "checks": {
+  "crack_growth_example_beats": {
+   "ours": 41024,
+   "thesis": 41000
+  },
+  "pe_factor_at_2_million": {
+   "ours": 0.82,
+   "guideline_example": 0.8
+  },
+  "pvc_allowed_swing_pn10_bar": 3.8,
+  "hit_without_losses_n": {
+   "step_by_step": 1789,
+   "formula": 1789
+  }
+ },
+ "pipes": {
+  "PVC-U 110 x 4.2, PN 10 (today)": {
+   "wave_m_s": 353,
+   "models": [
+    {
+     "normal": {
+      "delivers_l_s": 0.696,
+      "eff": 0.707,
+      "beats_min": 80,
+      "peak_m": [
+       16.4,
+       19.5
+      ],
+      "hit_j": [
+       3.61,
+       4.04
+      ],
+      "open_j": 0.27,
+      "delivery_disc_m_s": 1.02,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap7": {
+      "delivers_l_s": 0.756,
+      "eff": 0.74,
+      "beats_min": 77,
+      "peak_m": [
+       22.9,
+       23.9
+      ],
+      "hit_j": [
+       2.1,
+       2.5
+      ],
+      "open_j": 0.267,
+      "delivery_disc_m_s": 1.14,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap5": {
+      "delivers_l_s": 0.899,
+      "eff": 0.636,
+      "beats_min": 64,
+      "peak_m": [
+       25.3,
+       25.8
+      ],
+      "hit_j": [
+       2.72,
+       3.11
+      ],
+      "open_j": 0.253,
+      "delivery_disc_m_s": 1.01,
+      "moving_kg": 0.393
+     }
+    },
+    {
+     "normal": {
+      "delivers_l_s": 0.774,
+      "eff": 0.723,
+      "beats_min": 77,
+      "peak_m": [
+       25.0,
+       26.1
+      ],
+      "hit_j": [
+       2.49,
+       3.1
+      ],
+      "open_j": 0.041,
+      "delivery_disc_m_s": 1.13,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap7": {
+      "delivers_l_s": 0.853,
+      "eff": 0.745,
+      "beats_min": 77,
+      "peak_m": [
+       25.2,
+       27.2
+      ],
+      "hit_j": [
+       0.75,
+       0.88
+      ],
+      "open_j": 0.034,
+      "delivery_disc_m_s": 1.12,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap5": {
+      "delivers_l_s": 0.954,
+      "eff": 0.636,
+      "beats_min": 61,
+      "peak_m": [
+       29.3,
+       30.3
+      ],
+      "hit_j": [
+       0.95,
+       1.16
+      ],
+      "open_j": 0.04,
+      "delivery_disc_m_s": 0.98,
+      "moving_kg": 0.393
+     }
+    }
+   ],
+   "swing_bar": [
+    2.83,
+    3.27
+   ],
+   "usual_swing_bar": [
+    1.9,
+    2.75
+   ],
+   "hoop_swing_mpa": [
+    3.56,
+    4.11
+   ],
+   "usual_hoop_mpa": [
+    2.4,
+    3.46
+   ],
+   "times_safe_10_years": [
+    1.34,
+    1.16
+   ],
+   "factor": 0.38,
+   "allowed_swing_bar": 3.8,
+   "times_safe_usual_beats": [
+    2.0,
+    1.38
+   ],
+   "scratch_that_grows_mm": {
+    "threshold 0.15": [
+     0.37,
+     0.27
+    ],
+    "threshold 0.3": [
+     1.47,
+     1.1
+    ]
+   },
+   "million_beats_if_there_were_no_threshold": [
+    7.3,
+    4.6
+   ]
+  },
+  "PVC-U 110 x 6.6, PN 16": {
+   "wave_m_s": 445,
+   "models": [
+    {
+     "normal": {
+      "delivers_l_s": 0.729,
+      "eff": 0.709,
+      "beats_min": 74,
+      "peak_m": [
+       17.6,
+       20.6
+      ],
+      "hit_j": [
+       3.52,
+       3.77
+      ],
+      "open_j": 0.242,
+      "delivery_disc_m_s": 0.95,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap7": {
+      "delivers_l_s": 0.784,
+      "eff": 0.722,
+      "beats_min": 74,
+      "peak_m": [
+       25.7,
+       27.9
+      ],
+      "hit_j": [
+       2.09,
+       2.45
+      ],
+      "open_j": 0.208,
+      "delivery_disc_m_s": 1.0,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap5": {
+      "delivers_l_s": 0.919,
+      "eff": 0.621,
+      "beats_min": 58,
+      "peak_m": [
+       28.1,
+       29.8
+      ],
+      "hit_j": [
+       2.67,
+       3.14
+      ],
+      "open_j": 0.18,
+      "delivery_disc_m_s": 0.96,
+      "moving_kg": 0.393
+     }
+    },
+    {
+     "normal": {
+      "delivers_l_s": 0.752,
+      "eff": 0.711,
+      "beats_min": 71,
+      "peak_m": [
+       28.9,
+       31.0
+      ],
+      "hit_j": [
+       2.21,
+       2.72
+      ],
+      "open_j": 0.034,
+      "delivery_disc_m_s": 0.98,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap7": {
+      "delivers_l_s": 0.852,
+      "eff": 0.735,
+      "beats_min": 71,
+      "peak_m": [
+       30.9,
+       32.1
+      ],
+      "hit_j": [
+       0.71,
+       0.83
+      ],
+      "open_j": 0.029,
+      "delivery_disc_m_s": 0.91,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap5": {
+      "delivers_l_s": 0.946,
+      "eff": 0.622,
+      "beats_min": 55,
+      "peak_m": [
+       35.0,
+       37.2
+      ],
+      "hit_j": [
+       0.95,
+       1.11
+      ],
+      "open_j": 0.036,
+      "delivery_disc_m_s": 0.74,
+      "moving_kg": 0.393
+     }
+    }
+   ],
+   "swing_bar": [
+    3.22,
+    3.94
+   ],
+   "usual_swing_bar": [
+    2.02,
+    3.13
+   ],
+   "hoop_swing_mpa": [
+    2.52,
+    3.09
+   ],
+   "usual_hoop_mpa": [
+    1.58,
+    2.45
+   ],
+   "times_safe_10_years": [
+    1.89,
+    1.54
+   ],
+   "factor": 0.38,
+   "allowed_swing_bar": 6.08,
+   "times_safe_usual_beats": [
+    3.01,
+    1.94
+   ],
+   "scratch_that_grows_mm": {
+    "threshold 0.15": [
+     0.67,
+     0.45
+    ],
+    "threshold 0.3": [
+     2.68,
+     1.79
+    ]
+   },
+   "million_beats_if_there_were_no_threshold": [
+    21.5,
+    11.1
+   ]
+  },
+  "PE100 110 x 6.6, PN 10": {
+   "wave_m_s": 269,
+   "models": [
+    {
+     "normal": {
+      "delivers_l_s": 0.677,
+      "eff": 0.693,
+      "beats_min": 77,
+      "peak_m": [
+       16.8,
+       19.9
+      ],
+      "hit_j": [
+       3.71,
+       4.15
+      ],
+      "open_j": 0.332,
+      "delivery_disc_m_s": 1.26,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap7": {
+      "delivers_l_s": 0.721,
+      "eff": 0.721,
+      "beats_min": 71,
+      "peak_m": [
+       20.7,
+       21.5
+      ],
+      "hit_j": [
+       2.22,
+       2.47
+      ],
+      "open_j": 0.276,
+      "delivery_disc_m_s": 1.29,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap5": {
+      "delivers_l_s": 0.876,
+      "eff": 0.626,
+      "beats_min": 58,
+      "peak_m": [
+       22.4,
+       23.2
+      ],
+      "hit_j": [
+       2.69,
+       3.02
+      ],
+      "open_j": 0.235,
+      "delivery_disc_m_s": 1.23,
+      "moving_kg": 0.393
+     }
+    },
+    {
+     "normal": {
+      "delivers_l_s": 0.753,
+      "eff": 0.711,
+      "beats_min": 71,
+      "peak_m": [
+       20.7,
+       22.7
+      ],
+      "hit_j": [
+       2.3,
+       3.03
+      ],
+      "open_j": 0.038,
+      "delivery_disc_m_s": 1.37,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap7": {
+      "delivers_l_s": 0.817,
+      "eff": 0.727,
+      "beats_min": 71,
+      "peak_m": [
+       21.3,
+       22.1
+      ],
+      "hit_j": [
+       0.79,
+       0.96
+      ],
+      "open_j": 0.033,
+      "delivery_disc_m_s": 1.34,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap5": {
+      "delivers_l_s": 0.903,
+      "eff": 0.619,
+      "beats_min": 58,
+      "peak_m": [
+       24.1,
+       25.5
+      ],
+      "hit_j": [
+       1.08,
+       1.16
+      ],
+      "open_j": 0.041,
+      "delivery_disc_m_s": 1.13,
+      "moving_kg": 0.393
+     }
+    }
+   ],
+   "swing_bar": [
+    2.57,
+    2.8
+   ],
+   "usual_swing_bar": [
+    1.94,
+    2.32
+   ],
+   "hoop_swing_mpa": [
+    2.01,
+    2.19
+   ],
+   "usual_hoop_mpa": [
+    1.52,
+    1.82
+   ],
+   "times_safe_10_years": [
+    1.7,
+    1.56
+   ],
+   "factor": 0.436,
+   "allowed_swing_bar": 4.36,
+   "times_safe_usual_beats": [
+    2.25,
+    1.88
+   ]
+  },
+  "PE100 110 x 10, PN 16": {
+   "wave_m_s": 340,
+   "models": [
+    {
+     "normal": {
+      "delivers_l_s": 0.7,
+      "eff": 0.696,
+      "beats_min": 64,
+      "peak_m": [
+       15.9,
+       18.7
+      ],
+      "hit_j": [
+       3.47,
+       3.84
+      ],
+      "open_j": 0.244,
+      "delivery_disc_m_s": 1.03,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap7": {
+      "delivers_l_s": 0.763,
+      "eff": 0.701,
+      "beats_min": 64,
+      "peak_m": [
+       22.6,
+       24.1
+      ],
+      "hit_j": [
+       2.19,
+       2.41
+      ],
+      "open_j": 0.211,
+      "delivery_disc_m_s": 1.08,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap5": {
+      "delivers_l_s": 0.834,
+      "eff": 0.573,
+      "beats_min": 51,
+      "peak_m": [
+       24.5,
+       25.8
+      ],
+      "hit_j": [
+       2.64,
+       2.82
+      ],
+      "open_j": 0.179,
+      "delivery_disc_m_s": 1.03,
+      "moving_kg": 0.393
+     }
+    },
+    {
+     "normal": {
+      "delivers_l_s": 0.733,
+      "eff": 0.692,
+      "beats_min": 64,
+      "peak_m": [
+       23.5,
+       24.9
+      ],
+      "hit_j": [
+       2.23,
+       2.73
+      ],
+      "open_j": 0.032,
+      "delivery_disc_m_s": 1.0,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap7": {
+      "delivers_l_s": 0.775,
+      "eff": 0.693,
+      "beats_min": 64,
+      "peak_m": [
+       25.4,
+       27.5
+      ],
+      "hit_j": [
+       0.75,
+       0.87
+      ],
+      "open_j": 0.027,
+      "delivery_disc_m_s": 0.94,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap5": {
+      "delivers_l_s": 0.866,
+      "eff": 0.572,
+      "beats_min": 48,
+      "peak_m": [
+       28.3,
+       30.2
+      ],
+      "hit_j": [
+       0.93,
+       1.19
+      ],
+      "open_j": 0.033,
+      "delivery_disc_m_s": 0.98,
+      "moving_kg": 0.393
+     }
+    }
+   ],
+   "swing_bar": [
+    2.83,
+    3.26
+   ],
+   "usual_swing_bar": [
+    1.85,
+    2.6
+   ],
+   "hoop_swing_mpa": [
+    1.41,
+    1.63
+   ],
+   "usual_hoop_mpa": [
+    0.93,
+    1.3
+   ],
+   "times_safe_10_years": [
+    2.47,
+    2.14
+   ],
+   "factor": 0.436,
+   "allowed_swing_bar": 6.98,
+   "times_safe_usual_beats": [
+    3.76,
+    2.69
+   ]
+  },
+  "Stainless 114.3 x 2": {
+   "wave_m_s": 1153,
+   "models": [
+    {
+     "normal": {
+      "delivers_l_s": 0.762,
+      "eff": 0.71,
+      "beats_min": 90,
+      "peak_m": [
+       16.6,
+       19.9
+      ],
+      "hit_j": [
+       3.79,
+       4.01
+      ],
+      "open_j": 0.245,
+      "delivery_disc_m_s": 0.86,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap7": {
+      "delivers_l_s": 0.794,
+      "eff": 0.738,
+      "beats_min": 84,
+      "peak_m": [
+       28.9,
+       30.3
+      ],
+      "hit_j": [
+       2.51,
+       2.87
+      ],
+      "open_j": 0.248,
+      "delivery_disc_m_s": 0.87,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap5": {
+      "delivers_l_s": 0.945,
+      "eff": 0.655,
+      "beats_min": 71,
+      "peak_m": [
+       32.3,
+       33.6
+      ],
+      "hit_j": [
+       3.16,
+       3.54
+      ],
+      "open_j": 0.257,
+      "delivery_disc_m_s": 0.8,
+      "moving_kg": 0.393
+     }
+    },
+    {
+     "normal": {
+      "delivers_l_s": 0.84,
+      "eff": 0.725,
+      "beats_min": 84,
+      "peak_m": [
+       34.6,
+       36.5
+      ],
+      "hit_j": [
+       3.13,
+       3.81
+      ],
+      "open_j": 0.038,
+      "delivery_disc_m_s": 0.8,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap7": {
+      "delivers_l_s": 0.872,
+      "eff": 0.761,
+      "beats_min": 84,
+      "peak_m": [
+       36.4,
+       38.8
+      ],
+      "hit_j": [
+       0.91,
+       1.02
+      ],
+      "open_j": 0.031,
+      "delivery_disc_m_s": 0.93,
+      "moving_kg": 0.393
+     },
+     "all_at_once_gap5": {
+      "delivers_l_s": 0.996,
+      "eff": 0.669,
+      "beats_min": 71,
+      "peak_m": [
+       41.9,
+       44.1
+      ],
+      "hit_j": [
+       1.2,
+       1.42
+      ],
+      "open_j": 0.041,
+      "delivery_disc_m_s": 0.93,
+      "moving_kg": 0.393
+     }
+    }
+   ],
+   "swing_bar": [
+    3.59,
+    4.62
+   ],
+   "usual_swing_bar": [
+    1.92,
+    3.69
+   ],
+   "hoop_swing_mpa": [
+    10.08,
+    12.97
+   ],
+   "usual_hoop_mpa": [
+    5.4,
+    10.36
+   ],
+   "times_safe_10_years": null
+  }
+ },
+ "discs": {
+  "today, 75 mm, model 0": {
+   "delivers_l_s": 0.729,
+   "eff": 0.709,
+   "beats_min": 74,
+   "peak_m": [
+    17.6,
+    20.6
+   ],
+   "hit_j": [
+    3.52,
+    3.77
+   ],
+   "open_j": 0.242,
+   "delivery_disc_m_s": 0.95,
+   "moving_kg": 0.393,
+   "all_together_hit_j": [
+    2.09,
+    2.45
+   ],
+   "energy_per_seat_j_cm2": 0.29
+  },
+  "today, 75 mm, model 1": {
+   "delivers_l_s": 0.752,
+   "eff": 0.711,
+   "beats_min": 71,
+   "peak_m": [
+    28.9,
+    31.0
+   ],
+   "hit_j": [
+    2.21,
+    2.72
+   ],
+   "open_j": 0.034,
+   "delivery_disc_m_s": 0.98,
+   "moving_kg": 0.393,
+   "all_together_hit_j": [
+    0.71,
+    0.83
+   ],
+   "energy_per_seat_j_cm2": 0.209
+  },
+  "new, 80 mm, model 0": {
+   "delivers_l_s": 0.745,
+   "eff": 0.682,
+   "beats_min": 71,
+   "peak_m": [
+    16.3,
+    20.0
+   ],
+   "hit_j": [
+    3.99,
+    4.23
+   ],
+   "open_j": 0.25,
+   "delivery_disc_m_s": 0.9,
+   "moving_kg": 0.534,
+   "all_together_hit_j": [
+    2.48,
+    2.79
+   ],
+   "energy_per_seat_j_cm2": 0.222
+  },
+  "new, 80 mm, model 1": {
+   "delivers_l_s": 0.793,
+   "eff": 0.695,
+   "beats_min": 67,
+   "peak_m": [
+    29.4,
+    31.8
+   ],
+   "hit_j": [
+    2.61,
+    2.98
+   ],
+   "open_j": 0.041,
+   "delivery_disc_m_s": 0.76,
+   "moving_kg": 0.534,
+   "all_together_hit_j": [
+    0.75,
+    0.89
+   ],
+   "energy_per_seat_j_cm2": 0.156
+  },
+  "new, 85 mm, model 0": {
+   "delivers_l_s": 0.738,
+   "eff": 0.701,
+   "beats_min": 77,
+   "peak_m": [
+    16.5,
+    20.0
+   ],
+   "hit_j": [
+    4.39,
+    4.81
+   ],
+   "open_j": 0.297,
+   "delivery_disc_m_s": 0.9,
+   "moving_kg": 0.587,
+   "all_together_hit_j": [
+    2.71,
+    3.1
+   ],
+   "energy_per_seat_j_cm2": 0.188
+  },
+  "new, 85 mm, model 1": {
+   "delivers_l_s": 0.789,
+   "eff": 0.703,
+   "beats_min": 71,
+   "peak_m": [
+    30.0,
+    31.3
+   ],
+   "hit_j": [
+    2.55,
+    3.03
+   ],
+   "open_j": 0.038,
+   "delivery_disc_m_s": 0.78,
+   "moving_kg": 0.587,
+   "all_together_hit_j": [
+    0.77,
+    0.88
+   ],
+   "energy_per_seat_j_cm2": 0.118
+  }
+ },
+ "rubber_and_stem": [
+  {
+   "valve": "today",
+   "model": 0,
+   "energy_j": 3.77,
+   "order": "with, without water film",
+   "formula_force_n": 5078,
+   "force_on_rubber_n": [
+    4473,
+    4778
+   ],
+   "rubber_mpa": [
+    3.44,
+    3.67
+   ],
+   "squeeze_pct": [
+    23,
+    25
+   ],
+   "stem_force_n": [
+    1875,
+    2458
+   ],
+   "stem_mpa": [
+    51.2,
+    67.2
+   ],
+   "stem_limit_mpa": [
+    27.3,
+    15.0
+   ],
+   "stem_million_beats_design": [
+    0.76,
+    0.34
+   ],
+   "disc_mpa": [
+    25.7,
+    29.4
+   ],
+   "disc_limit_mpa": 26.5
+  },
+  {
+   "valve": "today",
+   "model": 1,
+   "energy_j": 2.72,
+   "order": "with, without water film",
+   "formula_force_n": 4313,
+   "force_on_rubber_n": [
+    3818,
+    4058
+   ],
+   "rubber_mpa": [
+    2.94,
+    3.12
+   ],
+   "squeeze_pct": [
+    20,
+    22
+   ],
+   "stem_force_n": [
+    1573,
+    2047
+   ],
+   "stem_mpa": [
+    43.0,
+    55.9
+   ],
+   "stem_limit_mpa": [
+    27.3,
+    15.0
+   ],
+   "stem_million_beats_design": [
+    1.28,
+    0.58
+   ],
+   "disc_mpa": [
+    21.8,
+    24.8
+   ],
+   "disc_limit_mpa": 26.5
+  },
+  {
+   "valve": "new",
+   "model": 0,
+   "energy_j": 4.23,
+   "order": "with, without water film",
+   "formula_force_n": 4447,
+   "force_on_rubber_n": [
+    3676,
+    4491
+   ],
+   "rubber_mpa": [
+    1.93,
+    2.35
+   ],
+   "squeeze_pct": [
+    15,
+    18
+   ],
+   "stem_force_n": [
+    1540,
+    1726
+   ],
+   "stem_mpa": [
+    17.9,
+    20.0
+   ],
+   "stem_limit_mpa": [
+    27.3,
+    15.0
+   ],
+   "stem_million_beats_design": [
+    "endless if all hits are alike",
+    "endless if all hits are alike"
+   ],
+   "disc_mpa": [
+    14.7,
+    17.5
+   ],
+   "disc_limit_mpa": 26.5
+  },
+  {
+   "valve": "new",
+   "model": 1,
+   "energy_j": 2.98,
+   "order": "with, without water film",
+   "formula_force_n": 3732,
+   "force_on_rubber_n": [
+    3135,
+    3805
+   ],
+   "rubber_mpa": [
+    1.64,
+    1.99
+   ],
+   "squeeze_pct": [
+    13,
+    15
+   ],
+   "stem_force_n": [
+    1330,
+    1429
+   ],
+   "stem_mpa": [
+    15.4,
+    16.6
+   ],
+   "stem_limit_mpa": [
+    27.3,
+    15.0
+   ],
+   "stem_million_beats_design": [
+    "endless if all hits are alike",
+    "endless if all hits are alike"
+   ],
+   "disc_mpa": [
+    12.6,
+    14.7
+   ],
+   "disc_limit_mpa": 26.5
+  }
+ ],
+ "stem_if_stiffness_is_wrong_mpa": {
+  "today": [
+   30.4,
+   85.0
+  ],
+  "new": [
+   11.4,
+   29.6
+  ],
+  "today, by energy of the hit": {
+   "0.3 J": [
+    17.6,
+    17.8
+   ],
+   "0.75 J": [
+    23.7,
+    28.0
+   ],
+   "1.0 J": [
+    26.6,
+    32.6
+   ],
+   "1.5 J": [
+    31.9,
+    40.4
+   ]
+  }
+ },
+ "cage_and_opening": {
+  "limit_printed_mpa": 4.0,
+  "limit_note": "Printed ASA broke at 8 MPa after 1 million bends. Halved for 43 million: ESTIMATE",
+  "cases": [
+   {
+    "new": false,
+    "model": 0,
+    "energy_j": 0.242,
+    "force_n": 1016,
+    "cage_mpa": 14.4,
+    "stem_mpa": 17.2
+   },
+   {
+    "new": false,
+    "model": 1,
+    "energy_j": 0.034,
+    "force_n": 381,
+    "cage_mpa": 5.4,
+    "stem_mpa": 6.4
+   },
+   {
+    "new": true,
+    "model": 0,
+    "energy_j": 0.25,
+    "force_n": 620,
+    "cage_mpa": 2.87,
+    "stem_mpa": 5.2
+   },
+   {
+    "new": true,
+    "model": 1,
+    "energy_j": 0.041,
+    "force_n": 251,
+    "cage_mpa": 1.16,
+    "stem_mpa": 2.1
+   }
+  ]
+ },
+ "hand_check": {
+  "rubber_n_per_mm": 3420,
+  "force_at_4_2_j_n": 5360,
+  "force_at_0_3_j_n": 1432
+ },
+ "delivery_valve": {
+  "hit_m_s": 0.98,
+  "energy_j": 0.15,
+  "stem_today_mpa": [
+   16.9,
+   15.7
+  ],
+  "stem_new_mpa": [
+   7.4,
+   7.0
+  ]
+ },
+ "guide": {
+  "force_on_the_guide_per_n": {
+   "one": 6.6,
+   "two": 3.0
+  },
+  "way_km_a_year": 1277,
+  "wear_mm_a_year": {
+   "today_one_bush": 0.08,
+   "new_two_bushes": 0.03
+  },
+  "note": "2 N at the disc and the wear constant 1e-6 mm³/Nm are ESTIMATES, clean water"
+ },
+ "lid": {
+  "PVC-U 110 x 4.2, PN 10 (today), gap7": {
+   "peak_bar": [
+    2.34,
+    2.67
+   ],
+   "lid_times_safe": [
+    1.85,
+    1.63
+   ],
+   "rod_m16_times_safe": [
+    2.01,
+    1.77
+   ]
+  },
+  "PVC-U 110 x 4.2, PN 10 (today), gap5": {
+   "peak_bar": [
+    2.53,
+    2.97
+   ],
+   "lid_times_safe": [
+    1.72,
+    1.46
+   ],
+   "rod_m16_times_safe": [
+    1.86,
+    1.59
+   ]
+  },
+  "PVC-U 110 x 6.6, PN 16, gap7": {
+   "peak_bar": [
+    2.74,
+    3.15
+   ],
+   "lid_times_safe": [
+    1.59,
+    1.38
+   ],
+   "rod_m16_times_safe": [
+    1.72,
+    1.5
+   ]
+  },
+  "PVC-U 110 x 6.6, PN 16, gap5": {
+   "peak_bar": [
+    2.92,
+    3.65
+   ],
+   "lid_times_safe": [
+    1.49,
+    1.19
+   ],
+   "rod_m16_times_safe": [
+    1.61,
+    1.29
+   ]
+  },
+  "PE100 110 x 6.6, PN 10, gap7": {
+   "peak_bar": [
+    2.11,
+    2.17
+   ],
+   "lid_times_safe": [
+    2.06,
+    2.01
+   ],
+   "rod_m16_times_safe": [
+    2.23,
+    2.17
+   ]
+  },
+  "PE100 110 x 6.6, PN 10, gap5": {
+   "peak_bar": [
+    2.28,
+    2.5
+   ],
+   "lid_times_safe": [
+    1.91,
+    1.74
+   ],
+   "rod_m16_times_safe": [
+    2.07,
+    1.88
+   ]
+  }
+ },
+ "bare_steel_lid_years": {
+  "20 MPa": 11.3,
+  "30 MPa": 3.4
+ },
+ "ring_test": {
+  "squeeze_mm": 0.47,
+  "stress_mpa": 3.96,
+  "force_n": 70,
+  "cut_mm": 1.0,
+  "k_test": 0.249,
+  "k_in_service_0_3_mm_flaw": 0.123,
+  "faster": 9.9,
+  "beats_a_day_million": 2.02
+ },
+ "money_eur": {
+  "today": 109.51,
+  "pn16_pieces": 125.11,
+  "pn16_one_length": 115.88,
+  "pe_pn10": 257.54,
+  "extra": {
+   "pipe PN 16 in pieces": 15.6,
+   "rubber NR/SBR with fabric, 1 m²": 27.0,
+   "tube 12 x 1.5, 1 m (ESTIMATE)": 6.0,
+   "8 bushes 12/14 x 20 instead of 4 (ESTIMATE)": 8.0,
+   "4 discs POM 80 x 12 (ESTIMATE)": 4.0,
+   "longer screws, lock nuts (ESTIMATE)": 6.0,
+   "epoxy 2 x 0.55 kg instead of zinc paint": 40.0,
+   "blasting of the plates (ESTIMATE)": 25.0
+  },
+  "extra_together": 132
+ }
+}

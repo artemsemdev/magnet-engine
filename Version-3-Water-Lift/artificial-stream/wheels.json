@@ -1,0 +1,73 @@
+{
+ "evidence": "[CALC], nothing was built",
+ "start_l": 100,
+ "parts": {
+  "real parts": {
+   "ram": 0.6933811542223672,
+   "wheel": 0.65,
+   "slow_wheel": 0.7,
+   "waste_wheel": 0.4,
+   "pump": 0.6,
+   "belt": 0.95,
+   "pipe": 0.95
+  },
+  "very good industrial parts": {
+   "ram": 0.8,
+   "wheel": 0.9,
+   "slow_wheel": 0.9,
+   "waste_wheel": 0.9,
+   "pump": 0.88,
+   "belt": 0.98,
+   "pipe": 0.99
+  },
+  "perfect, no losses at all": {
+   "ram": 1.0,
+   "wheel": 1.0,
+   "slow_wheel": 1.0,
+   "waste_wheel": 1.0,
+   "pump": 1.0,
+   "belt": 1.0,
+   "pipe": 1.0
+  }
+ },
+ "liters_back_after_one_round": [
+  {
+   "way": "Rams only, lifted water runs back into the pond",
+   "real parts": 28.3,
+   "very good industrial parts": 32.7,
+   "perfect, no losses at all": 40.8
+  },
+  {
+   "way": "No ram: wheel at 4 m drives a pump",
+   "real parts": 36.0,
+   "very good industrial parts": 76.1,
+   "perfect, no losses at all": 100.0
+  },
+  {
+   "way": "Rams, wheel at the bottom drives a pump",
+   "real parts": 23.2,
+   "very good industrial parts": 60.9,
+   "perfect, no losses at all": 100.0
+  },
+  {
+   "way": "Rams, wheel at the pond drives a pump",
+   "real parts": 42.0,
+   "very good industrial parts": 68.7,
+   "perfect, no losses at all": 100.0
+  },
+  {
+   "way": "The same with 5 wheels one below the other",
+   "real parts": 42.0,
+   "very good industrial parts": 68.7,
+   "perfect, no losses at all": 100.0
+  },
+  {
+   "way": "The same with a wheel under the waste valves",
+   "real parts": 43.3,
+   "very good industrial parts": 73.3,
+   "perfect, no losses at all": 100.0
+  }
+ ],
+ "most": 100.0,
+ "needed": "more than 100, and that only to keep it running. The battery has got nothing yet"
+}

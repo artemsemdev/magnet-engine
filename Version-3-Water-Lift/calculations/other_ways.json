@@ -1,0 +1,131 @@
+{
+ "wh_per_m3": 30.0,
+ "ways": [
+  {
+   "key": "rain",
+   "name": "Rain from a roof of 100 m2, gutter 6 m high",
+   "electric_w": 0.05586007546059813,
+   "kwh_a": 0.48966942148760323,
+   "unit": "roof",
+   "for_100_w": "1,790 roofs",
+   "why": "71 m3 a year"
+  },
+  {
+   "key": "tap",
+   "name": "Pressure of the drinking water pipe, 4 people",
+   "electric_w": 0.9565350474441382,
+   "kwh_a": 8.384986225895316,
+   "unit": "house",
+   "for_100_w": "105 houses",
+   "why": "183 m3 a year at 4 bar; the city's pumps pay for it"
+  },
+  {
+   "key": "waste",
+   "name": "Waste water of 4 people falling 5 m",
+   "electric_w": 0.11478420569329659,
+   "kwh_a": 1.0061983471074378,
+   "unit": "house",
+   "for_100_w": "871 houses",
+   "why": "the city's pumps lifted it"
+  },
+  {
+   "key": "people",
+   "name": "A person of 75 kg climbs 11 m twenty times a day and rides down",
+   "electric_w": 0.789141414141414,
+   "kwh_a": 6.917613636363635,
+   "unit": "person",
+   "for_100_w": "127 people",
+   "why": "20 climbs a day"
+  },
+  {
+   "key": "day_night",
+   "name": "Engine between day and night, 1 m3 of water as heat store, 8 K swing",
+   "electric_w": 0.2267559014951389,
+   "kwh_a": 1.9877422325063876,
+   "unit": "m3",
+   "for_100_w": "441 m3",
+   "why": "10 % of the Carnot limit, ESTIMATE"
+  },
+  {
+   "key": "barometer",
+   "name": "Changes of the air pressure, 10 m3 bellows, 10 hPa in 2 days",
+   "electric_w": 0.00012188265130531831,
+   "kwh_a": 0.0010684233213424203,
+   "unit": "bellows",
+   "for_100_w": "820,461 bellows",
+   "why": "half of pressure change x volume change"
+  },
+  {
+   "key": "chimney",
+   "name": "Solar chimney 12 m high, 100 m2 of glass",
+   "electric_w": 1.0565581907141692,
+   "kwh_a": 9.261789099800408,
+   "unit": "chimney",
+   "for_100_w": "9,465 m2 of glass",
+   "why": "a chimney turns only g x height / (heat capacity x temperature) = 0.04 % into motion"
+  },
+  {
+   "key": "convection",
+   "name": "Warm water rises, cold water sinks, 10 m2 of solar collector",
+   "electric_w": 0.002725205832071291,
+   "kwh_a": 0.023889154323936936,
+   "unit": "collector",
+   "for_100_w": "366,945 m2",
+   "why": "only 10 millionths of the heat become motion"
+  },
+  {
+   "key": "hydrogen",
+   "name": "Split water below, let the gas rise, burn it to water in a fuel cell at 11 m",
+   "electric_w": 0.0,
+   "kwh_a": 0.0,
+   "unit": "-",
+   "for_100_w": "never",
+   "why": "needs 20 MJ per kg of water, the fall gives 108 J; the detour loses about 65 % of the electricity"
+  },
+  {
+   "key": "air_water",
+   "name": "Water caught from the air at 11 m, 100 m2 of nets or absorbing gel",
+   "electric_w": 0.1578282828282828,
+   "kwh_a": 1.383522727272727,
+   "unit": "100 m2",
+   "for_100_w": "63,360 m2",
+   "why": "3 L per m2 and day, good value, ESTIMATE"
+  },
+  {
+   "key": "tree",
+   "name": "Wicks or an artificial tree, 100 m2, water evaporates at the top",
+   "electric_w": 0.1847745750184774,
+   "kwh_a": 1.6197339246119729,
+   "unit": "100 m2",
+   "for_100_w": "54,120 m2",
+   "why": "100 W/m2 of heat for evaporation, ESTIMATE; the water leaves as vapor and has to be caught again"
+  },
+  {
+   "key": "own",
+   "name": "The generator drives its own pump",
+   "electric_w": 0.0,
+   "kwh_a": 0.0,
+   "unit": "-",
+   "for_100_w": "never",
+   "why": "each round gives back 20 % of the energy, see loop_sim.py"
+  },
+  {
+   "key": "capillary_loop",
+   "name": "Wick or thin tubes lift the water, it drips from the top",
+   "electric_w": 0.0,
+   "kwh_a": 0.0,
+   "unit": "-",
+   "for_100_w": "never",
+   "why": "the force that lifts the water also holds it at the top; no drop falls"
+  },
+  {
+   "key": "siphon",
+   "name": "Siphon, heron's fountain, float wheel, gravity wheel, magnets",
+   "electric_w": 0.0,
+   "kwh_a": 0.0,
+   "unit": "-",
+   "for_100_w": "never",
+   "why": "a closed path in a gravity or magnet field gives zero in every full round"
+  }
+ ]
+}

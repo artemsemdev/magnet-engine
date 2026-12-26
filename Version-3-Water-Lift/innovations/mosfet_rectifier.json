@@ -1,0 +1,1212 @@
+{
+ "evidence": "[SIM], parts from data sheets, no physical test",
+ "parts": {
+  "model": {
+   "v0": 0.85,
+   "r": 0.0001,
+   "name": "Silicon bridge as in the generator model, 0.85 V"
+  },
+  "silicon": {
+   "v0": 0.82,
+   "r": 0.019,
+   "name": "Silicon bridge VS-36MT160, data sheet curve"
+  },
+  "cheap": {
+   "v0": 0.545,
+   "r": 0.011,
+   "name": "Schottky MBR20L100CT, both halves in parallel"
+  },
+  "schottky": {
+   "v0": 0.31,
+   "r": 0.016,
+   "name": "Schottky V60100C, both halves in parallel"
+  },
+  "lt4320": {
+   "v0": 0.58,
+   "r": 0.01,
+   "ron": 0.005,
+   "reg": 0.04,
+   "ton_t": 9.4e-05,
+   "toff_t": 1.2e-05,
+   "ton_b": 1.6e-05,
+   "toff_b": 1.2e-05,
+   "logic": 1,
+   "ctrl_a": 0.0033,
+   "name": "MOSFETs IRFB4110, three LT4320-1"
+  },
+  "lt4322": {
+   "v0": 0.58,
+   "r": 0.01,
+   "ron": 0.005,
+   "reg": 0.025,
+   "ton_t": 9.4e-05,
+   "toff_t": 2e-06,
+   "ton_b": 9.4e-05,
+   "toff_b": 2e-06,
+   "logic": 3,
+   "ctrl_a": 0.009,
+   "name": "MOSFETs IRFB4110, six LT4322"
+  },
+  "gates_off": {
+   "v0": 0.58,
+   "r": 0.01,
+   "name": "MOSFETs with a dead controller, body diodes only"
+  }
+ },
+ "checks": {
+  "against_rectifier_map": [
+   {
+    "rpm": 822,
+    "volts": 19.644,
+    "amps_here": 1.4135,
+    "amps_map": 1.4211,
+    "dev_pct": -0.53218,
+    "rms_dev_pct": -0.33316
+   },
+   {
+    "rpm": 851,
+    "volts": 19.909,
+    "amps_here": 2.7441,
+    "amps_map": 2.7498,
+    "dev_pct": -0.20563,
+    "rms_dev_pct": -0.45867
+   },
+   {
+    "rpm": 865,
+    "volts": 19.761,
+    "amps_here": 4.724,
+    "amps_map": 4.7318,
+    "dev_pct": -0.16662,
+    "rms_dev_pct": -0.28467
+   },
+   {
+    "rpm": 865,
+    "volts": 16.0,
+    "amps_here": 20.851,
+    "amps_map": 20.873,
+    "dev_pct": -0.10322,
+    "rms_dev_pct": -0.11465
+   },
+   {
+    "rpm": 1200,
+    "volts": 24.0,
+    "amps_here": 22.11,
+    "amps_map": 22.117,
+    "dev_pct": -0.033571,
+    "rms_dev_pct": -0.032492
+   }
+  ],
+  "ideal_bridge_mean_volts": {
+   "simulated": 16.54,
+   "formula": 16.54
+  },
+  "demo_board_5V_25A": {
+   "here": [
+    {
+     "hertz": 60,
+     "source_uH": 5.0,
+     "arm_mohm": 3.3,
+     "efficiency": 97.066,
+     "diode_drop_that_gives_84": 0.92868
+    },
+    {
+     "hertz": 60,
+     "source_uH": 1.0,
+     "arm_mohm": 3.3,
+     "efficiency": 97.092,
+     "diode_drop_that_gives_84": 0.93117
+    },
+    {
+     "hertz": 60,
+     "source_uH": 20.0,
+     "arm_mohm": 3.3,
+     "efficiency": 97.039,
+     "diode_drop_that_gives_84": 0.9186
+    },
+    {
+     "hertz": 400,
+     "source_uH": 5.0,
+     "arm_mohm": 3.3,
+     "efficiency": 96.902,
+     "diode_drop_that_gives_84": 0.90745
+    },
+    {
+     "hertz": 400,
+     "source_uH": 1.0,
+     "arm_mohm": 3.3,
+     "efficiency": 97.149,
+     "diode_drop_that_gives_84": 0.92589
+    },
+    {
+     "hertz": 60,
+     "source_uH": 5.0,
+     "arm_mohm": 4.3,
+     "efficiency": 96.692,
+     "diode_drop_that_gives_84": 0.92871
+    }
+   ],
+   "published": {
+    "mosfet": 97.0,
+    "diodes": 84.0
+   }
+  },
+  "time_step_three_times_finer": {
+   "dc_change_w": 0.054911,
+   "loss_change_w": 0.0010727
+  },
+  "data_sheet_24Vac_10A_W": {
+   "here": {
+    "source 0.05 ohm": 2.055,
+    "source 0.15 ohm": 1.6256
+   },
+   "published": 1.6
+  }
+ },
+ "same_water_same_speed": [
+  {
+   "part": "model",
+   "water_for_w": 40,
+   "rpm": 822,
+   "shaft_w": 47.528,
+   "dc_w": 40.024,
+   "volts": 19.626,
+   "amps": 2.0393,
+   "loss_w": 3.4682,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 1.1676,
+   "coil_c": 34.078,
+   "drop_per_arm_v": 0.85033,
+   "balance_error_w": 2.9862e-11
+  },
+  {
+   "part": "model",
+   "water_for_w": 70,
+   "rpm": 851,
+   "shaft_w": 81.966,
+   "dc_w": 69.885,
+   "volts": 19.909,
+   "amps": 3.5102,
+   "loss_w": 5.9705,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 2.8861,
+   "coil_c": 39.005,
+   "drop_per_arm_v": 0.85044,
+   "balance_error_w": 8.8635e-11
+  },
+  {
+   "part": "model",
+   "water_for_w": 100,
+   "rpm": 865,
+   "shaft_w": 117.43,
+   "dc_w": 99.981,
+   "volts": 19.759,
+   "amps": 5.06,
+   "loss_w": 8.6078,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 5.6497,
+   "coil_c": 46.536,
+   "drop_per_arm_v": 0.85057,
+   "balance_error_w": -7.7268e-11
+  },
+  {
+   "part": "silicon",
+   "water_for_w": 40,
+   "rpm": 822,
+   "shaft_w": 47.528,
+   "dc_w": 39.897,
+   "volts": 19.611,
+   "amps": 2.0344,
+   "loss_w": 3.5659,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 1.1497,
+   "coil_c": 34.029,
+   "drop_per_arm_v": 0.87639,
+   "balance_error_w": 2.3569e-13
+  },
+  {
+   "part": "silicon",
+   "water_for_w": 70,
+   "rpm": 851,
+   "shaft_w": 81.966,
+   "dc_w": 69.614,
+   "volts": 19.846,
+   "amps": 3.5076,
+   "loss_w": 6.3122,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 2.8567,
+   "coil_c": 38.926,
+   "drop_per_arm_v": 0.89978,
+   "balance_error_w": 2.9538e-12
+  },
+  {
+   "part": "silicon",
+   "water_for_w": 100,
+   "rpm": 865,
+   "shaft_w": 117.43,
+   "dc_w": 99.323,
+   "volts": 19.644,
+   "amps": 5.0562,
+   "loss_w": 9.361,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 5.6057,
+   "coil_c": 46.418,
+   "drop_per_arm_v": 0.9257,
+   "balance_error_w": 2.8584e-12
+  },
+  {
+   "part": "cheap",
+   "water_for_w": 40,
+   "rpm": 822,
+   "shaft_w": 47.528,
+   "dc_w": 41.111,
+   "volts": 20.193,
+   "amps": 2.0359,
+   "loss_w": 2.3528,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 1.1567,
+   "coil_c": 34.048,
+   "drop_per_arm_v": 0.57782,
+   "balance_error_w": 4.1553e-13
+  },
+  {
+   "part": "cheap",
+   "water_for_w": 70,
+   "rpm": 851,
+   "shaft_w": 81.966,
+   "dc_w": 71.754,
+   "volts": 20.448,
+   "amps": 3.509,
+   "loss_w": 4.1503,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 2.8696,
+   "coil_c": 38.96,
+   "drop_per_arm_v": 0.59137,
+   "balance_error_w": 4.0912e-13
+  },
+  {
+   "part": "cheap",
+   "water_for_w": 100,
+   "rpm": 865,
+   "shaft_w": 117.43,
+   "dc_w": 102.53,
+   "volts": 20.268,
+   "amps": 5.0587,
+   "loss_w": 6.135,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 5.6264,
+   "coil_c": 46.474,
+   "drop_per_arm_v": 0.60638,
+   "balance_error_w": 3.47e-12
+  },
+  {
+   "part": "schottky",
+   "water_for_w": 40,
+   "rpm": 822,
+   "shaft_w": 47.528,
+   "dc_w": 42.002,
+   "volts": 20.643,
+   "amps": 2.0347,
+   "loss_w": 1.455,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 1.152,
+   "coil_c": 34.036,
+   "drop_per_arm_v": 0.35756,
+   "balance_error_w": -1.0182e-13
+  },
+  {
+   "part": "schottky",
+   "water_for_w": 70,
+   "rpm": 851,
+   "shaft_w": 81.966,
+   "dc_w": 73.299,
+   "volts": 20.885,
+   "amps": 3.5096,
+   "loss_w": 2.6483,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 2.8636,
+   "coil_c": 38.944,
+   "drop_per_arm_v": 0.3773,
+   "balance_error_w": 1.3378e-12
+  },
+  {
+   "part": "schottky",
+   "water_for_w": 100,
+   "rpm": 865,
+   "shaft_w": 117.43,
+   "dc_w": 104.66,
+   "volts": 20.691,
+   "amps": 5.0583,
+   "loss_w": 4.0378,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 5.616,
+   "coil_c": 46.446,
+   "drop_per_arm_v": 0.39912,
+   "balance_error_w": 2.7279e-12
+  },
+  {
+   "part": "lt4320",
+   "water_for_w": 40,
+   "rpm": 822,
+   "shaft_w": 47.528,
+   "dc_w": 43.186,
+   "volts": 21.238,
+   "amps": 2.0367,
+   "loss_w": 0.24598,
+   "body_diode_w": 0.063482,
+   "controller_w": 0.070087,
+   "reverse_mA": 0.35807,
+   "copper_w": 1.1963,
+   "coil_c": 34.156,
+   "drop_per_arm_v": 0.060387,
+   "balance_error_w": -7.135e-11
+  },
+  {
+   "part": "lt4320",
+   "water_for_w": 70,
+   "rpm": 851,
+   "shaft_w": 81.966,
+   "dc_w": 75.369,
+   "volts": 21.473,
+   "amps": 3.5132,
+   "loss_w": 0.46474,
+   "body_diode_w": 0.17971,
+   "controller_w": 0.070861,
+   "reverse_mA": 0.76513,
+   "copper_w": 2.9954,
+   "coil_c": 39.299,
+   "drop_per_arm_v": 0.066142,
+   "balance_error_w": -8.0342e-11
+  },
+  {
+   "part": "lt4320",
+   "water_for_w": 100,
+   "rpm": 865,
+   "shaft_w": 117.43,
+   "dc_w": 107.76,
+   "volts": 21.295,
+   "amps": 5.0633,
+   "loss_w": 0.75244,
+   "body_diode_w": 0.34411,
+   "controller_w": 0.070275,
+   "reverse_mA": 1.0451,
+   "copper_w": 5.8062,
+   "coil_c": 46.955,
+   "drop_per_arm_v": 0.074303,
+   "balance_error_w": 2.5023e-10
+  },
+  {
+   "part": "lt4322",
+   "water_for_w": 40,
+   "rpm": 822,
+   "shaft_w": 47.528,
+   "dc_w": 43.116,
+   "volts": 21.25,
+   "amps": 2.038,
+   "loss_w": 0.2944,
+   "body_diode_w": 4.277e-06,
+   "controller_w": 0.19125,
+   "reverse_mA": 0.05618,
+   "copper_w": 1.1826,
+   "coil_c": 34.119,
+   "drop_per_arm_v": 0.072229,
+   "balance_error_w": -2.3335e-11
+  },
+  {
+   "part": "lt4322",
+   "water_for_w": 70,
+   "rpm": 851,
+   "shaft_w": 81.966,
+   "dc_w": 75.48,
+   "volts": 21.525,
+   "amps": 3.5157,
+   "loss_w": 0.37782,
+   "body_diode_w": 0.00078047,
+   "controller_w": 0.19372,
+   "reverse_mA": 0.055498,
+   "copper_w": 2.9336,
+   "coil_c": 39.132,
+   "drop_per_arm_v": 0.053733,
+   "balance_error_w": 7.2835e-11
+  },
+  {
+   "part": "lt4322",
+   "water_for_w": 100,
+   "rpm": 865,
+   "shaft_w": 117.43,
+   "dc_w": 108.13,
+   "volts": 21.367,
+   "amps": 5.0696,
+   "loss_w": 0.50283,
+   "body_diode_w": 0.0009742,
+   "controller_w": 0.1923,
+   "reverse_mA": 0.027059,
+   "copper_w": 5.7168,
+   "coil_c": 46.716,
+   "drop_per_arm_v": 0.049593,
+   "balance_error_w": 1.8509e-10
+  },
+  {
+   "part": "gates_off",
+   "water_for_w": 40,
+   "rpm": 822,
+   "shaft_w": 47.528,
+   "dc_w": 40.986,
+   "volts": 20.127,
+   "amps": 2.0364,
+   "loss_w": 2.4838,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 1.1578,
+   "coil_c": 34.051,
+   "drop_per_arm_v": 0.60986,
+   "balance_error_w": 4.5494e-13
+  },
+  {
+   "part": "gates_off",
+   "water_for_w": 70,
+   "rpm": 851,
+   "shaft_w": 81.966,
+   "dc_w": 71.531,
+   "volts": 20.385,
+   "amps": 3.509,
+   "loss_w": 4.3665,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 2.871,
+   "coil_c": 38.964,
+   "drop_per_arm_v": 0.62218,
+   "balance_error_w": 2.6611e-12
+  },
+  {
+   "part": "gates_off",
+   "water_for_w": 100,
+   "rpm": 865,
+   "shaft_w": 117.43,
+   "dc_w": 102.22,
+   "volts": 20.207,
+   "amps": 5.0588,
+   "loss_w": 6.433,
+   "body_diode_w": 0.0,
+   "controller_w": 0.0,
+   "reverse_mA": -0.0,
+   "copper_w": 5.6284,
+   "coil_c": 46.479,
+   "drop_per_arm_v": 0.63582,
+   "balance_error_w": 8.5552e-12
+  }
+ ],
+ "loss_per_year_kwh": {
+  "model": {
+   "40": 24.713,
+   "70": 42.544,
+   "100": 61.337
+  },
+  "cheap": {
+   "40": 16.765,
+   "70": 29.574,
+   "100": 43.716
+  },
+  "schottky": {
+   "40": 10.368,
+   "70": 18.871,
+   "100": 28.772
+  },
+  "lt4320": {
+   "40": 1.7528,
+   "70": 3.3116,
+   "100": 5.3617
+  },
+  "lt4322": {
+   "40": 2.0978,
+   "70": 2.6922,
+   "100": 3.583
+  }
+ },
+ "hours_share_running": 0.81288,
+ "best_speed": {
+  "model": {
+   "rpm": 922,
+   "volts": 21.0,
+   "amps": 4.8,
+   "dc_w": 100.1,
+   "shaft_w": 116.9,
+   "coil_c": 56
+  },
+  "cheap": {
+   "rpm": 907,
+   "volts": 21.1,
+   "amps": 4.9,
+   "dc_w": 102.4,
+   "shaft_w": 117.2,
+   "coil_c": 56
+  },
+  "schottky": {
+   "rpm": 892,
+   "volts": 21.1,
+   "amps": 5.0,
+   "dc_w": 104.4,
+   "shaft_w": 117.3,
+   "coil_c": 57
+  },
+  "lt4320": {
+   "rpm": 892,
+   "volts": 21.7,
+   "amps": 5.0,
+   "dc_w": 107.6,
+   "shaft_w": 117.3,
+   "coil_c": 57
+  }
+ },
+ "windings": [
+  {
+   "turns": 18,
+   "worst_open_v": 39.569,
+   "model": [
+    97.2,
+    15.3,
+    56
+   ],
+   "cheap": [
+    100.3,
+    15.8,
+    56
+   ],
+   "schottky": [
+    103.0,
+    15.9,
+    57
+   ],
+   "lt4320": [
+    107.2,
+    16.2,
+    57
+   ]
+  },
+  {
+   "turns": 20,
+   "worst_open_v": 43.966,
+   "model": [
+    98.4,
+    17.2,
+    56
+   ],
+   "cheap": [
+    101.2,
+    17.4,
+    56
+   ],
+   "schottky": [
+    103.6,
+    17.8,
+    56
+   ],
+   "lt4320": [
+    107.5,
+    18.1,
+    57
+   ]
+  },
+  {
+   "turns": 22,
+   "worst_open_v": 48.362,
+   "model": [
+    98.9,
+    19.0,
+    57
+   ],
+   "cheap": [
+    101.4,
+    19.1,
+    58
+   ],
+   "schottky": [
+    103.6,
+    19.5,
+    58
+   ],
+   "lt4320": [
+    107.0,
+    19.8,
+    58
+   ]
+  },
+  {
+   "turns": 24,
+   "worst_open_v": 52.759,
+   "model": [
+    100.1,
+    21.0,
+    56
+   ],
+   "cheap": [
+    102.4,
+    21.1,
+    56
+   ],
+   "schottky": [
+    104.4,
+    21.1,
+    57
+   ],
+   "lt4320": [
+    107.6,
+    21.7,
+    57
+   ]
+  },
+  {
+   "turns": 25,
+   "worst_open_v": 54.957,
+   "model": [
+    100.0,
+    21.9,
+    57
+   ],
+   "cheap": [
+    102.3,
+    21.9,
+    57
+   ],
+   "schottky": [
+    104.2,
+    22.3,
+    57
+   ],
+   "lt4320": [
+    107.3,
+    22.6,
+    58
+   ]
+  }
+ ],
+ "water_for_100_w": [
+  {
+   "part": "model",
+   "shaft_w": 117.44,
+   "amps": 5.0609,
+   "coil_35c": 57.6,
+   "1.5 m, wheel 0.396": 26.299,
+   "1.5 m, wheel 0.5": 20.829,
+   "2.0 m, wheel 0.396": 18.942,
+   "2.0 m, wheel 0.5": 15.002,
+   "3.0 m, wheel 0.396": 12.146,
+   "3.0 m, wheel 0.5": 9.6195,
+   "4.0 m, wheel 0.396": 8.9388,
+   "4.0 m, wheel 0.5": 7.0795
+  },
+  {
+   "part": "cheap",
+   "shaft_w": 114.53,
+   "amps": 4.9274,
+   "coil_35c": 56.781,
+   "1.5 m, wheel 0.396": 25.647,
+   "1.5 m, wheel 0.5": 20.312,
+   "2.0 m, wheel 0.396": 18.472,
+   "2.0 m, wheel 0.5": 14.63,
+   "3.0 m, wheel 0.396": 11.844,
+   "3.0 m, wheel 0.5": 9.3808,
+   "4.0 m, wheel 0.396": 8.717,
+   "4.0 m, wheel 0.5": 6.9039
+  },
+  {
+   "part": "schottky",
+   "shaft_w": 112.18,
+   "amps": 4.8202,
+   "coil_35c": 56.14,
+   "1.5 m, wheel 0.396": 25.121,
+   "1.5 m, wheel 0.5": 19.896,
+   "2.0 m, wheel 0.396": 18.093,
+   "2.0 m, wheel 0.5": 14.33,
+   "3.0 m, wheel 0.396": 11.602,
+   "3.0 m, wheel 0.5": 9.1886,
+   "4.0 m, wheel 0.396": 8.5383,
+   "4.0 m, wheel 0.5": 6.7624
+  },
+  {
+   "part": "lt4320",
+   "shaft_w": 108.71,
+   "amps": 4.6621,
+   "coil_35c": 55.225,
+   "1.5 m, wheel 0.396": 24.344,
+   "1.5 m, wheel 0.5": 19.281,
+   "2.0 m, wheel 0.396": 17.534,
+   "2.0 m, wheel 0.5": 13.887,
+   "3.0 m, wheel 0.396": 11.243,
+   "3.0 m, wheel 0.5": 8.9044,
+   "4.0 m, wheel 0.396": 8.2743,
+   "4.0 m, wheel 0.5": 6.5533
+  }
+ ],
+ "faults": {
+  "no fault, LT4320-1": {
+   "peak_phase_amps": 8.9355,
+   "highest_v": 21.476,
+   "end_rpm": 865.48,
+   "end_bus_v": 21.274,
+   "end_dc_w": 107.72,
+   "end_copper_w": 5.9833,
+   "end_arms_w": 0.65264,
+   "coil_c_if_nobody_stops_the_water": 56.946
+  },
+  "one MOSFET shorted": {
+   "peak_phase_amps": 117.24,
+   "highest_v": 21.606,
+   "end_rpm": 162.63,
+   "end_bus_v": 2.0821,
+   "end_dc_w": 3.6443,
+   "end_copper_w": 30.753,
+   "end_arms_w": 8.6278,
+   "coil_c_if_nobody_stops_the_water": 172.08
+  },
+  "one diode shorted, silicon bridge": {
+   "peak_phase_amps": 105.7,
+   "highest_v": 20.244,
+   "end_rpm": 177.48,
+   "end_bus_v": 2.0891,
+   "end_dc_w": 3.7581,
+   "end_copper_w": 30.146,
+   "end_arms_w": 12.295,
+   "coil_c_if_nobody_stops_the_water": 165.5
+  },
+  "one diode shorted, Schottky bridge": {
+   "peak_phase_amps": 109.42,
+   "highest_v": 20.805,
+   "end_rpm": 175.34,
+   "end_bus_v": 2.2246,
+   "end_dc_w": 4.0835,
+   "end_copper_w": 29.513,
+   "end_arms_w": 6.3656,
+   "coil_c_if_nobody_stops_the_water": 163.32
+  },
+  "wrong wiring: one high phase keeps the bottom MOSFETs on": {
+   "peak_phase_amps": 81.684,
+   "highest_v": 39.977,
+   "end_rpm": 315.58,
+   "end_bus_v": 7.9074,
+   "end_dc_w": 37.522,
+   "end_copper_w": 25.341,
+   "end_arms_w": 6.518,
+   "coil_c_if_nobody_stops_the_water": 126.91
+  }
+ },
+ "sensitivity_mosfet": {
+  "as calculated": {
+   "loss_w": 0.75244,
+   "body_diode_w": 0.34411,
+   "dc_w": 107.76
+  },
+  "MOSFET 10 mOhm": {
+   "loss_w": 0.97923,
+   "body_diode_w": 0.34373,
+   "dc_w": 107.56
+  },
+  "controller holds 55 mV, its largest value": {
+   "loss_w": 0.8283,
+   "body_diode_w": 0.34409,
+   "dc_w": 107.68
+  },
+  "gates three times slower": {
+   "loss_w": 0.79043,
+   "body_diode_w": 0.38259,
+   "dc_w": 107.66
+  },
+  "input threshold 1.3 V": {
+   "loss_w": 0.64667,
+   "body_diode_w": 0.23335,
+   "dc_w": 107.85
+  },
+  "input threshold 3.7 V": {
+   "loss_w": 0.88616,
+   "body_diode_w": 0.48429,
+   "dc_w": 107.57
+  },
+  "all bad values together": {
+   "loss_w": 1.1691,
+   "body_diode_w": 0.52261,
+   "dc_w": 107.23
+  }
+ },
+ "battery_stops_taking_power": {
+  "4 x 1000 uF as built": {
+   "capacitor_uF": 4000.0,
+   "highest_v": 44.066,
+   "highest_in_the_first_20_ms": 23.725,
+   "volts_before": 21.264,
+   "rpm_end": 1618.5
+  },
+  "4 x 1000 uF, worst magnets": {
+   "capacitor_uF": 4000.0,
+   "highest_v": 49.017,
+   "highest_in_the_first_20_ms": 26.3,
+   "volts_before": 23.751,
+   "rpm_end": 1617.5
+  },
+  "only the 11 uF the chip asks for, worst magnets": {
+   "capacitor_uF": 11.0,
+   "highest_v": 49.296,
+   "highest_in_the_first_20_ms": 40.377,
+   "volts_before": 23.684,
+   "rpm_end": 1621.0
+  }
+ },
+ "trip_state": {
+  "amps": 7.59,
+  "body_diode_total_w": 9.9566,
+  "per_mosfet_w": 1.6594,
+  "rise_without_heat_sink_k": 102.88,
+  "rise_on_sheet_k": 15.599
+ },
+ "cost_parts": {
+  "cheap": {
+   "six_MBR20L100CT": 4.56,
+   "foils_and_bushings": 4.26,
+   "screws_wire": 3.0
+  },
+  "schottky": {
+   "six_V60100C": 24.0,
+   "foils_and_bushings": 4.26,
+   "screws_wire": 3.0,
+   "parcel": 18.0
+  },
+  "lt4322": {
+   "six_LT4322": 33.6,
+   "six_IRFB4110": 12.78,
+   "foils_and_bushings": 4.26,
+   "circuit_board": 20.0,
+   "small_parts_and_surge_diode": 10.0,
+   "coating": 5.0,
+   "parcel": 18.0
+  },
+  "lt4320": {
+   "three_LT4320IN8_1": 43.947,
+   "six_IRFB4110": 12.78,
+   "foils_and_bushings": 4.26,
+   "circuit_board": 20.0,
+   "small_parts_and_surge_diode": 10.0,
+   "coating": 5.0,
+   "parcel": 18.0
+  },
+  "ready_board": {
+   "DC2465A": 212.63,
+   "parcel": 0.0
+  }
+ },
+ "photo_loss_w": 1.4792,
+ "money": {
+  "cheap": {
+   "main": {
+    "more_w": 2.5482,
+    "more_kwh_a": 12.508,
+    "extra_eur": 0.32,
+    "eur_per_w": 0.12558,
+    "eur_per_yearly_kwh": 0.025583,
+    "payback_y": 0.077524,
+    "machine_eur_per_yearly_kwh": 4.254
+   },
+   "careful": {
+    "more_w": 1.4535,
+    "more_kwh_a": 7.1413,
+    "extra_eur": 5.448,
+    "eur_per_w": 3.7483,
+    "eur_per_yearly_kwh": 0.76289,
+    "payback_y": 2.3118,
+    "machine_eur_per_yearly_kwh": 4.3085
+   },
+   "hopeful": {
+    "more_w": 3.2331,
+    "more_kwh_a": 15.861,
+    "extra_eur": 0.272,
+    "eur_per_w": 0.084129,
+    "eur_per_yearly_kwh": 0.017149,
+    "payback_y": 0.051968,
+    "machine_eur_per_yearly_kwh": 4.2265
+   }
+  },
+  "schottky": {
+   "main": {
+    "more_w": 4.6822,
+    "more_kwh_a": 22.94,
+    "extra_eur": 37.76,
+    "eur_per_w": 8.0646,
+    "eur_per_yearly_kwh": 1.646,
+    "payback_y": 4.988,
+    "machine_eur_per_yearly_kwh": 4.2408
+   },
+   "careful": {
+    "more_w": 3.5509,
+    "more_kwh_a": 17.415,
+    "extra_eur": 57.864,
+    "eur_per_w": 16.296,
+    "eur_per_yearly_kwh": 3.3227,
+    "payback_y": 10.069,
+    "machine_eur_per_yearly_kwh": 4.324
+   },
+   "hopeful": {
+    "more_w": 5.3303,
+    "more_kwh_a": 26.101,
+    "extra_eur": 32.096,
+    "eur_per_w": 6.0214,
+    "eur_per_yearly_kwh": 1.2297,
+    "payback_y": 3.7264,
+    "machine_eur_per_yearly_kwh": 4.205
+   }
+  },
+  "lt4322": {
+   "main": {
+    "more_w": 8.1473,
+    "more_kwh_a": 39.788,
+    "extra_eur": 92.14,
+    "eur_per_w": 11.309,
+    "eur_per_yearly_kwh": 2.3157,
+    "payback_y": 7.0174,
+    "machine_eur_per_yearly_kwh": 4.2096
+   },
+   "careful": {
+    "more_w": 6.6169,
+    "more_kwh_a": 32.361,
+    "extra_eur": 134.0,
+    "eur_per_w": 20.251,
+    "eur_per_yearly_kwh": 4.1406,
+    "payback_y": 12.547,
+    "machine_eur_per_yearly_kwh": 4.3454
+   },
+   "hopeful": {
+    "more_w": 8.8653,
+    "more_kwh_a": 43.265,
+    "extra_eur": 78.319,
+    "eur_per_w": 8.8344,
+    "eur_per_yearly_kwh": 1.8102,
+    "payback_y": 5.4855,
+    "machine_eur_per_yearly_kwh": 4.1577
+   }
+  },
+  "lt4320": {
+   "main": {
+    "more_w": 7.7749,
+    "more_kwh_a": 37.983,
+    "extra_eur": 102.49,
+    "eur_per_w": 13.182,
+    "eur_per_yearly_kwh": 2.6982,
+    "payback_y": 8.1764,
+    "machine_eur_per_yearly_kwh": 4.2426
+   },
+   "careful": {
+    "more_w": 6.6169,
+    "more_kwh_a": 32.361,
+    "extra_eur": 148.48,
+    "eur_per_w": 22.44,
+    "eur_per_yearly_kwh": 4.5883,
+    "payback_y": 13.904,
+    "machine_eur_per_yearly_kwh": 4.3723
+   },
+   "hopeful": {
+    "more_w": 8.6157,
+    "more_kwh_a": 42.057,
+    "extra_eur": 87.114,
+    "eur_per_w": 10.111,
+    "eur_per_yearly_kwh": 2.0713,
+    "payback_y": 6.2768,
+    "machine_eur_per_yearly_kwh": 4.183
+   }
+  },
+  "ready_board": {
+   "main": {
+    "more_w": 7.7749,
+    "more_kwh_a": 37.983,
+    "extra_eur": 201.13,
+    "eur_per_w": 25.869,
+    "eur_per_yearly_kwh": 5.2952,
+    "payback_y": 16.046,
+    "machine_eur_per_yearly_kwh": 4.4239
+   }
+  },
+  "step V60100C over MBR20L100CT": {
+   "main": {
+    "more_w": 2.134,
+    "more_kwh_a": 10.479,
+    "extra_eur": 37.44,
+    "eur_per_w": 17.545,
+    "eur_per_yearly_kwh": 3.5729,
+    "payback_y": 10.827,
+    "machine_eur_per_yearly_kwh": 4.3426
+   },
+   "careful": {
+    "more_w": 2.0974,
+    "more_kwh_a": 10.3,
+    "extra_eur": 52.416,
+    "eur_per_w": 24.99,
+    "eur_per_yearly_kwh": 5.089,
+    "payback_y": 15.421,
+    "machine_eur_per_yearly_kwh": 4.3731
+   },
+   "hopeful": {
+    "more_w": 2.0972,
+    "more_kwh_a": 10.299,
+    "extra_eur": 31.824,
+    "eur_per_w": 15.174,
+    "eur_per_yearly_kwh": 3.0901,
+    "payback_y": 9.3639,
+    "machine_eur_per_yearly_kwh": 4.3332
+   }
+  },
+  "step MOSFETs over V60100C": {
+   "main": {
+    "more_w": 3.0927,
+    "more_kwh_a": 15.174,
+    "extra_eur": 64.727,
+    "eur_per_w": 20.929,
+    "eur_per_yearly_kwh": 4.2657,
+    "payback_y": 12.926,
+    "machine_eur_per_yearly_kwh": 4.3558
+   },
+   "careful": {
+    "more_w": 3.066,
+    "more_kwh_a": 15.043,
+    "extra_eur": 90.617,
+    "eur_per_w": 29.556,
+    "eur_per_yearly_kwh": 6.024,
+    "payback_y": 18.254,
+    "machine_eur_per_yearly_kwh": 4.4066
+   },
+   "hopeful": {
+    "more_w": 3.2853,
+    "more_kwh_a": 16.116,
+    "extra_eur": 55.018,
+    "eur_per_w": 16.746,
+    "eur_per_yearly_kwh": 3.4138,
+    "payback_y": 10.345,
+    "machine_eur_per_yearly_kwh": 4.3293
+   }
+  },
+  "step MOSFETs over MBR20L100CT": {
+   "main": {
+    "more_w": 5.2267,
+    "more_kwh_a": 25.595,
+    "extra_eur": 102.17,
+    "eur_per_w": 19.547,
+    "eur_per_yearly_kwh": 3.9916,
+    "payback_y": 12.096,
+    "machine_eur_per_yearly_kwh": 4.3408
+   },
+   "careful": {
+    "more_w": 5.1634,
+    "more_kwh_a": 25.287,
+    "extra_eur": 143.03,
+    "eur_per_w": 27.701,
+    "eur_per_yearly_kwh": 5.6564,
+    "payback_y": 17.141,
+    "machine_eur_per_yearly_kwh": 4.4203
+   },
+   "hopeful": {
+    "more_w": 5.3825,
+    "more_kwh_a": 26.355,
+    "extra_eur": 86.842,
+    "eur_per_w": 16.134,
+    "eur_per_yearly_kwh": 3.2951,
+    "payback_y": 9.9851,
+    "machine_eur_per_yearly_kwh": 4.3058
+   }
+  },
+  "at_40_w": {
+   "cheap": {
+    "more_w": 1.0874,
+    "more_kwh_a": 5.8428,
+    "extra_eur": 0.32,
+    "eur_per_w": 0.29428,
+    "eur_per_yearly_kwh": 0.054768,
+    "payback_y": 0.16596,
+    "machine_eur_per_yearly_kwh": 10.898
+   },
+   "schottky": {
+    "more_w": 1.978,
+    "more_kwh_a": 10.623,
+    "extra_eur": 37.76,
+    "eur_per_w": 19.09,
+    "eur_per_yearly_kwh": 3.5546,
+    "payback_y": 10.772,
+    "machine_eur_per_yearly_kwh": 10.827
+   },
+   "lt4320": {
+    "more_w": 3.1628,
+    "more_kwh_a": 16.973,
+    "extra_eur": 102.49,
+    "eur_per_w": 32.404,
+    "eur_per_yearly_kwh": 6.0381,
+    "payback_y": 18.297,
+    "machine_eur_per_yearly_kwh": 10.808
+   }
+  },
+  "at_70_w": {
+   "cheap": {
+    "more_w": 1.8685,
+    "more_kwh_a": 9.6312,
+    "extra_eur": 0.32,
+    "eur_per_w": 0.17126,
+    "eur_per_yearly_kwh": 0.033226,
+    "payback_y": 0.10068,
+    "machine_eur_per_yearly_kwh": 6.0538
+   },
+   "schottky": {
+    "more_w": 3.4135,
+    "more_kwh_a": 17.577,
+    "extra_eur": 37.76,
+    "eur_per_w": 11.062,
+    "eur_per_yearly_kwh": 2.1483,
+    "payback_y": 6.51,
+    "machine_eur_per_yearly_kwh": 6.0252
+   },
+   "lt4320": {
+    "more_w": 5.4832,
+    "more_kwh_a": 28.193,
+    "extra_eur": 102.49,
+    "eur_per_w": 18.691,
+    "eur_per_yearly_kwh": 3.6352,
+    "payback_y": 11.016,
+    "machine_eur_per_yearly_kwh": 6.0272
+   }
+  }
+ },
+ "flip": {
+  "kwh_step": 15.174,
+  "eur_a_year_step": 5.0073,
+  "price_schottky_bridge": 49.26,
+  "price_mosfet_bridge": 113.99,
+  "mosfet_bridge_may_cost_for_4_4": 116.02,
+  "for_1_2": 67.468,
+  "step_at_10_A_w": 7.8,
+  "silicon_drop_at_which_V60100C_costs_4_4_v": 0.57043,
+  "house_kwh_lost_in_silicon_bridge": 42.019,
+  "step_at_10_A_eur_per_kwh": 1.6914
+ },
+ "wind_remark": {
+  "share_lost_now": 0.066901,
+  "kwh_more_schottky": 7.964,
+  "kwh_more_mosfet": 17.701
+ }
+}

@@ -1,0 +1,786 @@
+{
+ "evidence": "[SIM] loop and house, [CALC] the rest; prices partly ESTIMATE; nothing was built",
+ "loop": {
+  "checks": {
+   "solid_column_real_ram": {
+    "drive_l_s": 15.7,
+    "delivered_l_s": 2.09,
+    "returned_share": 0.133,
+    "beats_min": 78.0,
+    "eff": 0.694,
+    "v_close": 1.02,
+    "slips_back_l": 0.22
+   },
+   "wave_model_same_ram": {
+    "eff": 0.703,
+    "drive_l_s": 15.581,
+    "delivered_l_s": 2.102
+   },
+   "perfect_ram_returned_share": 0.203,
+   "perfect_ram_exact": 0.204,
+   "wave_model_without_losses": [
+    {
+     "v_close": 0.2,
+     "eff": 0.943
+    },
+    {
+     "v_close": 0.5,
+     "eff": 0.997
+    },
+    {
+     "v_close": 1.0,
+     "eff": 0.993
+    },
+    {
+     "v_close": 1.5,
+     "eff": 0.961
+    }
+   ]
+  },
+  "real parts, generator": {
+   "tank_full_wh": 5.45,
+   "runs_s": 73.5,
+   "battery_wh": 1.573,
+   "lost_wh": 3.831,
+   "returned_share": 0.143,
+   "drive_l_s": 15.8,
+   "delivered_l_s": 2.26,
+   "beats_min": 80.8,
+   "energy_book_gap_pct": -0.0,
+   "energy_left_pct_after_round": [
+    100.0,
+    14.3,
+    2.0,
+    0.3,
+    0.0,
+    0.0
+   ]
+  },
+  "real parts, no generator, lift 3.3 m": {
+   "tank_full_wh": 5.45,
+   "runs_s": 119.1,
+   "battery_wh": 0.0,
+   "lost_wh": 5.432,
+   "returned_share": 0.427,
+   "drive_l_s": 14.6,
+   "delivered_l_s": 6.24,
+   "beats_min": 50.4,
+   "energy_book_gap_pct": -0.0,
+   "energy_left_pct_after_round": [
+    100.0,
+    42.7,
+    18.2,
+    7.8,
+    3.3,
+    1.4
+   ]
+  },
+  "perfect parts, generator": {
+   "tank_full_wh": 5.45,
+   "runs_s": 88.9,
+   "battery_wh": 5.413,
+   "lost_wh": 0.0,
+   "returned_share": 0.204,
+   "drive_l_s": 14.1,
+   "delivered_l_s": 2.89,
+   "beats_min": 91.2,
+   "energy_book_gap_pct": -0.0
+  },
+  "perfect parts, the generator pumps all waste water back up, 10 minutes": {
+   "tank_full_wh": 5.45,
+   "runs_s": 600.0,
+   "battery_wh": -0.0,
+   "lost_wh": 0.0,
+   "returned_share": 0.255,
+   "drive_l_s": 14.1,
+   "delivered_l_s": 3.6,
+   "beats_min": 107.2,
+   "energy_book_gap_pct": -0.0
+  },
+  "tank": {
+   "m3": 1.0,
+   "wh": 5.45,
+   "worth_cent": 0.18,
+   "seconds_of_100_w_if_perfect": 196
+  }
+ },
+ "loopholes": {
+  "water_hammer": {
+   "pressure_bar": 4.8,
+   "energy_of_the_flow_j": 311.0,
+   "energy_in_the_squeezed_water_and_pipe_j": 311.0,
+   "extra_water_squeezed_in_l": 1.31
+  },
+  "rams_in_a_row": [
+   70.3,
+   49.4,
+   34.7,
+   24.4,
+   17.2
+  ],
+  "air_bubbles_1_m3_of_air_10_m_deep": {
+   "work_to_press_it_down_wh": 19.058,
+   "work_it_gives_rising_wh": 19.058,
+   "with_compressor_60_and_airlift_32_pct": 19.2
+  },
+  "atmosphere_m_of_water": 10.3,
+  "magnets": {
+   "energy_in_1_kg_of_n42_j": 22.3,
+   "seconds_of_100_w": 0.22
+  },
+  "flywheel_10_kg_0.5_m_865_rpm": {
+   "joule": 1282,
+   "seconds_of_100_w": 12.8
+  },
+  "resonance_Q_20": {
+   "energy_stored_in_cycles_of_input": 3.2,
+   "out_per_in_at_most": 1.0
+  },
+  "salt": {
+   "best_case_kwh_per_m3_fresh_and_m3_sea": 0.55,
+   "heat_to_separate_again_by_evaporation_kwh": 683,
+   "share_pct": 0.08
+  },
+  "evaporation_11_m": {
+   "heat_j_per_kg": 2460000,
+   "fall_j_per_kg": 108,
+   "share_pct": 0.0044
+  },
+  "patents_us_9739268_and_9915179": {
+   "examples": [
+    {
+     "lift_ft": 40.0,
+     "drop_ft": 10.0,
+     "patent_formula_pct": 100.0,
+     "usual_formula_pct": 80,
+     "height_gained_over_height_lost_pct": 75
+    },
+    {
+     "lift_ft": 30.0,
+     "drop_ft": 10.0,
+     "patent_formula_pct": 118.6,
+     "usual_formula_pct": 85,
+     "height_gained_over_height_lost_pct": 79
+    }
+   ],
+   "a_perfect_ram_in_the_patent_formula_pct": {
+    "lift 1.2 x drop": 600,
+    "lift 1.5 x drop": 300,
+    "lift 2.0 x drop": 200,
+    "lift 3.0 x drop": 150,
+    "lift 4.0 x drop": 133
+   }
+  }
+ },
+ "table_experiment": {
+  "measured_points": 37,
+  "highest_energy_pct": 78.7,
+  "lowest_energy_pct": 9.4,
+  "at_60_cm_drop_120_cm_lift": {
+   "water_up_pct": 27.3,
+   "energy_pct": 54.6
+  },
+  "liters_left_from_10_l_after_round": [
+   10.0,
+   2.73,
+   0.75,
+   0.2,
+   0.06
+  ],
+  "ten_liters_at_60_cm_j": 59,
+  "hand_valve_sim": [
+   {
+    "pipe": "garden hose 19 mm",
+    "close_s": 0.05,
+    "v_close": 0.5,
+    "water_up_pct": 31.4,
+    "energy_pct": 62.7,
+    "drive_l_min": 3.7,
+    "beats_min": 72
+   },
+   {
+    "pipe": "garden hose 19 mm",
+    "close_s": 0.05,
+    "v_close": 0.7,
+    "water_up_pct": 25.2,
+    "energy_pct": 50.4,
+    "drive_l_min": 5.1,
+    "beats_min": 51
+   },
+   {
+    "pipe": "garden hose 19 mm",
+    "close_s": 0.1,
+    "v_close": 0.5,
+    "water_up_pct": 28.4,
+    "energy_pct": 56.8,
+    "drive_l_min": 4.3,
+    "beats_min": 68
+   },
+   {
+    "pipe": "garden hose 19 mm",
+    "close_s": 0.1,
+    "v_close": 0.7,
+    "water_up_pct": 24.2,
+    "energy_pct": 48.3,
+    "drive_l_min": 5.3,
+    "beats_min": 50
+   },
+   {
+    "pipe": "garden hose 19 mm",
+    "close_s": 0.2,
+    "v_close": 0.5,
+    "water_up_pct": 24.9,
+    "energy_pct": 49.7,
+    "drive_l_min": 4.9,
+    "beats_min": 54
+   },
+   {
+    "pipe": "garden hose 19 mm",
+    "close_s": 0.2,
+    "v_close": 0.7,
+    "water_up_pct": 19.0,
+    "energy_pct": 37.9,
+    "drive_l_min": 6.5,
+    "beats_min": 41
+   },
+   {
+    "pipe": "PE pipe 25 x 2.3 mm",
+    "close_s": 0.05,
+    "v_close": 0.5,
+    "water_up_pct": 29.9,
+    "energy_pct": 59.8,
+    "drive_l_min": 5.0,
+    "beats_min": 72
+   },
+   {
+    "pipe": "PE pipe 25 x 2.3 mm",
+    "close_s": 0.05,
+    "v_close": 0.7,
+    "water_up_pct": 24.5,
+    "energy_pct": 48.9,
+    "drive_l_min": 7.0,
+    "beats_min": 54
+   },
+   {
+    "pipe": "PE pipe 25 x 2.3 mm",
+    "close_s": 0.1,
+    "v_close": 0.5,
+    "water_up_pct": 28.1,
+    "energy_pct": 56.2,
+    "drive_l_min": 5.4,
+    "beats_min": 68
+   },
+   {
+    "pipe": "PE pipe 25 x 2.3 mm",
+    "close_s": 0.1,
+    "v_close": 0.7,
+    "water_up_pct": 22.6,
+    "energy_pct": 45.2,
+    "drive_l_min": 7.3,
+    "beats_min": 51
+   },
+   {
+    "pipe": "PE pipe 25 x 2.3 mm",
+    "close_s": 0.2,
+    "v_close": 0.5,
+    "water_up_pct": 24.7,
+    "energy_pct": 49.4,
+    "drive_l_min": 6.1,
+    "beats_min": 60
+   },
+   {
+    "pipe": "PE pipe 25 x 2.3 mm",
+    "close_s": 0.2,
+    "v_close": 0.7,
+    "water_up_pct": 20.4,
+    "energy_pct": 40.9,
+    "drive_l_min": 7.9,
+    "beats_min": 48
+   }
+  ],
+  "points": [
+   {
+    "drop_cm": 30,
+    "lift_cm": 60,
+    "water_up_pct": 23.7,
+    "energy_pct": 47.4
+   },
+   {
+    "drop_cm": 30,
+    "lift_cm": 120,
+    "water_up_pct": 19.4,
+    "energy_pct": 77.7
+   },
+   {
+    "drop_cm": 30,
+    "lift_cm": 180,
+    "water_up_pct": 6.8,
+    "energy_pct": 40.9
+   },
+   {
+    "drop_cm": 30,
+    "lift_cm": 240,
+    "water_up_pct": 6.2,
+    "energy_pct": 49.6
+   },
+   {
+    "drop_cm": 30,
+    "lift_cm": 300,
+    "water_up_pct": 0.9,
+    "energy_pct": 9.4
+   },
+   {
+    "drop_cm": 60,
+    "lift_cm": 120,
+    "water_up_pct": 27.3,
+    "energy_pct": 54.5
+   },
+   {
+    "drop_cm": 60,
+    "lift_cm": 180,
+    "water_up_pct": 20.2,
+    "energy_pct": 60.6
+   },
+   {
+    "drop_cm": 60,
+    "lift_cm": 240,
+    "water_up_pct": 17.6,
+    "energy_pct": 70.6
+   },
+   {
+    "drop_cm": 60,
+    "lift_cm": 300,
+    "water_up_pct": 11.3,
+    "energy_pct": 56.3
+   },
+   {
+    "drop_cm": 60,
+    "lift_cm": 360,
+    "water_up_pct": 7.4,
+    "energy_pct": 44.1
+   },
+   {
+    "drop_cm": 60,
+    "lift_cm": 420,
+    "water_up_pct": 3.1,
+    "energy_pct": 21.9
+   },
+   {
+    "drop_cm": 60,
+    "lift_cm": 480,
+    "water_up_pct": 1.6,
+    "energy_pct": 12.7
+   },
+   {
+    "drop_cm": 90,
+    "lift_cm": 120,
+    "water_up_pct": 33.0,
+    "energy_pct": 44.0
+   },
+   {
+    "drop_cm": 90,
+    "lift_cm": 180,
+    "water_up_pct": 30.6,
+    "energy_pct": 61.2
+   },
+   {
+    "drop_cm": 90,
+    "lift_cm": 240,
+    "water_up_pct": 26.1,
+    "energy_pct": 69.6
+   },
+   {
+    "drop_cm": 90,
+    "lift_cm": 300,
+    "water_up_pct": 23.6,
+    "energy_pct": 78.7
+   },
+   {
+    "drop_cm": 90,
+    "lift_cm": 360,
+    "water_up_pct": 18.8,
+    "energy_pct": 75.2
+   },
+   {
+    "drop_cm": 90,
+    "lift_cm": 420,
+    "water_up_pct": 13.0,
+    "energy_pct": 60.6
+   },
+   {
+    "drop_cm": 90,
+    "lift_cm": 480,
+    "water_up_pct": 10.2,
+    "energy_pct": 54.4
+   },
+   {
+    "drop_cm": 90,
+    "lift_cm": 540,
+    "water_up_pct": 5.0,
+    "energy_pct": 30.2
+   },
+   {
+    "drop_cm": 90,
+    "lift_cm": 600,
+    "water_up_pct": 2.9,
+    "energy_pct": 19.6
+   },
+   {
+    "drop_cm": 120,
+    "lift_cm": 180,
+    "water_up_pct": 34.0,
+    "energy_pct": 51.0
+   },
+   {
+    "drop_cm": 120,
+    "lift_cm": 240,
+    "water_up_pct": 25.7,
+    "energy_pct": 51.5
+   },
+   {
+    "drop_cm": 120,
+    "lift_cm": 300,
+    "water_up_pct": 22.9,
+    "energy_pct": 57.3
+   },
+   {
+    "drop_cm": 120,
+    "lift_cm": 360,
+    "water_up_pct": 21.7,
+    "energy_pct": 65.2
+   },
+   {
+    "drop_cm": 120,
+    "lift_cm": 420,
+    "water_up_pct": 18.6,
+    "energy_pct": 64.9
+   },
+   {
+    "drop_cm": 120,
+    "lift_cm": 480,
+    "water_up_pct": 14.3,
+    "energy_pct": 57.1
+   },
+   {
+    "drop_cm": 120,
+    "lift_cm": 540,
+    "water_up_pct": 11.7,
+    "energy_pct": 52.5
+   },
+   {
+    "drop_cm": 120,
+    "lift_cm": 600,
+    "water_up_pct": 11.1,
+    "energy_pct": 55.6
+   },
+   {
+    "drop_cm": 150,
+    "lift_cm": 180,
+    "water_up_pct": 42.7,
+    "energy_pct": 51.2
+   },
+   {
+    "drop_cm": 150,
+    "lift_cm": 240,
+    "water_up_pct": 25.5,
+    "energy_pct": 40.7
+   },
+   {
+    "drop_cm": 150,
+    "lift_cm": 300,
+    "water_up_pct": 23.1,
+    "energy_pct": 46.2
+   },
+   {
+    "drop_cm": 150,
+    "lift_cm": 360,
+    "water_up_pct": 22.0,
+    "energy_pct": 52.8
+   },
+   {
+    "drop_cm": 150,
+    "lift_cm": 420,
+    "water_up_pct": 20.8,
+    "energy_pct": 58.3
+   },
+   {
+    "drop_cm": 150,
+    "lift_cm": 480,
+    "water_up_pct": 16.7,
+    "energy_pct": 53.3
+   },
+   {
+    "drop_cm": 150,
+    "lift_cm": 540,
+    "water_up_pct": 14.0,
+    "energy_pct": 50.2
+   },
+   {
+    "drop_cm": 150,
+    "lift_cm": 600,
+    "water_up_pct": 13.3,
+    "energy_pct": 53.0
+   }
+  ]
+ },
+ "heat": {
+  "full_load_hours": 1500,
+  "rows": [
+   {
+    "what": "coffee maker, steam bubbles lift the water",
+    "heat_to_water_or_electricity_pct": 0.000757,
+    "then_to_dc": 0.27,
+    "dc_w_from_5_kw": 0.0102,
+    "dc_w_from_10_kw": 0.0204,
+    "kwh_season_5_kw": 0.0153,
+    "evidence": "heat to water: ESTIMATE"
+   },
+   {
+    "what": "pulsometer steam pump, 1876",
+    "heat_to_water_or_electricity_pct": 0.461,
+    "then_to_dc": 0.495,
+    "dc_w_from_5_kw": 11.4,
+    "dc_w_from_10_kw": 22.8,
+    "kwh_season_5_kw": 17.1,
+    "evidence": "MEASURED"
+   },
+   {
+    "what": "small liquid-piston pump, 150 mm",
+    "heat_to_water_or_electricity_pct": 4.63,
+    "then_to_dc": 0.27,
+    "dc_w_from_5_kw": 62.5,
+    "dc_w_from_10_kw": 125.0,
+    "kwh_season_5_kw": 93.7,
+    "evidence": "MEASURED, largest flow and largest lift taken together"
+   },
+   {
+    "what": "largest liquid-piston pump, 300 mm, with wheel",
+    "heat_to_water_or_electricity_pct": 3.67,
+    "then_to_dc": 0.27,
+    "dc_w_from_5_kw": 49.4,
+    "dc_w_from_10_kw": 98.9,
+    "kwh_season_5_kw": 74.2,
+    "evidence": "MEASURED pump, CALC wheel"
+   },
+   {
+    "what": "the same with a ram and the nozzle generator",
+    "heat_to_water_or_electricity_pct": 3.67,
+    "then_to_dc": 0.416,
+    "dc_w_from_5_kw": 76.3,
+    "dc_w_from_10_kw": 153.0,
+    "kwh_season_5_kw": 114.0,
+    "evidence": "MEASURED pump, SIM ram"
+   },
+   {
+    "what": "sound engine, air, lab burner",
+    "heat_to_water_or_electricity_pct": 1.9,
+    "then_to_dc": 1.0,
+    "dc_w_from_5_kw": 95.0,
+    "dc_w_from_10_kw": 190.0,
+    "kwh_season_5_kw": 142.0,
+    "evidence": "MEASURED to electricity"
+   },
+   {
+    "what": "40 cheap Peltier elements in a stove, pumps taken off",
+    "heat_to_water_or_electricity_pct": 2.71,
+    "then_to_dc": 1.0,
+    "dc_w_from_5_kw": 136.0,
+    "dc_w_from_10_kw": 271.0,
+    "kwh_season_5_kw": 203.0,
+    "evidence": "MEASURED to electricity"
+   },
+   {
+    "what": "Stirling engine Gen70, laboratory",
+    "heat_to_water_or_electricity_pct": 28.2,
+    "then_to_dc": 1.0,
+    "dc_w_from_5_kw": 1410.0,
+    "dc_w_from_10_kw": 2820.0,
+    "kwh_season_5_kw": 2120.0,
+    "evidence": "MEASURED by the maker"
+   }
+  ],
+  "liquid_piston_300_mm": {
+   "heat_w": 4400,
+   "water_l_s": 4.44,
+   "lift_m": 3.7,
+   "water_power_w": 161,
+   "efficiency_pct": 3.67,
+   "dc_w_with_wheel": 43,
+   "dc_w_with_ram_and_nozzles": 67,
+   "kwh_season": 101
+  },
+  "module_gm250": {
+   "w_by_temperature_difference": {
+    "80": 0.9,
+    "100": 1.4,
+    "150": 3.2,
+    "200": 5.8,
+    "220": 7.0
+   },
+   "efficiency_at_220_pct": 5.0,
+   "modules_for_100_w_at_150_k": 35,
+   "modules_eur": 1275,
+   "heat_through_them_w": 3336
+  },
+  "electricity_from_pellets_eur_kwh": 0.103,
+  "steam_10_l_at_5_bar": {
+   "energy_kj": 177,
+   "like_a_car_of_1000_kg_at_km_h": 68
+  }
+ },
+ "other_sources": {
+  "tap_water": {
+   "wh_per_m3_at_4_bar": 111,
+   "dc_wh_per_m3": 55,
+   "m3_per_kwh": 18.2,
+   "eur_per_kwh_water_only": 37
+  },
+  "warm_waste_water_4_people": {
+   "heat_w": 155,
+   "carnot_pct": 6.5,
+   "dc_w_at_15_pct_of_carnot": 1.5
+  },
+  "neighbour_1_m3_from_11_m": {
+   "dc_wh": 12.6,
+   "cent": 0.42
+  },
+  "sun_heats_the_liquid_piston_pump": {
+   "pct": 0.5,
+   "solar_module_pct": 20
+  }
+ },
+ "winter": {
+  "stove_hours_a_year": 1419,
+  "with_mains": {
+   "4 more solar modules": {
+    "house_gains_kwh": 624,
+    "of_it_november_to_february": 146,
+    "eur": 760,
+    "eur_per_yearly_kwh": 1.2,
+    "eur_per_winter_kwh": 5.2
+   },
+   "wheel in the stream, 100 W": {
+    "house_gains_kwh": 506,
+    "of_it_november_to_february": 137,
+    "eur": 2205,
+    "eur_per_yearly_kwh": 4.4,
+    "eur_per_winter_kwh": 16.1
+   },
+   "35 thermoelectric modules in the stove, 100 W": {
+    "house_gains_kwh": 131,
+    "of_it_november_to_february": 77,
+    "eur": 1850.0,
+    "eur_per_yearly_kwh": 14.2,
+    "eur_per_winter_kwh": 23.9,
+    "saves_eur_a_year_after_fuel": 30
+   },
+   "bought thermoelectric kit, 60 W as advertised": {
+    "house_gains_kwh": 79,
+    "of_it_november_to_february": 42,
+    "eur": 950.0,
+    "eur_per_yearly_kwh": 12.0,
+    "eur_per_winter_kwh": 22.5,
+    "saves_eur_a_year_after_fuel": 18
+   },
+   "closed water loop: stove, liquid-piston pump, ram, generator, 67 W": {
+    "house_gains_kwh": 88,
+    "of_it_november_to_february": 48,
+    "eur": 4560,
+    "eur_per_yearly_kwh": 51.6,
+    "eur_per_winter_kwh": 94.4,
+    "saves_eur_a_year_after_fuel": 20
+   }
+  },
+  "without_mains_100_w_day_and_night": {
+   "sun and battery only": {
+    "95 % covered": {
+     "eur": 5280,
+     "modules": 17,
+     "battery_kwh": 5
+    },
+    "99 % covered": {
+     "eur": 8850,
+     "modules": 25,
+     "battery_kwh": 10
+    },
+    "99.8 % covered": {
+     "eur": 12040,
+     "modules": 31,
+     "battery_kwh": 15
+    }
+   },
+   "with 100 W from the stove while it burns": {
+    "95 % covered": {
+     "eur": 3495,
+     "modules": 13,
+     "battery_kwh": 2.5
+    },
+    "99 % covered": {
+     "eur": 5850,
+     "modules": 20,
+     "battery_kwh": 5
+    },
+    "99.8 % covered": {
+     "eur": 7825,
+     "modules": 25,
+     "battery_kwh": 7.5
+    }
+   },
+   "with 67 W from the closed water loop on the stove": {
+    "95 % covered": {
+     "eur": 4140,
+     "modules": 11,
+     "battery_kwh": 5
+    },
+    "99 % covered": {
+     "eur": 6685,
+     "modules": 19,
+     "battery_kwh": 7.5
+    },
+    "99.8 % covered": {
+     "eur": 9230,
+     "modules": 27,
+     "battery_kwh": 10
+    }
+   },
+   "with 100 W from the wheel in the stream": {
+    "95 % covered": {
+     "eur": 2355,
+     "modules": 7,
+     "battery_kwh": 2.5
+    },
+    "99 % covered": {
+     "eur": 5545,
+     "modules": 13,
+     "battery_kwh": 7.5
+    },
+    "99.8 % covered": {
+     "eur": 8660,
+     "modules": 24,
+     "battery_kwh": 10
+    }
+   }
+  },
+  "without_mains_the_source_may_cost_eur": {
+   "with 100 W from the stove while it burns": {
+    "95 % covered": 1785,
+    "99 % covered": 3000,
+    "99.8 % covered": 4215
+   },
+   "with 67 W from the closed water loop on the stove": {
+    "95 % covered": 1140,
+    "99 % covered": 2165,
+    "99.8 % covered": 2810
+   },
+   "with 100 W from the wheel in the stream": {
+    "95 % covered": 2925,
+    "99 % covered": 3305,
+    "99.8 % covered": 3380
+   }
+  },
+  "prices_eur": {
+   "solar_module": 190,
+   "battery_kwh": 410
+  }
+ }
+}
