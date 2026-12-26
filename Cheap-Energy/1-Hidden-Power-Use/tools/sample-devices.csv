@@ -1,0 +1,6 @@
+device,watts,hours,watts_after,hours_after,cost
+"TV, receiver, console in standby",18,20,0,20,8
+Router,10,24,10,24,0
+Old heating pump,65,13.7,12,13.7,350
+Printer in standby,4,24,0,24,0
+Fridge,28,24,28,24,0

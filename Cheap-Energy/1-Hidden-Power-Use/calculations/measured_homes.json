@@ -1,0 +1,78 @@
+{
+ "evidence": "[MEASURED] by the IZES field test in 2010, evaluated here",
+ "homes": 74,
+ "mean_kwh": 4685,
+ "typical_night_W": {
+  "p10": 128,
+  "p25": 162,
+  "p50": 214,
+  "p75": 273,
+  "p90": 341
+ },
+ "quiet_night_W": {
+  "p10": 93,
+  "p25": 121,
+  "p50": 161,
+  "p75": 203,
+  "p90": 236
+ },
+ "per_1000_kwh_W": {
+  "p10": 34,
+  "p25": 38,
+  "p50": 48,
+  "p75": 59,
+  "p90": 66
+ },
+ "quiet_share_of_year_percent": {
+  "p10": 20,
+  "p25": 25,
+  "p50": 31,
+  "p75": 39,
+  "p90": 44
+ },
+ "quiet_night_histogram": {
+  "from_W": 25,
+  "step_W": 25,
+  "homes": [
+   0,
+   3,
+   10,
+   8,
+   14,
+   10,
+   7,
+   12,
+   4,
+   1,
+   1,
+   2,
+   0,
+   0,
+   1,
+   1
+  ]
+ },
+ "lowest_of_n_nights": {
+  "1": {
+   "middle": 0.29,
+   "one_in_ten_above": 1.42
+  },
+  "2": {
+   "middle": 0.19,
+   "one_in_ten_above": 1.02
+  },
+  "3": {
+   "middle": 0.14,
+   "one_in_ten_above": 0.82
+  },
+  "5": {
+   "middle": 0.09,
+   "one_in_ten_above": 0.66
+  },
+  "7": {
+   "middle": 0.06,
+   "one_in_ten_above": 0.57
+  }
+ },
+ "source": "Tjaden et al., HTW Berlin, CC BY-NC 4.0"
+}

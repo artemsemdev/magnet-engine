@@ -1,0 +1,47 @@
+name: Measured house / Gemessenes Haus
+description: Share what you measured with the hidden power use guide. Teilen Sie, was Sie mit der Anleitung gemessen haben.
+title: "Measured house: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Bad results help as much as good ones. Please do not write your name, address, meter number or PIN. Everybody can read this page.
+
+        Schlechte Ergebnisse helfen genauso wie gute. Bitte schreiben Sie nicht Ihren Namen, Ihre Adresse, die Zählernummer oder die PIN. Jeder kann diese Seite lesen.
+  - type: dropdown
+    id: meter
+    attributes:
+      label: Meter / Zähler
+      options:
+        - Disc and figures / Drehscheibe und Zahlen
+        - Digital, whole kWh / Digital, ganze kWh
+        - Digital, with watts / Digital, mit Watt
+        - Reading head / Lesekopf
+    validations:
+      required: true
+  - type: textarea
+    id: before
+    attributes:
+      label: Nights before / Nächte vorher
+      description: Month, hours and kWh of each night, or watts. Monat, Stunden und kWh jeder Nacht, oder Watt.
+      placeholder: "January: 8 h 1.8 kWh, 7 h 1.4 kWh, 8 h 2.0 kWh"
+    validations:
+      required: true
+  - type: textarea
+    id: changes
+    attributes:
+      label: What did you find and change? / Was haben Sie gefunden und geändert?
+      description: Device, watts, cost. Gerät, Watt, Kosten.
+  - type: textarea
+    id: after
+    attributes:
+      label: Nights after / Nächte nachher
+      description: The same as before, at best in similar weather. Wie vorher, am besten bei ähnlichem Wetter.
+  - type: input
+    id: home
+    attributes:
+      label: Persons, house or apartment, solar modules or battery / Personen, Haus oder Wohnung, Solarmodule oder Speicher
+  - type: textarea
+    id: unclear
+    attributes:
+      label: What was unclear in the guide? / Was war in der Anleitung unklar?

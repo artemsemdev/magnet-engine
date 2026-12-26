@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Find the hidden power use of your house | Versteckte Stromverbraucher finden</title>
+<meta name="description" content="Two readings of your electricity meter show how much power your house takes day and night, what it costs a year, and which change pays back first. Free, no sign-up, your numbers stay on your device.">
+<link rel="alternate" hreflang="en" href="https://artemsemdev.github.io/magnet-engine/Cheap-Energy/1-Hidden-Power-Use/?lang=en">
+<link rel="alternate" hreflang="de" href="https://artemsemdev.github.io/magnet-engine/Cheap-Energy/1-Hidden-Power-Use/?lang=de">
+<link rel="icon" href="data:,">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://artemsemdev.github.io/magnet-engine/Cheap-Energy/1-Hidden-Power-Use/">
+<meta property="og:title" content="Find the hidden power use of your house">
+<meta property="og:description" content="Read your meter in the evening and in the morning. See what runs day and night, what it costs, and what to change first.">
+<meta property="og:image" content="https://raw.githubusercontent.com/artemsemdev/magnet-engine/main/.github/assets/social-preview.jpg">
+<style>
+@font-face{font-family:'Sofia Sans';src:url(../../Version-2-Wind/interactive/src/vendor/sofia-sans-latin-wght-normal.woff2) format('woff2');font-weight:1 1000;font-display:swap}
+@font-face{font-family:'Sofia Sans Semi Condensed';src:url(../../Version-2-Wind/interactive/src/vendor/sofia-sans-semi-condensed-latin-wght-normal.woff2) format('woff2');font-weight:1 1000;font-display:swap}
+:root{--page:#15181a;--surface:#1d2123;--raised:#262b2e;--line:#363c40;--line2:#6b757a;--ink:#eceeea;--ink2:#a9b0ae;--sun:#f0a21c;--bar:#3987e5;--body:'Sofia Sans',system-ui,sans-serif;--cond:'Sofia Sans Semi Condensed','Sofia Sans',system-ui,sans-serif;color-scheme:dark}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{margin:0;padding:clamp(18px,3vh,36px) clamp(16px,4vw,40px) 48px;background:var(--page);color:var(--ink);font:400 17.5px/1.5 var(--body)}
+header,main,footer{max-width:860px;margin:0 auto}h1,h2,h3{font-family:var(--cond);line-height:1.15;text-wrap:balance;margin:0}p,ol,ul{margin:0 0 14px}ol,ul{padding-left:1.3em}li{margin-bottom:5px}
+a{color:#8fc0f7;text-underline-offset:3px}:focus-visible{outline:2px solid #9dc8f7;outline-offset:2px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px;font-size:15.5px}.lang{display:flex;gap:4px}.lang a{padding:9px 12px;border-radius:6px;text-decoration:none;border:1px solid transparent}.lang a[aria-current]{color:var(--ink);background:var(--raised);border-color:var(--line2)}.meters b{font-weight:600}h1{font-size:clamp(31px,6vw,44px);font-weight:700;letter-spacing:-.015em;margin-bottom:12px}
+.lead{font-size:19.5px;color:var(--ink2);max-width:62ch}.lead strong{color:var(--ink);font-weight:650}
+section{margin-top:44px;padding-top:30px;border-top:1px solid var(--line)}h2{font-size:clamp(25px,4.4vw,32px);font-weight:700;margin-bottom:14px}h3{font-size:20px;font-weight:650;margin:26px 0 10px}
+fieldset{border:0;margin:0 0 20px;padding:0;min-width:0}legend{padding:0;margin-bottom:10px;font-weight:650}
+.meters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.meters label{position:relative;display:flex;flex-direction:column;border:2px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden;cursor:pointer}
+.meters img{display:block;width:100%;height:auto}.meters span{display:flex;gap:9px;align-items:flex-start;padding:10px 12px;font-weight:600;line-height:1.3}.meters input{flex:none;width:19px;height:19px;margin:1px 0 0;accent-color:var(--sun)}
+.meters label:has(:checked){border-color:var(--sun)}.meters label:has(:focus-visible){outline:2px solid #9dc8f7;outline-offset:2px}
+.fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 18px;margin-bottom:16px}.fields[hidden]{display:none}
+.f{display:block}.f>span{display:block;font-weight:600;margin-bottom:4px}.f small,.hint{display:block;color:var(--ink2);font-size:15px;line-height:1.4;margin-top:4px}
+input[type=text],input[type=datetime-local],select{width:100%;min-height:46px;padding:8px 12px;font:500 18px/1.3 var(--body);color:var(--ink);background:var(--raised);border:1px solid var(--line2);border-radius:6px}
+input[aria-invalid=true]{border-color:#ff8d7f}
+.note{border-left:3px solid var(--sun);padding:2px 0 2px 14px;margin:0 0 18px;color:var(--ink2)}.note strong{color:var(--ink);font-weight:650}
+.result{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px 22px;margin:8px 0 14px}.result p:last-child{margin-bottom:0}
+.big{font:700 clamp(46px,11vw,68px)/1 var(--cond);letter-spacing:-.02em;margin-bottom:6px}.big small{font-size:.42em;font-weight:600;letter-spacing:0;color:var(--ink2)}.money{font-size:21px;font-weight:650}
+.warn{color:#ffc46b}figure{margin:18px 0 0}figcaption{color:var(--ink2);font-size:15px;margin-top:6px}svg text{font-family:var(--body)}
+.dev{display:grid;grid-template-columns:minmax(0,1fr) 104px 104px 46px;gap:8px 12px;align-items:end;margin-bottom:10px}.dev .f>span{font-size:14.5px;color:var(--ink2);font-weight:500;margin-bottom:2px}
+.plan{border:1px solid var(--line);border-radius:10px;background:var(--surface);padding:12px 14px;margin-bottom:10px;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1.5fr) minmax(0,.8fr) minmax(0,.8fr);gap:8px 12px;align-items:end}.plan b{align-self:center;font-weight:650;overflow-wrap:anywhere}.plan b small{display:block;color:var(--ink2);font-weight:400}.plan .f>span{font-size:14.5px;color:var(--ink2);font-weight:500;margin-bottom:2px}
+button{font:600 16.5px/1.2 var(--body);min-height:46px;padding:10px 17px;border-radius:6px;border:1px solid var(--line2);color:var(--ink);background:var(--raised);cursor:pointer}button:hover{background:#323a3e}.x{padding:0;width:46px;font-size:22px;font-weight:400}.main{background:var(--ink);border-color:var(--ink);color:#15181a}.main:hover{background:#fff}
+.meter{height:22px;border-radius:5px;background:repeating-linear-gradient(135deg,#4a3a18 0 6px,#33290f 6px 12px);overflow:hidden;margin:16px 0 8px}.meter i{display:block;height:100%;background:var(--bar)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:16.5px}th,td{text-align:right;padding:8px 10px;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}th{font-weight:600;color:var(--ink2);font-size:15px}th:first-child,td:first-child{text-align:left;padding-left:0}td{white-space:nowrap}td:first-child{white-space:normal;overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}tfoot td{font-weight:650;border-bottom:0}
+.go{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.links{display:flex;flex-wrap:wrap;gap:6px 26px}footer{margin-top:48px;padding-top:22px;border-top:1px solid var(--line);color:var(--ink2);font-size:15.5px}
+details{margin:0 0 16px}summary{cursor:pointer;font-weight:600;padding:6px 0}
+@media(max-width:640px){.result{padding:16px}table{font-size:15.5px}th{font-size:14px;hyphens:auto;-webkit-hyphens:auto}th,td{padding:8px 0 8px 9px}.meters{grid-template-columns:1fr}.meters label{flex-direction:row;align-items:center}.meters img{width:42%;flex:none}.fields{grid-template-columns:1fr}.dev{grid-template-columns:1fr 1fr 46px;padding-bottom:14px;border-bottom:1px solid var(--line)}.dev .f:first-child{grid-column:1/-1}.plan{grid-template-columns:1fr 1fr}.plan b,.plan .what{grid-column:1/-1}.go button{flex:1 1 auto}}
+@media print{:root{--page:#fff;--surface:#fff;--raised:#fff;--line:#bbb;--line2:#888;--ink:#000;--ink2:#333;color-scheme:light}body{font-size:12pt;padding:0}.go,.top,.x,#add,.meters img{display:none}section{break-inside:avoid-page;margin-top:18px;padding-top:12px}.warn{color:#000}.money,.big small{color:#000}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="top"><a class="home" href="../../">Magnet Engine</a><span class="lang"><a href="?lang=en" lang="en" hreflang="en" data-lang="en">English</a><a href="?lang=de" lang="de" hreflang="de" data-lang="de">Deutsch</a></span></nav>
+  <h1 data-t="h1">Find the hidden power use of your house</h1>
+  <p class="lead" data-t="lead">Some devices take electricity day and night, even while you sleep. In 74 measured German houses that was <strong>about a third of all electricity</strong>. Finding it costs nothing. Your numbers stay on this device.</p>
+</header>
+<main>
+<section id="measure" aria-labelledby="h1">
+  <h2 id="h1" data-t="s1">1. Measure a quiet night</h2>
+  <ol>
+    <li data-t="n1">In the evening, let nothing big run any more: washing machine, dishwasher, car charger, water boiler.</li>
+    <li data-t="n2">Last thing before bed, write down the meter reading and the time.</li>
+    <li data-t="n3">In the morning, before anybody switches something on or uses electrically heated water, write them down again.</li>
+  </ol>
+  <p data-t="three"><strong>Do this on three nights and use the lowest one.</strong> One night alone is often too high. With solar modules and no battery, read the meter before it gets light. With a house battery, the meter stands still at night: read the use of the house in the app of the battery instead.</p>
+  <fieldset><legend data-t="legend">What does your meter show?</legend>
+    <div class="meters">
+      <label><img data-img="meter-disc" src="images/meter-disc-en.svg" width="320" height="300" alt=""><span><input type="radio" name="kind" value="fine" checked><b data-t="k1">Figures and a turning disc</b></span></label>
+      <label><img data-img="meter-digital-locked" src="images/meter-digital-locked-en.svg" width="320" height="300" alt=""><span><input type="radio" name="kind" value="whole"><b data-t="k2">Only whole kWh</b></span></label>
+      <label><img data-img="meter-digital-open" src="images/meter-digital-open-en.svg" width="320" height="300" alt=""><span><input type="radio" name="kind" value="watt"><b data-t="k3">Watts, marked with P</b></span></label>
+    </div>
+  </fieldset>
+  <p class="note" id="note-whole" hidden data-t="whole"><strong>Whole kWh are too coarse for one night.</strong> Ask the company that runs your meter for the PIN, usually free. In German it is the Messstellenbetreiber, mostly the local network company, and its name is on your bill. Without the PIN, read the meter right before and right after at least two days away from home.</p>
+  <div class="fields" id="two">
+    <label class="f"><span data-t="lt1">Evening: date and time</span><input type="datetime-local" id="t1"></label>
+    <label class="f"><span data-t="le1">Evening: meter reading in kWh</span><input type="text" inputmode="decimal" autocomplete="off" id="e1" placeholder="24310.6"><small id="r1"></small></label>
+    <label class="f"><span data-t="lt2">Morning: date and time</span><input type="datetime-local" id="t2"></label>
+    <label class="f"><span data-t="le2">Morning: meter reading in kWh</span><input type="text" inputmode="decimal" autocomplete="off" id="e2" placeholder="24311.9"><small id="r2"></small></label>
+  </div>
+  <div class="fields" id="one" hidden>
+    <label class="f"><span data-t="lw">Watts at night, all quiet</span><input type="text" inputmode="decimal" autocomplete="off" id="w" placeholder="161"><small data-t="hw">The fridge switches on and off by itself. Look a few times within an hour and use the value in the middle: for 160, 165 and 230 W this is 165 W.</small></label>
+    <details><summary data-t="sumE">More exact: let the meter count the night</summary><p data-t="lineE">The line E of a digital meter counts the kWh since you last set it to zero. Set it to zero in the evening with the flashlight, as the manual of your meter shows, and read it in the morning. Do not delete HIS, these are the values of the last two years. Then choose the first picture above and type 0 for the evening.</p></details>
+  </div>
+  <div class="fields">
+    <label class="f"><span data-t="lp">Your price, EUR per kWh</span><input type="text" inputmode="decimal" autocomplete="off" id="price" value="0.33"><small data-t="hp">It is on your bill, for example 33 cents = 0.33.</small></label>
+    <label class="f"><span data-t="ly">Your yearly use in kWh, if you know it</span><input type="text" inputmode="decimal" autocomplete="off" id="year"><small data-t="hy">Also on your bill.</small></label>
+  </div>
+  <div class="result" id="out" aria-live="polite"></div>
+  <figure id="fig" hidden><svg id="hist" viewBox="0 0 720 200" width="100%" style="max-width:720px;display:block" role="img" aria-label="Bar chart: 74 measured houses by power in a quiet night"></svg><figcaption data-t="cap">Each bar shows how many of 74 German houses take this much in a quiet night. Measured in 2010. Data: HTW Berlin.</figcaption></figure>
+</section>
+
+<section id="find" aria-labelledby="h2">
+  <h2 id="h2" data-t="s2">2. Find the devices</h2>
+  <ul>
+    <li data-t="f1"><strong>Meter with watts:</strong> read P, pull one plug, wait a few seconds, read P again. The difference is this device.</li>
+    <li data-t="f2"><strong>Any meter:</strong> put a plug-in power meter between the socket and the device. Consumer advice centers (Verbraucherzentrale) lend them, often free. Measure a fridge or freezer for several days.</li>
+    <li data-t="f3"><strong>Still something missing?</strong> Read <a href="#leave">what must stay on</a> first. Then switch off one circuit breaker after the other and watch the watts on the meter.</li>
+  </ul>
+  <p class="hint" style="margin-bottom:14px" data-t="hint"><strong>Standby:</strong> type the hours in standby. <strong>Fridge and freezer:</strong> type the average watts, that is kWh in 24 hours times 1,000 divided by 24. <strong>Heating pump:</strong> 14 hours a day is the average over a whole year; the watts are on its label.</p>
+  <div id="devs"></div>
+  <button type="button" id="add" data-t="add">Add a device</button>
+  <div id="found" aria-live="polite"></div>
+</section>
+
+<section id="save" aria-labelledby="h3">
+  <h2 id="h3" data-t="s3">3. Decide what to change</h2>
+  <p id="empty" data-t="empty">Type the watts of at least one device in step 2. Then choose here what to do with it.</p>
+  <div id="plans"></div>
+  <label class="f" id="solar-box" hidden style="max-width:420px;margin:18px 0"><span data-t="ls">Do you have solar modules?</span><select id="solar"></select><small data-t="hs">Your own solar power already covers a part of these devices, so you save a little less money.</small></label>
+  <div class="result scroll" id="list" aria-live="polite" hidden></div>
+  <h3 data-t="pays">What usually pays</h3>
+  <ul>
+    <li data-t="p1"><strong>Standby:</strong> a power strip with a switch for TV, receiver and console. Devices sold since 2013 may take only 0.5 W in simple standby. If yours takes several watts, switch it off at the wall.</li>
+    <li data-t="p2"><strong>Old heating pump:</strong> often over 200 kWh a year. A new one takes about 40 kWh and costs 300 to 400 EUR with installation. In a rented home it belongs to the owner.</li>
+    <li data-t="p3"><strong>Hot water circulation pump:</strong> a timer, if yours runs day and night. Ask your installer about the hours, because of the hygiene of the water.</li>
+    <li data-t="p4"><strong>A fridge that still works:</strong> keep it, unless it takes more than about 460 kWh a year. For a fridge-freezer it is 560 kWh, for a freezer 570 kWh. Set 7 °C and minus 18 °C.</li>
+  </ul>
+  <h3 id="leave" data-t="leave">What must stay on</h3>
+  <p class="note" data-t="care">Do not switch off medical devices, alarm systems, pumps against flooding or frost protection. Ask first before you stop a ventilation system. Your router may carry the phone, the emergency number 112 and a personal alarm button. Shut computers down before you switch off a breaker, and switch the freezer back on after a few minutes. Do not unscrew old screw-in fuses. Never open the meter or anything with a seal.</p>
+  <div class="go"><button type="button" class="main" id="print" data-t="print">Print</button><button type="button" id="csv" data-t="csv">Save the list as a file</button><button type="button" id="clear" data-t="clear">Clear everything</button></div>
+</section>
+</main>
+<footer>
+  <p class="links"><a id="l1" data-t="l1" href="sheet/sheet-en.pdf">Sheet to print and fill in (PDF)</a> <a href="https://github.com/artemsemdev/magnet-engine/tree/main/Cheap-Energy/1-Hidden-Power-Use" id="l2" data-t="l2">The guide and its sources</a> <a href="https://github.com/artemsemdev/magnet-engine/blob/main/Cheap-Energy/1-Hidden-Power-Use/technical.md" id="l3" data-t="l3">Technical details: automatic logging, accuracy, script</a></p>
+  <p data-t="foot">Part of Magnet Engine, designed by Artem Semenov. This page sends nothing and works without the internet once it is open.</p>
+</footer>
+<script>
+'use strict';
+const $ = id => document.getElementById(id), HOURS = 8766, STORE = 'hidden-power-use';
+/* 74 measured houses, quiet night: calculations/measured_homes.json. Solar: calculations/value_of_a_watt.json, column 30 W less. */
+const HOMES = { from: 25, step: 25, n: [0, 3, 10, 8, 14, 10, 7, 12, 4, 1, 1, 2, 0, 0, 1, 1], mid: 161 };
+const SOLAR = [1, .91, .82, .87, .67];
+
+/* The English text stands in the page itself (data-t), the German text stands here. */
+const DE = {
+  h1: 'Versteckte Stromverbraucher im Haus finden',
+  lead: 'Manche Geräte brauchen Tag und Nacht Strom, auch wenn Sie schlafen. In 74 gemessenen deutschen Häusern war das <strong>rund ein Drittel des gesamten Stroms</strong>. Das Suchen kostet nichts. Ihre Zahlen bleiben auf diesem Gerät.',
+  s1: '1. Eine ruhige Nacht messen',
+  n1: 'Lassen Sie am Abend nichts Großes mehr laufen: Waschmaschine, Spülmaschine, Ladestation fürs Auto, Warmwasserboiler.',
+  n2: 'Schreiben Sie als Letztes vor dem Schlafengehen Zählerstand und Uhrzeit auf.',
+  n3: 'Schreiben Sie am Morgen beides wieder auf, bevor jemand etwas einschaltet oder elektrisch erwärmtes Wasser nimmt.',
+  three: '<strong>Messen Sie drei Nächte und nehmen Sie die niedrigste.</strong> Eine einzelne Nacht ist oft zu hoch. Mit Solarmodulen ohne Speicher: Lesen Sie morgens ab, bevor es hell wird. Mit einem Batteriespeicher steht der Zähler nachts still: Lesen Sie dann den Verbrauch des Hauses in der App des Speichers ab.',
+  legend: 'Was zeigt Ihr Zähler?', k1: 'Zahlen und eine Drehscheibe', k2: 'Nur ganze kWh', k3: 'Watt, mit einem P davor',
+  whole: '<strong>Ganze kWh sind für eine Nacht zu grob.</strong> Fragen Sie Ihren Messstellenbetreiber (die Firma, die Ihren Zähler betreibt, meist der örtliche Netzbetreiber; der Name steht auf der Stromrechnung) nach der PIN, sie ist meist kostenlos. Ohne PIN: Lesen Sie den Zähler direkt vor und direkt nach einer Abwesenheit von mindestens zwei Tagen ab.',
+  lt1: 'Abend: Datum und Uhrzeit', le1: 'Abend: Zählerstand in kWh', lt2: 'Morgen: Datum und Uhrzeit', le2: 'Morgen: Zählerstand in kWh',
+  lw: 'Watt in der Nacht, alles ruhig', hw: 'Der Kühlschrank schaltet sich von selbst ein und aus. Schauen Sie innerhalb einer Stunde mehrmals hin und nehmen Sie den Wert in der Mitte: Bei 160, 165 und 230 W sind das 165 W.',
+  sumE: 'Genauer: den Zähler die Nacht zählen lassen',
+  lineE: 'Die Zeile E eines digitalen Zählers zählt die kWh seit der letzten Nullstellung. Setzen Sie E am Abend mit der Taschenlampe auf null, wie es die Anleitung Ihres Zählers zeigt, und lesen Sie den Wert am Morgen ab. Löschen Sie nicht HIS, das sind die Werte der letzten zwei Jahre. Wählen Sie dann oben das erste Bild und tragen Sie für den Abend 0 ein.',
+  lp: 'Ihr Preis, Euro pro kWh', hp: 'Er steht auf Ihrer Rechnung, zum Beispiel 33 Cent = 0,33.', ly: 'Ihr Jahresverbrauch in kWh, falls bekannt', hy: 'Steht auch auf der Rechnung.',
+  cap: 'Jeder Balken zeigt, wie viele von 74 deutschen Häusern in einer ruhigen Nacht so viel brauchen. Gemessen im Jahr 2010. Daten: HTW Berlin.',
+  s2: '2. Die Geräte finden',
+  f1: '<strong>Zähler mit Watt-Anzeige:</strong> P ablesen, einen Stecker ziehen, ein paar Sekunden warten, P wieder ablesen. Der Unterschied ist dieses Gerät.',
+  f2: '<strong>Jeder Zähler:</strong> Stecken Sie ein Strommessgerät zwischen Steckdose und Gerät. Die Verbraucherzentralen verleihen solche Messgeräte, oft kostenlos. Messen Sie Kühl- und Gefrierschrank mehrere Tage lang.',
+  f3: '<strong>Es fehlt noch etwas?</strong> Lesen Sie zuerst, <a href="#leave">was eingeschaltet bleiben muss</a>. Schalten Sie dann einen Sicherungsautomaten nach dem anderen aus und beobachten Sie die Watt am Zähler.',
+  hint: '<strong>Standby:</strong> Tragen Sie die Stunden im Standby ein. <strong>Kühl- und Gefrierschrank:</strong> Tragen Sie die durchschnittlichen Watt ein, also kWh in 24 Stunden mal 1.000 geteilt durch 24. <strong>Heizungspumpe:</strong> 14 Stunden am Tag sind der Durchschnitt über das ganze Jahr. Die Watt stehen auf dem Typenschild.',
+  add: 'Gerät hinzufügen', s3: '3. Entscheiden, was Sie ändern', empty: 'Tragen Sie in Schritt 2 bei mindestens einem Gerät die Watt ein. Dann wählen Sie hier, was Sie damit tun.',
+  ls: 'Haben Sie Solarmodule?', hs: 'Ihr eigener Solarstrom versorgt diese Geräte schon zum Teil. Deshalb sparen Sie etwas weniger Geld.',
+  pays: 'Was sich meistens lohnt',
+  p1: '<strong>Standby:</strong> eine Steckdosenleiste mit Schalter für Fernseher, Receiver und Konsole. Geräte, die seit 2013 verkauft werden, dürfen im einfachen Standby nur 0,5 W brauchen. Braucht Ihres mehrere Watt, schalten Sie es an der Steckdose aus.',
+  p2: '<strong>Alte Heizungspumpe:</strong> oft über 200 kWh im Jahr. Eine neue braucht etwa 40 kWh und kostet mit Einbau 300 bis 400 Euro. In einer Mietwohnung gehört sie dem Vermieter.',
+  p3: '<strong>Zirkulationspumpe für Warmwasser:</strong> eine Zeitschaltuhr, wenn Ihre Pumpe Tag und Nacht läuft. Fragen Sie Ihren Installateur nach den Zeiten, wegen der Hygiene des Wassers.',
+  p4: '<strong>Ein Kühlschrank, der noch läuft:</strong> behalten, außer er braucht mehr als etwa 460 kWh im Jahr. Bei einer Kühl-Gefrier-Kombination sind es 560 kWh, bei einem Gefrierschrank 570 kWh. Stellen Sie 7 °C und minus 18 °C ein.',
+  leave: 'Was eingeschaltet bleiben muss',
+  care: 'Schalten Sie medizinische Geräte, Alarmanlagen, Pumpen gegen Überflutung und den Frostschutz nicht aus. Fragen Sie nach, bevor Sie eine Lüftungsanlage abschalten. An Ihrem Router hängen vielleicht Telefon, Notruf 112 und Hausnotruf. Fahren Sie Computer herunter, bevor Sie einen Sicherungsautomaten ausschalten, und schalten Sie den Gefrierschrank nach ein paar Minuten wieder ein. Drehen Sie alte Schraubsicherungen nicht heraus. Öffnen Sie niemals den Zähler oder etwas mit einer Plombe.',
+  print: 'Drucken', csv: 'Liste als Datei speichern', clear: 'Alles löschen',
+  l1: 'Blatt zum Ausdrucken und Ausfüllen (PDF)', l2: 'Die Anleitung und ihre Quellen', l3: 'Technische Details: automatisch messen, Genauigkeit, Skript',
+  foot: 'Teil von Magnet Engine, entworfen von Artem Semenov. Diese Seite sendet nichts und funktioniert auch ohne Internet, sobald sie geöffnet ist.'
+};
+/* Sentences with numbers */
+const TEXT = {
+  en: {
+    locale: 'en-US', title: 'Find the hidden power use of your house', price: '0.33', ph: ['24310.6', '24311.9'], sheet: 'sheet/sheet-en.pdf', guide: 'README.md', tech: 'technical.md',
+    start: ['Router and Wi-Fi', 'TV, receiver, console', 'Fridge', 'Freezer', 'Heating pump', 'Computer, screen, printer'], what: { keep: 'Leave it as it is', off: 'Switch it off at the wall', less: 'Run it fewer hours', new: 'Replace it' },
+    solar: ['No', '1 kWp, no battery', '2 kWp, no battery', '2 kWp with a small battery', '4 kWp with a battery'],
+    noWatt: 'This is not a number of watts.', typeWatt: 'Type the watts of your meter.', typeBoth: 'Type both readings. The result appears here.', noNumber: 'One of the readings is not a number.', order: 'The morning must be later than the evening. Check date and time.', lower: 'The morning reading is lower than the evening reading. Check the figures.', badPrice: 'Check the price per kWh.',
+    still: 'The meter did not move.', stillWhole: 'Whole kWh are too coarse for this time.', stillFine: 'Check the readings. A house with a battery takes nothing from the grid at night: use the app of the battery instead.',
+    readAs: x => `Read as ${x} kWh`, about: 'about', always: 'day and night', money: (k, e) => `${k} kWh and ${e} EUR a year`, range: (a, b, s) => `Between ${a} and ${b}&nbsp;W, because the meter shows steps of ${s} kWh.`,
+    rough: (h, pin) => `<strong>Too rough.</strong> With this meter, wait at least ${h} hours between the readings${pin ? ', or ask for the PIN' : ''}.`, long: 'More than 14 hours lie between the readings. This is only the base load if nobody was at home.',
+    share: p => `This is ${p}% of your yearly use.`, over: 'This is more than your yearly use. Something big ran in this night.', much: 'This is very much. Did electric heating, a car charger or a water heater run?',
+    homes: n => (n >= 74 ? 'All of 74 measured houses take less than this.' : n <= 0 ? 'None of 74 measured houses takes less than this.' : `About ${n} of 74 measured houses take less than this.`) + ` The middle one takes ${HOMES.mid}&nbsp;W.`, you: 'you', chart: 'Bar chart: 74 measured houses by power in a quiet night',
+    device: 'Device', watts: 'Watts', hours: 'Hours a day', remove: n => `Remove ${n}`, thisDevice: 'this device',
+    foundOnly: s => `Found so far: ${s} W on average.`, found: (s, b) => `Found ${s} of ${b} W.`, tooMuch: 'That is more than the quiet night. Some of these devices did not run then, or the hours are too high.', done: 'Everything is found.', hidden: (w, e) => `Still hidden: ${w} W, or ${e} EUR a year.`, look: 'Look in the cellar, the attic and the garage: pumps, ventilation, doorbell, garage door, antenna amplifier.',
+    todo: 'What to do', newHours: 'New hours a day', newWatts: 'Watts of the new one', cost: 'Cost in EUR', head: ['Do first', 'Saves EUR a year', 'Costs EUR', 'Paid back after'], total: w => `Together ${w} W less`,
+    back: (y, f) => { const m = Math.max(1, Math.round(y * 12)); return y === 0 ? 'at once' : y < 2 ? `${m} month${m > 1 ? 's' : ''}` : `${f(y, 1)} years`; }, sure: 'Delete all numbers on this page?'
+  },
+  de: {
+    locale: 'de-DE', title: 'Versteckte Stromverbraucher im Haus finden', price: '0,33', ph: ['24310,6', '24311,9'], sheet: 'sheet/sheet-de.pdf', guide: 'README.de.md', tech: 'technical.de.md',
+    start: ['Router und WLAN', 'Fernseher, Receiver, Konsole', 'Kühlschrank', 'Gefrierschrank', 'Heizungspumpe', 'Computer, Bildschirm, Drucker'], what: { keep: 'So lassen, wie es ist', off: 'An der Steckdose ausschalten', less: 'Weniger Stunden laufen lassen', new: 'Ersetzen' },
+    solar: ['Nein', '1 kWp ohne Speicher', '2 kWp ohne Speicher', '2 kWp mit kleinem Speicher', '4 kWp mit Speicher'],
+    noWatt: 'Das ist keine Zahl in Watt.', typeWatt: 'Tragen Sie die Watt von Ihrem Zähler ein.', typeBoth: 'Tragen Sie beide Zählerstände ein. Das Ergebnis erscheint hier.', noNumber: 'Einer der Zählerstände ist keine Zahl.', order: 'Der Morgen muss nach dem Abend liegen. Prüfen Sie Datum und Uhrzeit.', lower: 'Der Zählerstand am Morgen ist niedriger als am Abend. Prüfen Sie die Zahlen.', badPrice: 'Prüfen Sie den Preis pro kWh.',
+    still: 'Der Zähler hat sich nicht bewegt.', stillWhole: 'Ganze kWh sind für diese Zeit zu grob.', stillFine: 'Prüfen Sie die Zählerstände. Ein Haus mit Batteriespeicher nimmt nachts nichts aus dem Netz: Nutzen Sie dann die App des Speichers.',
+    readAs: x => `Gelesen als ${x} kWh`, about: 'etwa', always: 'Tag und Nacht', money: (k, e) => `${k} kWh und ${e} Euro im Jahr`, range: (a, b, s) => `Zwischen ${a} und ${b}&nbsp;W, weil der Zähler nur in Schritten von ${s} kWh anzeigt.`,
+    rough: (h, pin) => `<strong>Zu ungenau.</strong> Warten Sie mit diesem Zähler mindestens ${h} Stunden zwischen den Ablesungen${pin ? ', oder fragen Sie nach der PIN' : ''}.`, long: 'Zwischen den Ablesungen liegen mehr als 14 Stunden. Das ist nur dann die Grundlast, wenn niemand zu Hause war.',
+    share: p => `Das sind ${p}&nbsp;% Ihres Jahresverbrauchs.`, over: 'Das ist mehr als Ihr Jahresverbrauch. In dieser Nacht lief etwas Großes.', much: 'Das ist sehr viel. Lief eine Elektroheizung, eine Ladestation oder ein Warmwasserbereiter?',
+    homes: n => (n >= 74 ? 'Alle 74 gemessenen Häuser brauchen weniger.' : n <= 0 ? 'Keines der 74 gemessenen Häuser braucht weniger.' : `Etwa ${n} von 74 gemessenen Häusern brauchen weniger.`) + ` Das mittlere braucht ${HOMES.mid}&nbsp;W.`, you: 'Sie', chart: 'Balkendiagramm: 74 gemessene Häuser nach Leistung in einer ruhigen Nacht',
+    device: 'Gerät', watts: 'Watt', hours: 'Stunden am Tag', remove: n => `${n} entfernen`, thisDevice: 'dieses Gerät',
+    foundOnly: s => `Bisher gefunden: durchschnittlich ${s} W.`, found: (s, b) => `${s} von ${b} W gefunden.`, tooMuch: 'Das ist mehr als in der ruhigen Nacht. Einige Geräte liefen da nicht, oder die Stunden sind zu hoch.', done: 'Alles ist gefunden.', hidden: (w, e) => `Noch versteckt: ${w} W oder ${e} Euro im Jahr.`, look: 'Schauen Sie im Keller, auf dem Dachboden und in der Garage nach: Pumpen, Lüftung, Klingel, Garagentor, Antennenverstärker.',
+    todo: 'Was tun?', newHours: 'Neue Stunden am Tag', newWatts: 'Watt des neuen Geräts', cost: 'Kosten in Euro', head: ['Zuerst', 'Ersparnis in Euro im Jahr', 'Kosten in Euro', 'Macht sich bezahlt nach'], total: w => `Zusammen ${w} W weniger`,
+    back: (y, f) => { const m = Math.max(1, Math.round(y * 12)); return y === 0 ? 'sofort' : y < 2 ? `${m} Monat${m > 1 ? 'en' : ''}` : `${f(y, 1)} Jahren`; }, sure: 'Alle Zahlen auf dieser Seite löschen?'
+  }
+};
+const EN = {}; document.querySelectorAll('[data-t]').forEach(e => { EN[e.dataset.t] = e.innerHTML; });
+let lang = 'en', L = TEXT.en, kind = 'fine', devs = [];
+
+/* "24310,6" and "24310.6" are the same; "24.310" and "1,234.5" have thousands. Returns NaN when it is not a number. */
+function num(s) {
+  s = String(s).trim().replace(/[\s'’]/g, ''); if (!/^\d[\d.,]*$|^[.,]\d+$/.test(s)) return NaN;
+  if (/^[1-9]\d{0,2}([.,]\d{3})+$/.test(s)) return +s.replace(/[.,]/g, '');
+  const i = Math.max(s.lastIndexOf('.'), s.lastIndexOf(',')); return i < 0 ? +s : +(s.slice(0, i).replace(/[.,]/g, '') + '.' + s.slice(i + 1));
+}
+const digits = s => { const m = String(s).trim().match(/[.,](\d+)$/); return m && !/^[1-9]\d{0,2}([.,]\d{3})+$/.test(String(s).trim()) ? m[1].length : 0; };
+const f = (x, d = 0) => x.toLocaleString(L.locale, { minimumFractionDigits: d, maximumFractionDigits: d }), esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const price = () => { const p = num($('price').value); return p > 0 ? p > 5 ? p / 100 : p : NaN; };                    /* somebody who types 33 means cents */
+const kwhYear = w => w * HOURS / 1000;
+const lower = w => { let n = 0; HOMES.n.forEach((k, i) => { const a = HOMES.from + i * HOMES.step; n += k * Math.min(1, Math.max(0, (w - a) / HOMES.step)); }); return Math.round(n); };
+
+/* Step 1: watts of the quiet night, with the range that the last digit of the meter leaves open */
+function night() {
+  if (kind === 'watt') { const w = num($('w').value); return w > 0 ? { w, err: 0 } : { msg: $('w').value ? L.noWatt : L.typeWatt }; }
+  const a = num($('e1').value), b = num($('e2').value), h = (new Date($('t2').value) - new Date($('t1').value)) / 36e5;
+  if (!$('e1').value || !$('e2').value) return { msg: L.typeBoth };
+  if (isNaN(a) || isNaN(b)) return { msg: L.noNumber };
+  if (!(h > 0)) return { msg: L.order };
+  if (b < a) return { msg: L.lower };
+  const d = kind === 'whole' ? 0 : Math.max(1, digits($('e1').value), digits($('e2').value)), step = 10 ** -d; return { w: (b - a) * 1000 / h, err: step * 1000 / h, step, d, h };
+}
+function result() {
+  const r = night(), p = price(), o = $('out'); $('fig').hidden = true;
+  for (const [i, s] of [['e1', 'r1'], ['e2', 'r2']]) { const x = num($(i).value); $(s).textContent = $(i).value && !isNaN(x) ? L.readAs(f(x, digits($(i).value))) : ''; $(i).setAttribute('aria-invalid', !!$(i).value && isNaN(x)); }
+  if (r.msg) { o.innerHTML = `<p>${r.msg}</p>`; return 0; }
+  if (isNaN(p)) { o.innerHTML = `<p>${L.badPrice}</p>`; return 0; }
+  if (r.w === 0) { o.innerHTML = `<p class="warn">${L.still} ${kind === 'whole' ? L.stillWhole : L.stillFine}</p>`; return 0; }
+  const y = num($('year').value), rough = r.err > .35 * r.w, k = kwhYear(r.w), warn = t => `<p class="warn">${t}</p>`;
+  let t = `<p class="big">${rough ? `<small>${L.about}</small> ` : ''}${f(r.w)} W <small>${L.always}</small></p><p class="money">${L.money(f(k), f(k * p))}</p>`;
+  if (r.err) t += `<p>${L.range(f(Math.max(0, r.w - r.err)), f(r.w + r.err), f(r.step, r.d))}</p>`;
+  if (rough) t += warn(L.rough(f(Math.ceil(r.step * 1000 / (.2 * Math.max(r.w, 50)))), kind === 'whole'));
+  if (r.h > 14 && kind !== 'whole') t += warn(L.long);
+  if (y > 0) t += k > y ? warn(L.over) : `<p>${L.share(f(100 * k / y))}</p>`;
+  if (r.w > 1000) t += warn(L.much);
+  if (!rough) { t += `<p>${L.homes(lower(r.w))}</p>`; chart(r.w); }
+  o.innerHTML = t; return r.w;
+}
+function chart(w) {
+  const W = Math.min(720, Math.max(300, $('measure').clientWidth)), k = (W - 24) / 400, bar = HOMES.step * k - 2, X = a => 8 + (a - HOMES.from) * k, Y = n => 172 - n * 9.4, me = Math.min(HOMES.n.length - 1, Math.max(0, Math.floor((w - HOMES.from) / HOMES.step))); let s = `<line x1="8" x2="${W - 16}" y1="172" y2="172" stroke="#6b757a"/>`;
+  HOMES.n.forEach((n, i) => { const x = X(HOMES.from + i * HOMES.step) + 1; if (n) s += `<path d="M${x},172V${Y(n) + 4}q0,-4 4,-4h${bar - 8}q4,0 4,4V172z" fill="${i === me ? '#f0a21c' : '#3987e5'}"/>`; if (n && i !== me) s += `<text x="${x + bar / 2}" y="${Y(n) - 6}" font-size="15" fill="#a9b0ae" text-anchor="middle">${n}</text>`; });
+  const x = X(HOMES.from + me * HOMES.step) + 1 + bar / 2, y = Y(HOMES.n[me]) - 8; s += `<text x="${Math.max(x, 18)}" y="${y - (HOMES.n[me] ? 0 : 10)}" font-size="17" font-weight="700" fill="#f0a21c" stroke="#15181a" stroke-width="5" paint-order="stroke" text-anchor="middle">${L.you}</text>`; if (!HOMES.n[me]) s += `<path d="M${x - 6},158h12l-6,10z" fill="#f0a21c"/>`;
+  for (let a = 100; a <= 400; a += 100) s += `<text x="${X(a)}" y="194" font-size="15" fill="#a9b0ae" text-anchor="middle">${a}${a === 400 ? '+' : ''} W</text>`;
+  $('hist').setAttribute('viewBox', `0 0 ${W} 200`); $('hist').innerHTML = s; $('fig').hidden = false;
+}
+
+/* Step 2 */
+const field = (label, k, v, type = '', cls = '') => `<label class="f${cls}"><span>${label}</span><input type="text"${type} data-k="${k}" value="${esc(v)}"></label>`, NUM = ' inputmode="decimal" autocomplete="off"';
+const mean = d => { const w = num(d.w), h = num(d.h); return w > 0 && h >= 0 ? w * Math.min(h, 24) / 24 : 0; };
+function rows() {
+  $('devs').innerHTML = devs.map((d, i) => `<div class="dev" data-i="${i}">${field(L.device, 'name', d.name)}${field(L.watts, 'w', d.w, NUM)}${field(L.hours, 'h', d.h, NUM)}<button type="button" class="x" aria-label="${esc(L.remove(d.name || L.thisDevice))}">×</button></div>`).join('');
+}
+function found(base) {
+  const s = devs.reduce((a, d) => a + mean(d), 0), o = $('found'), left = Math.round(base) - Math.round(s); if (!s) { o.innerHTML = ''; return; }
+  o.innerHTML = !base ? `<p style="margin-top:16px">${L.foundOnly(f(s))}</p>` : `<div class="meter" aria-hidden="true"><i style="width:${Math.min(100, 100 * s / base)}%"></i></div><p>${L.found(f(s), f(base))} ${s > base * 1.05 ? L.tooMuch : base - s < Math.max(5, .05 * base) ? `<strong>${L.done}</strong>` : `<strong>${L.hidden(f(left), f(kwhYear(left) * price()))}</strong> ${L.look}`}</p>`;
+}
+
+/* Step 3 */
+const after = d => { const w = num(d.w), h = Math.min(num(d.h), 24), t = num(d.to); return d.what === 'off' ? 0 : d.what === 'less' && t >= 0 ? w * Math.min(t, h) / 24 : d.what === 'new' && t >= 0 ? t * h / 24 : mean(d); };
+function plans() {
+  const use = devs.map((d, i) => [d, i]).filter(([d]) => mean(d) > 0); $('empty').hidden = use.length > 0; $('solar-box').hidden = !use.length;
+  $('plans').innerHTML = use.map(([d, i]) => `<div class="plan" data-i="${i}"><b>${esc(d.name || L.device)}<small></small></b><label class="f what"><span>${L.todo}</span><select data-k="what">${Object.entries(L.what).map(([v, t]) => `<option value="${v}"${d.what === v ? ' selected' : ''}>${t}</option>`).join('')}</select></label>` +
+    (d.what === 'less' || d.what === 'new' ? field(d.what === 'less' ? L.newHours : L.newWatts, 'to', d.to, NUM) : '') + (d.what !== 'keep' ? field(L.cost, 'cost', d.cost, NUM + ' placeholder="0"') : '') + '</div>').join('');
+}
+function ranked() {
+  const p = price(), k = SOLAR[+$('solar').value || 0];
+  return devs.filter(d => mean(d) > 0 && d.what !== 'keep').map(d => { const less = mean(d) - after(d), eur = kwhYear(less) * p * k, cost = num(d.cost) || 0; return { name: d.name || L.device, less, kwh: kwhYear(less), eur, cost, years: eur > 0 ? cost / eur : Infinity }; }).filter(d => d.less > 0).sort((a, b) => a.years - b.years || b.eur - a.eur);
+}
+function list() {
+  document.querySelectorAll('.plan').forEach(e => { const w = mean(devs[e.dataset.i]); e.querySelector('small').textContent = isNaN(price()) ? '' : L.money(f(kwhYear(w)), f(kwhYear(w) * price())); });
+  const r = ranked(), o = $('list'); o.hidden = !r.length || isNaN(price()); if (o.hidden) return; const t = r.reduce((a, d) => ({ less: a.less + d.less, eur: a.eur + d.eur, cost: a.cost + d.cost }), { less: 0, eur: 0, cost: 0 });
+  o.innerHTML = `<table><thead><tr>${L.head.map(h => `<th scope="col">${h}</th>`).join('')}</tr></thead><tbody>${r.map(d => `<tr><td>${esc(d.name)}</td><td>${f(d.eur)}</td><td>${f(d.cost)}</td><td>${L.back(d.years, f)}</td></tr>`).join('')}</tbody><tfoot><tr><td>${L.total(f(t.less))}</td><td>${f(t.eur)}</td><td>${f(t.cost)}</td><td>${L.back(t.cost / t.eur, f)}</td></tr></tfoot></table>`;
+}
+
+const FIELDS = ['t1', 'e1', 't2', 'e2', 'w', 'price', 'year', 'solar'], BLOB = 'https://github.com/artemsemdev/magnet-engine/blob/main/Cheap-Energy/1-Hidden-Power-Use/';
+function save() { try { localStorage.setItem(STORE, JSON.stringify({ lang, kind, devs, v: Object.fromEntries(FIELDS.map(i => [i, $(i).value])) })); } catch (e) { /* private window: nothing is kept */ } }
+function show() { $('two').hidden = kind === 'watt'; $('one').hidden = kind !== 'watt'; $('note-whole').hidden = kind !== 'whole'; document.querySelector(`[name=kind][value=${kind}]`).checked = true; }
+function all() { found(result()); list(); save(); }
+function draw() { show(); rows(); plans(); all(); }
+const fresh = () => L.start.map((name, i) => ({ name, w: '', h: i === 4 ? '14' : '24', what: 'keep', to: '', cost: '' }));
+function reset() {
+  const d = new Date(), iso = x => new Date(x - x.getTimezoneOffset() * 6e4).toISOString().slice(0, 16); d.setHours(7, 0, 0, 0); $('t2').value = iso(d); d.setDate(d.getDate() - 1); d.setHours(23); $('t1').value = iso(d);
+  for (const i of ['e1', 'e2', 'w', 'year']) $(i).value = ''; $('price').value = L.price; $('solar').value = '0'; kind = 'fine'; devs = fresh();
+}
+/* Changes the language. Names and the price that the person did not touch change with it, everything typed stays. */
+function speak(to) {
+  const old = L, solar = $('solar').value || '0'; lang = to; L = TEXT[to]; document.documentElement.lang = to; document.title = L.title;
+  document.querySelectorAll('[data-t]').forEach(e => { e.innerHTML = (to === 'de' ? DE : EN)[e.dataset.t]; });
+  document.querySelectorAll('[data-img]').forEach(e => { e.src = `images/${e.dataset.img}-${to}.svg`; });
+  document.querySelectorAll('[data-lang]').forEach(e => e.dataset.lang === to ? e.setAttribute('aria-current', 'true') : e.removeAttribute('aria-current'));
+  $('solar').innerHTML = L.solar.map((t, i) => `<option value="${i}">${t}</option>`).join(''); $('solar').value = solar; $('hist').setAttribute('aria-label', L.chart); $('e1').placeholder = L.ph[0]; $('e2').placeholder = L.ph[1];
+  $('l1').href = L.sheet; $('l2').href = BLOB + L.guide; $('l3').href = BLOB + L.tech; if ($('price').value === old.price) $('price').value = L.price;
+  devs.forEach(d => { const i = old.start.indexOf(d.name); if (i >= 0) d.name = L.start[i]; });
+}
+
+let kept = null; try { kept = JSON.parse(localStorage.getItem(STORE)); } catch (e) { /* first visit or private window */ }
+const asked = new URLSearchParams(location.search).get('lang'); speak([asked, kept && kept.lang, (navigator.language || '').slice(0, 2)].find(x => x === 'en' || x === 'de') || 'en'); reset();
+if (kept && Array.isArray(kept.devs)) {
+  kind = ['fine', 'whole', 'watt'].includes(kept.kind) ? kept.kind : 'fine'; devs = kept.devs.map(d => ({ ...fresh()[0], name: '', ...d })); for (const i of FIELDS) if (kept.v && kept.v[i] !== undefined) $(i).value = kept.v[i];
+  const now = lang; if (TEXT[kept.lang] && kept.lang !== now) { L = TEXT[kept.lang]; speak(now); }
+}
+draw();
+document.querySelectorAll('[data-lang]').forEach(e => e.addEventListener('click', ev => { ev.preventDefault(); speak(e.dataset.lang); draw(); try { history.replaceState(null, '', '?lang=' + lang + location.hash); } catch (x) { /* opened as a file */ } }));
+addEventListener('resize', result);
+document.querySelectorAll('[name=kind]').forEach(e => e.addEventListener('change', () => { kind = e.value; show(); all(); }));
+FIELDS.forEach(i => $(i).addEventListener('input', all));
+$('devs').addEventListener('input', e => { const i = e.target.closest('.dev').dataset.i; devs[i][e.target.dataset.k] = e.target.value; plans(); all(); });
+$('devs').addEventListener('click', e => { if (!e.target.matches('.x')) return; devs.splice(e.target.closest('.dev').dataset.i, 1); rows(); plans(); all(); $('add').focus(); });
+$('add').addEventListener('click', () => { devs.push({ name: '', w: '', h: '24', what: 'keep', to: '', cost: '' }); rows(); $('devs').lastElementChild.querySelector('input').focus(); save(); });
+$('plans').addEventListener('input', e => { const i = e.target.closest('.plan').dataset.i, k = e.target.dataset.k; devs[i][k] = e.target.value; if (k === 'what') { devs[i].to = ''; plans(); document.querySelector(`.plan[data-i="${i}"] select`).focus(); } all(); });
+$('print').addEventListener('click', () => print());
+$('clear').addEventListener('click', () => { if (!confirm(L.sure)) return; reset(); draw(); scrollTo(0, 0); });
+$('csv').addEventListener('click', () => {
+  const q = s => /[",\n]/.test(s) ? `"${s.replace(/"/g, '""')}"` : s, R = devs.filter(d => mean(d) > 0).map(d => [q(d.name), num(d.w), num(d.h), d.what === 'off' ? 0 : d.what === 'new' && num(d.to) >= 0 ? num(d.to) : num(d.w), d.what === 'less' && num(d.to) >= 0 ? num(d.to) : num(d.h), num(d.cost) || 0].join(','));
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob(['device,watts,hours,watts_after,hours_after,cost\n' + R.join('\n') + '\n'], { type: 'text/csv' })); a.download = 'devices.csv'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+});
+</script>
+</body>
+</html>
